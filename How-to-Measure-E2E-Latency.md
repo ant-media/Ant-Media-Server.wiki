@@ -1,10 +1,12 @@
 ## How to Measure E2E Latency
 
-Ant Media Server developed a way to measure E2E latency between publisher and player. In brief explanation, we publish the timestamp with the stream through publisher_with_timestamp.html and extract it using OCR ( Optical Character Recognition ). It can be used to calculate the latency. Here, this will be step by step guide for calculating the latency with Google's Vision API.
+Ant Media Server developed a way to measure E2E latency between publisher and player. In brief explanation, we publish the timestamp with the stream through publisher_with_timestamp.html and extract it using OCR ( Optical Character Recognition ). It can be used to calculate the latency. Here, this will be step by step guide for calculating the latency with **Amazon Rekognition** or **Google's Vision API**.
 
 Before starting, let me drop the required pages source codes, they work with our web SDK;
-publish_with_timestamp.html : https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/player_with_timestamp.html
-player_with_timestamp.html : https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/publish_with_timestamp.html
+
+- publish_with_timestamp.html : https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/player_with_timestamp.html
+
+- player_with_timestamp.html : https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/publish_with_timestamp.html
 
 For versions 2.2.1 and above, you can download these files into /<ams_intallation_folder>/webapps/<app_name> ( ex. /usr/local/antmedia/webapps/LiveApp )
 
@@ -28,24 +30,58 @@ After you check the time difference manually from a time server, you can enter t
 
 Here the local device is beyond NTP by 290 milliseconds. Let's say the device is publisher, then the publisher offset should be entered as -290. If the device was behind NTP by 290 milliseconds, the offset would be 290 without a negative sign.
 
+### 2) Choose AWS Rekognition or Google's Vision API
+#### For AWS Rekognition:
+To enable the AWS SDK for using Rekognition, you need to get your AWS Access Key ID and AWS Secret Key. Check out the following link for AWS authentication:
+https://docs.aws.amazon.com/general/latest/gr/aws-sec-cred-types.html#access-keys-and-secret-access-keys
+
+Enter your credentials and region to;
+
+![Screenshot from 2021-02-08 18-41-09](https://user-images.githubusercontent.com/32591015/107242697-51a13200-6a3d-11eb-908d-9591c4db3523.png)
 
 
+#### For Google Vision API:
+To get the token from vision API, you should download and enable **gcloud** from the terminal. Check out Google's documentation;
+
+https://cloud.google.com/vision/docs/setup
+
+After the authentication is done, from terminal enter the following command;
+
+`gcloud auth application-default print-access-token`
+
+The response will be the token which should be given to the player_with_timstamp.html in Vision Token box.
+
+Enter your token to;
+
+![Screenshot from 2021-02-08 18-42-49](https://user-images.githubusercontent.com/32591015/107242869-7eede000-6a3d-11eb-8a38-da59e9e67cc8.png)
+
+**If the gcloud can't be recognized from terminal**, you can set it to the path from downloading the sdk manually to your home directory;
+https://cloud.google.com/sdk/docs/install
+
+Run the following commands on Ubuntu:
+
+`$~/google-cloud-sdk/bin$ source '/home/karinca/google-cloud-sdk/path.bash.inc'`
+
+`$~/google-cloud-sdk/bin$ source '/home/karinca/google-cloud-sdk/completion.bash.inc'`
+
+`$~/google-cloud-sdk/bin$ gcloud`
+
+### 3) Measure latency
+After you give the required parameters, latency will be measured every second programmatically.
+
+![Screenshot from 2021-02-08 00-56-26](https://user-images.githubusercontent.com/32591015/107243101-bbb9d700-6a3d-11eb-9417-ac0ee3576448.png)
+
+**(Above latency is measured from localhost to localhost)**
 
 
+### 4) Accuracy
+There are a few things that effects the accuracy, when measuring the time.
 
+1) Canvas rendering
+Since we draw the current time on top a canvas with stream, we have a delay from canvas rendering time of javaScript. It is adding 10 milliseconds of more latency to the calculation, which can be ignored.
 
+2) Canvas FPS
+Canvas FPS adds 30 milliseconds of delay to the measured delay.
 
-
-
-How to synch device with TimeServer
-
-How to synch if TimeServer cannot be used 
-
-How to get vision token from AWS
-
-How to measure e2e latency
-
-Accuracy 
-- Canvas Rendering
-- Canvas FPS
-- Time offset
+3) Time Offset
+Even if the device is synced with a time server automatically, there will be +-10 milliseconds of error rate for each device. Which makes total +-20 milliseconds of error when we measure latency. If we sync devices by hand, the error depends on the user since it is a manual task.
