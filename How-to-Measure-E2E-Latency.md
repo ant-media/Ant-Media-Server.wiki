@@ -20,7 +20,7 @@ Manuel synchronization can be done via our player_with_timestamp.html.
 
 In the page you will see that there is a publisher and player offset. 
 
-![Screenshot from 2021-02-05 18-36-47](https://user-images.githubusercontent.com/32591015/107055017-dee84a80-67e1-11eb-8312-3ac46d359d4a.png)
+![at](https://user-images.githubusercontent.com/32591015/107245237-f91f6400-6a3f-11eb-8d1a-8d79dba5a60b.png)
 
 After you check the time difference manually from a time server, you can enter the offset at the player. **If the devices time is beyond the NTP time, offset value will be negative. Otherwise it will be positive.**
 
