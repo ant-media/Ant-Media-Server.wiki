@@ -1,6 +1,6 @@
 ## How to Measure E2E Latency
 
-Ant Media Server developed a way to measure E2E latency between publisher and player. In brief explanation, we publish the timestamp with the stream through publisher_with_timestamp.html and extract it using OCR ( Optical Character Recognition ). It can be used to calculate the latency. Here, this will be step by step guide for calculating the latency with **Amazon Rekognition** or **Google's Vision API**.
+Ant Media Server developed a way to measure E2E latency between publisher and player. In brief explanation, we publish the timestamp with the stream through publisher_with_timestamp.html and extract it using OCR ( Optical Character Recognition ). It can be used to calculate the latency. Here, this will be a step by step guide for calculating the latency with **Amazon Rekognition** or **Google's Vision API**.
 
 Before starting, let me drop the required pages source codes, they work with our web SDK;
 
