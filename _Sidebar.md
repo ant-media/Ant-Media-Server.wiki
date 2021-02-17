@@ -21,23 +21,28 @@
 * [Video on Demand Streaming](Play-Live-and-VoD-Streams-and-Previews)
 * [Simulcasting to Social Media Channels](Simulcasting-to-Social-Media-Channels)
 * [Clustering & Scaling](Clustering-&-Scaling)
-  * [Generic Installation](Scaling-and-Load-Balancing)
-  * [Clustering in AWS](Scaling-with-AWS)
+  * [Generic Clustering](#)
+    * [Cluster and Load Balancer Installation](Scaling-and-Load-Balancing)
+    * [Nginx Load Balancer](Nginx-Load-Balancer)
+    * [HAProxy Load Balancer](Load-Balancer-with-HAProxy-SSL-Termination)
+  * [Clustering in AWS](#)
+    * [Clustering in AWS](Scaling-with-AWS)
+    * [CloudFormation Installation For Scaling Ant Media Server](CloudFormation-Installation-For-Scaling-Ant-Media-Server)
   * [Clustering in Azure](How-to-Setup-Ant-Media-Server-Clustering-on-Azure)
-  * [Nginx Load Balancer](Nginx-Load-Balancer)
-  * [HAProxy Load Balancer](Load-Balancer-with-HAProxy-SSL-Termination)
-  * [CloudFormation Installation For Scaling Ant Media Server](CloudFormation-Installation-For-Scaling-Ant-Media-Server)
+  * [Multi-Level Cluster](Multi-Level-Cluster)
 * [Monitor Ant Media Servers with Apache Kafka and Grafana](How-to-Monitor-Ant-Media-Servers)
 * [WebRTC SDKs](WebRTC-SDKs)
   * [JavaScript SDK](WebRTC-JavaScript-SDK-Guide)
-  * [Android SDK](WebRTC-Android-SDK-Documentation)
-  * [iOS SDK Guide](WebRTC-iOS-SDK-Guide)
+  * [WebRTC Android SDK](WebRTC-Android-SDK-Guide)
+    * [Reference](WebRTC-Android-SDK-Reference)
+  * [WebRTC iOS SDK](WebRTC-iOS-SDK-Guide)
     * [Reference](WebRTC-iOS-SDK-Reference)
   * [Embedded SDK](WebRTC-Embedded-SDK-Documentation)
 * [Security](Security-Documentation)
   * [Stream Security](Stream-Security-Documentation)
   * [SSL Setup for Ant Media Server](SSL-Setup)
   * [REST API Security](REST-API-Security-Documentation)
+    * [JWT REST API Filter](JWT-REST-API-Filter)
   * [Web Panel IP Filtering](Web-Panel-IP-Filtering)
 * [Integration with your Project](Integration-with-your-Project)
   * [REST Guide](REST-Guide)
@@ -76,11 +81,8 @@
 
 
 ## Proposals
-* [Update WebRTC Android SDK](WebRTC-Android-SDK-Guide)
-    * [Reference](WebRTC-Android-SDK-Reference)
 * [Developer Quick Start](Developer-Quick-Start)
-* [JWT Filter](JWT-Filter)
 * Recording HLS, MP4 and how to recover
 * Re-streaming update
-* Git Branching
+* [Git Branching](Git-Branching)
 * UML Diagrams

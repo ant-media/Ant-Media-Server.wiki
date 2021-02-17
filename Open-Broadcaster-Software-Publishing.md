@@ -40,3 +40,35 @@ Close `Settings` window and just click the “Start Streaming” button in the m
 Congrats. You're publishing Live Stream with OBS. 
 
 > Quick Link: [Learn How to Play Live Streams](Playing-Live-Streams)
+
+### Troubleshooting
+
+If you have have problems with stream quality, you should check the following indicators in OBS.
+
+**Stream Health**
+
+Stream health parameters are located at the bottom right. There are 3 stream health parameters: `Dropped Frames`, `CPU` and `Stream health color`.
+
+* **Dropped Frames**: This value should be 0. If it is increasing, you may decrease your FPS or Bitrate parameters in OBS settings.
+* **CPU**: CPU value is important for streaming quality. We recommend that it shouldn't exceed 70%.
+* **Stream health color**: This color should be green. If it has a color between yellow and red you may have problems in your stream quality.
+![OBS Stream Health](images/obs-broadcast-health.png)
+
+**OBS Encoding Overloaded Warning**
+
+This warning appears in bottom left when your settings are too high for your PC to handle. Because OBS makes transcoding and this consumes CPU power. According to the hardware and software combinations, stream parameters are limited. If your PC cannot handle the stream with parameters you set, this warning appears. You may drop the resolution, bitrate, or change encoder preset value to one with high speed and low quality.
+
+> Quick Link: [OBS Encoding Overloaded](https://obsproject.com/wiki/General-Performance-and-Encoding-Issues)
+
+![OBS Encoding Overloaded Error](images/obs-encoding-overloaded.png)
+
+**Recorded VoD Files Stream**
+
+If you want to stream your VoD files, please consider your VoD encoder settings as below:
+
+* **Profile**: `Baseline`
+* **Tune**: `Zerolatency`
+
+You can change your VoD encoder settings as below:
+
+`ffmpeg -i input.mp4 -profile baseline -tune zerolatency output.mp4`
