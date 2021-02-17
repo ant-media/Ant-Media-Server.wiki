@@ -84,5 +84,5 @@
 * [Developer Quick Start](Developer-Quick-Start)
 * Recording HLS, MP4 and how to recover
 * Re-streaming update
-* Git Branching
+* [Git Branching](Git-Branching)
 * UML Diagrams
