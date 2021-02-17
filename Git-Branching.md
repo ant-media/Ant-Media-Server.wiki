@@ -1,2 +1,2 @@
 
-<image src="images/git_branching.png" />
+<img src="images/git_branching.png" />
