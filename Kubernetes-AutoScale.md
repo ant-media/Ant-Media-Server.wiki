@@ -79,9 +79,9 @@ status:
     type: Available
 ```
 If everything is fine, let's make a small change in our yaml file in Ant Media Server.
-```
+
 kubectl edit deployment ant-media-server
-``
+
 Edit and save the following lines under the container according to yourself.
 ```
         resources:
