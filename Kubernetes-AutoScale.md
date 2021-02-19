@@ -10,6 +10,8 @@ In Metric Server installation, cloud providers usually come as deployed, if you 
 
 kubectl get pods --all-namespaces | grep -i "metric"
 
+kube-system   metrics-server-5bb577dbd8-7f58c           1/1     Running   7          23h
+
 Metric Server Installation
 
 For this, download the components.yaml file on the master.
