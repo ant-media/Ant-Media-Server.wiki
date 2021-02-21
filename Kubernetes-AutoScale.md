@@ -1,5 +1,3 @@
-I’m going to mention how to make autoscale with Kubernetes in this content.
-
 You are able to scale automatically the clusters you create by using Kubernetes to optimize resource usage. You are able to do this manually, however, Horizontal Pod Autoscaler is a built-in component that can do this automatically.
 
 Kubernetes has to have a Metrics Server to collect the metrics of the pods. To provide metric via the Metrics API, a metric server monitoring must be deployed on the cluster. Horizontal Pod Autoscaler uses this API to collect metrics.
@@ -105,11 +103,9 @@ It gives information about AutoScale.
 
 `kubectl get hpa`
 
-For tracking the load on the Nodes.
+We can check the load of pods running using the command below.
 
 `kubctl top nodes`
-
-We can check the sources of pods running using the command below.
 
 ```
 root@k8s-master:~# kubectl top node
@@ -120,3 +116,5 @@ k8s-node-3   98m          4%     663Mi           35%
 k8s-node-4   102m         5%     666Mi           35%       
 n8s-master   236m         11%    1091Mi          58%
 ```
+
+
