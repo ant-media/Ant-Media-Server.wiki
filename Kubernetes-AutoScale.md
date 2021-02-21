@@ -7,9 +7,14 @@ Kubernetes has to have a Metrics Server to collect the metrics of the pods. To p
 Don't forget to change your deployment name according to yours before starting how it is done.
 
 In Metric Server installation, cloud providers usually come as deployed, if you are using custom a kubernetes or a non-deployed structure, you must deploy to the metric server.
+
+We can check if metric-server is installed using the command below.
+
 ```
 kubectl get pods --all-namespaces | grep -i "metric"
 ```
+Example Output:
+
 kube-system   metrics-server-5bb577dbd8-7f58c           1/1     Running   7          23h
 
 ## Metric Server Installation
@@ -42,42 +47,9 @@ Let's check whether everything is working properly.
 ```
 kubectl get apiservices |grep "v1beta1.metrics.k8s.io"
 ```
-
+The output of the command should be as follows.
+```
 v1beta1.metrics.k8s.io                 kube-system/metrics-server   True        21h
-```
-kubectl get apiservice v1beta1.metrics.k8s.io -o yaml
-```
-You are going to see a screen exactly like the output below.
-```
-apiVersion: apiregistration.k8s.io/v1
-kind: APIService
-metadata:
-  annotations:
-    kubectl.kubernetes.io/last-applied-configuration: |
-      {"apiVersion":"apiregistration.k8s.io/v1","kind":"APIService","metadata":{"annotations":{},"labels":{"k8s-app":"metrics-server"},"name":"v1beta1.metrics.k8s.io"},"spec":{"group":"metrics.k8s.io","groupPriorityMinimum":100,"insecureSkipTLSVerify":true,"service":{"name":"metrics-server","namespace":"kube-system"},"version":"v1beta1","versionPriority":100}}
-  creationTimestamp: "2021-02-17T15:50:26Z"
-  labels:
-    k8s-app: metrics-server
-  name: v1beta1.metrics.k8s.io
-  resourceVersion: "1767"
-  uid: 6c1147ff-69da-454a-a003-296e3e9c7322
-spec:
-  group: metrics.k8s.io
-  groupPriorityMinimum: 100
-  insecureSkipTLSVerify: true
-  service:
-    name: metrics-server
-    namespace: kube-system
-    port: 443
-  version: v1beta1
-  versionPriority: 100
-status:
-  conditions:
-  - lastTransitionTime: "2021-02-17T15:58:11Z"
-    message: all checks passed
-    reason: Passed
-    status: "True"
-    type: Available
 ```
 If everything is fine, let's make a small change in our yaml file in Ant Media Server.
 ```
@@ -116,6 +88,7 @@ root@k8s-master:~# kubectl get hpa
 NAME               REFERENCE                     TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
 ant-media-server   Deployment/ant-media-server   52%/60%   1         10         4          20h
 ```
+We can check the number of pods running using the following command.
 ```
 root@k8s-master:~# kubectl get pods
 NAME                                READY   STATUS    RESTARTS   AGE
@@ -129,10 +102,14 @@ mongodb-9b99f5c-x8j5x               1/1     Running   0          20h
 ### Some of Commands:
 
 It gives information about AutoScale.
+
 `kubectl get hpa`
 
 For tracking the load on the Nodes.
+
 `kubctl top nodes`
+
+We can check the sources of pods running using the command below.
 
 ```
 root@k8s-master:~# kubectl top node
