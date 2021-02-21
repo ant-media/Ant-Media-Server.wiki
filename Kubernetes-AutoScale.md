@@ -11,9 +11,9 @@ We can check if metric-server is installed using the command below.
 ```
 kubectl get pods --all-namespaces | grep -i "metric"
 ```
-Example Output:
+You are going to see a screen exactly like the output below.
 
-kube-system   metrics-server-5bb577dbd8-7f58c           1/1     Running   7          23h
+`kube-system   metrics-server-5bb577dbd8-7f58c           1/1     Running   7          23h`
 
 ## Metric Server Installation
 
@@ -59,9 +59,7 @@ Edit and save the following lines under the container according to yourself.
           requests:
             cpu: 1000m
 ```
-What does 1000m mean: Kubernetes has a new metric called Millicores which is used to measure CPU usage. It is a CPU core divided into 1000 units (milli = 1000).
-
-1000 = 1 core
+> What does 1000m mean: Kubernetes has a new metric called Millicores which is used to measure CPU usage. It is a CPU core divided into 1000 units (milli = 1000). 1000 = 1 core
 
 Let's check the accuracy of the value we entered using the command below.
 ```
@@ -71,6 +69,10 @@ Now that the deployment is running, we're going to create a Horizontal Pod Autos
 ```
 kubectl autoscale deployment ant-media-server --cpu-percent=60 --min=1 --max=10
 ```
+or you can use the following yaml file.
+
+`kubectl create -f https://raw.githubusercontent.com/ant-media/Scripts/master/kubernetes/ams-k8s-hpa.yaml`
+
 In the above configuration, we set the CPU average as 60% and we set the pods as min 1 and maximum 10. A new pod will be created every time the CPU avarage passes 60%.
 
 You can see the general situation in the following output.
