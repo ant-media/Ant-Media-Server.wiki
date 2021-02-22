@@ -1,10 +1,13 @@
-Here is a way to measure E2E latency between publisher and player. In brief explanation, 
+
+### Methodology Measuring End to End Latency
+Here is a way to measure E2E latency between publisher and player. 
 1. Draw the timestamp(publish time) onto the stream canvas while broadcasting the stream.
 2. Draw the timestamp(play time) onto the stream canvas while playing the stream. 
 3. Extract publish and play time text using OCR (Optical Character Recognition).
 4. Calculate the E2E latency by subtracting the publish time from play time. 
 
-Here, this will be a step by step guide for calculating the latency with **Amazon Rekognition** or **Google's Vision API**.
+### Guide Measuring End to End Latency
+Follow the step by step guide for calculating the E2E latency with **Amazon Rekognition** or **Google's Vision API**.
 
 Before starting, let me drop the required pages source codes, they work with our web SDK;
 
