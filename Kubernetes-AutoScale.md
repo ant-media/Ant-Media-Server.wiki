@@ -101,7 +101,7 @@ ant-media-server-7b9c6844b9-tdxhl   1/1     Running   0          47m
 mongodb-9b99f5c-x8j5x               1/1     Running   0          20h
 ```
 
-### Some of Commands:
+### 3. Some of Commands:
 
 It gives information about AutoScale.
 
