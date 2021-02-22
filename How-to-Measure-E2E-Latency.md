@@ -11,19 +11,12 @@ Follow the step by step guide for calculating the E2E latency with **Amazon Reko
 
 Before starting, let me drop the required pages source codes, they work with our web SDK;
 
-- publish_with_timestamp.html : https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/player_with_timestamp.html
+- [publish_with_timestamp.html](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/publish_with_timestamp.html): The page that draw the timestamp(publish time) on the stream canvas while broadcasting the stream. This page is already available in Ant Media Server v2.3.0+ with other samples.  
+- [player_with_timestamp.html](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/player_with_timestamp.html): The page that draw the timestamp(play time) on the stream canvas while playing the stream. It also calls OCR API and calculate the latency. This page is already available in Ant Media Server v2.3.0+ with other samples.   
 
-- player_with_timestamp.html : https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/publish_with_timestamp.html
+### 1. Synch device with a TimeServer
+It is required for both publisher and player devices to be in synchronization in terms of time for calculating the difference. We use NTP time provider for the tests, it is the default time provider for mostly used operating systems by default. If the time servers can't be used(the case in mobile devices), you can manually synchronize the devices via player_with_timestamp.html.
 
-For versions 2.2.1 and above, you can download these files into /<ams_intallation_folder>/webapps/<app_name> ( ex. /usr/local/antmedia/webapps/LiveApp )
-
-For older versions than 2.2.1 you need to update all of the javascript files according to this repo: https://github.com/ant-media/StreamApp/tree/master/src/main/webapp
-
-### 1) Synch device with a TimeServer
-It is required for both publisher and player devices to be in synchronization in terms of time for calculating the difference. We use NTP time provider for the tests, it is the default time provider for mostly used operating systems by default.
-
-#### If the time servers can't be used:
-Manuel synchronization can be done via our player_with_timestamp.html.
 
 In the page you will see that there is a publisher and player offset. 
 
