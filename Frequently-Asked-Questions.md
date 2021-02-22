@@ -203,7 +203,7 @@ When you added domain address in your hosts file, you need run `enable_ssl.sh` s
 
 `/usr/local/antmedia/enable_ssl.sh -f ams.crt -p ams.key -d domain.com`
 
-## How to create a Chain Certificate?
+## How to install custom ssl by building full chain certificate ?
 
 The most important reason to upload your Intermediate certificate with your SSL certificate is because the browser attempts to verify if your SSL certificate is real.
 
