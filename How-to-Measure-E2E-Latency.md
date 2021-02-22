@@ -1,5 +1,5 @@
 
-### Methodology Measuring End to End Latency
+### Methodology
 Here is a way to measure E2E latency between publisher and player. 
 1. Draw the timestamp(publish time) onto the stream canvas while broadcasting the stream.
 2. Draw the timestamp(play time) onto the stream canvas while playing the stream. 
