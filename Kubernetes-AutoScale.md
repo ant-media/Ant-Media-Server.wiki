@@ -15,7 +15,7 @@ You are going to see a screen exactly like the output below.
 
 `kube-system   metrics-server-5bb577dbd8-7f58c           1/1     Running   7          23h`
 
-## Metric Server Installation
+### 1. Metric Server Installation
 
 For this, download the components.yaml file on the master.
 ```
@@ -49,6 +49,8 @@ The output of the command should be as follows.
 ```
 v1beta1.metrics.k8s.io                 kube-system/metrics-server   True        21h
 ```
+### 2. Configuring Horizontal Pod Autoscaling
+
 If everything is fine, let's make a small change in our yaml file in Ant Media Server.
 ```
 kubectl edit deployment ant-media-server
