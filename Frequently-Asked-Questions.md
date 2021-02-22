@@ -221,3 +221,7 @@ To give an example for Comodo;
 
 Now, your full chain certificate is `bundle.crt`
 
+#### Common Problems
+```
+java.security.cert.CertPathValidatorException: Trust anchor for certification path not found.
+```
