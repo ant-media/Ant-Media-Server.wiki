@@ -33,7 +33,7 @@ A couple of commons repos should be cloned and build with maven.
   ```
   $ git clone https://github.com/ant-media/red5-plugins.git
   $ cd red5-plugins/tomcat/
-  $ mvn clean install -Dmaven.javadoc.skip=true -Dmaven.test.skip=true
+  $ mvn clean install -Dmaven.javadoc.skip=true -Dmaven.test.skip=true -Dgpg.skip=true
   $ cd ../..
   ```
 ### Building Community Edition
