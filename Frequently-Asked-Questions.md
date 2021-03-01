@@ -193,7 +193,7 @@ Email Address []: contact@antmedia.io
 ```
 **4.** The certificate and private key will be created at the specified location. Then run the `enable_ssl.sh` script as below.
 
-`/usr/local/antmedia/enable_ssl.sh -f ams.crt -p ams.key -d ams_server_ip`
+`/usr/local/antmedia/enable_ssl.sh -f ams.crt -p ams.key -c ams.crt -d ams_server_ip`
 
 **Note:** If you want to use domain address with your local network, you need to add below parameter in `/etc/hosts` file.
 
