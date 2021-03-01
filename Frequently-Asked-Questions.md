@@ -201,7 +201,7 @@ Email Address []: contact@antmedia.io
 
 When you added domain address in your hosts file, you need run `enable_ssl.sh` script as below.
 
-`/usr/local/antmedia/enable_ssl.sh -f ams.crt -p ams.key -d domain.com`
+`/usr/local/antmedia/enable_ssl.sh -f ams.crt -p ams.key -c ams.crt -d domain.com`
 
 ## How to install custom ssl by building full chain certificate ?
 
