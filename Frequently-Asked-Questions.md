@@ -225,3 +225,29 @@ Now, your full chain certificate is `bundle.crt`
 ```
 java.security.cert.CertPathValidatorException: Trust anchor for certification path not found.
 ```
+
+## How can I change default HTTP port(5080)?
+You can use a specific HTTP port instead of 5080. You just need to change below parameters:
+1. Change `http.port` in `/AMS-FOLDER/conf/red5.properties`
+```
+http.port=5080 // You need to change `5080` port what you want
+```
+2. Change `RequestDispatherFilter` parameter in `/AMS-FOLDER/webapps/root/WEB-INF/web.xml` as below:
+```
+  	<servlet>
+	  <servlet-name>RequestDispatherFilter</servlet-name>
+	  <servlet-class>io.antmedia.console.servlet.ProxyServlet</servlet-class>
+	  <init-param>
+	    <param-name>targetUri</param-name>
+	    <param-value>http://localhost:5080/{_path}</param-value>  // You need to change `5080` port what you want
+	  </init-param>
+	  <init-param>
+	    <param-name>log</param-name>
+	    <param-value>false</param-value>
+	  </init-param>
+	  <init-param>
+	  	<param-name>forwardip</param-name>
+	  	<param-value>false</param-value>
+	  </init-param>
+	</servlet>
+```
