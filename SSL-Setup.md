@@ -31,14 +31,14 @@ Call the enable_ssl.sh with your domain name
 sudo ./enable_ssl.sh -d example.com
 ```
 
-`enable_ssl.sh` script supports external fullchain.pem and privkey.pem files as in the following format
+`enable_ssl.sh` script supports external fullchain.pem, chain.pem and privkey.pem files as in the following format
 ```
-sudo ./enable_ssl.sh -f {FULL_CHAIN_FILE} -p {PRIVATE_KEY_FILE} -d {DOMAIN_NAME} 
+sudo ./enable_ssl.sh -f {FULL_CHAIN_FILE} -p {PRIVATE_KEY_FILE} -c {CHAIN_FILE} -d {DOMAIN_NAME} 
 ```
 Ex:	
 ```
-sudo ./enable_ssl.sh -f yourdomain.crt -p yourdomain.key -d yourdomain.com
-sudo ./enable_ssl.sh -f yourdomain.pem -p yourdomain.key -d yourdomain.com
+sudo ./enable_ssl.sh -f yourdomain.crt -p yourdomain.key -c yourdomainchain.crt -d yourdomain.com
+sudo ./enable_ssl.sh -f yourdomain.pem -p yourdomain.key -c yourdomainchain.pem -d yourdomain.com
 ```
 	
 _If you disable any service that binds to 80 port such as Apache Web Server, enable it again_
