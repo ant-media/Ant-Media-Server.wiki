@@ -258,11 +258,11 @@ We are using [JJWT Library](https://github.com/jwtk/jjwt) for Ant Media Server S
 
 ### Generate Publish/Play JWT Token
 
-Let's assume that our secret key is `zautXStXM9iW3aD3FuyPH0TdK4GHPmHq` so that we just need to create a JWT token. Luckily, there are plenty of libraries available at [Libraries for JWT](https://jwt.io/#libraries-io) for your development. For our case, we will just use [Debugger at JWT](https://jwt.io/#debugger-io)
+Let's assume that our secret key is `zautXStXM9iW3aD3FuyPH0TdK4GHPmHq` so that we just need to create a JWT token. Luckily, there are plenty of libraries available at [Libraries for JWT](https://jwt.io/#libraries-io) for your development. For our case, we will just use [Debugger at JWT](https://jwt.io/#debugger-io).
 
 <img src="images/generate-jwt-stream-token.png?raw=true" alt="">
 
-As shown above, we use HS256 as algorithm and use our secret key zautXStXM9iW3aD3FuyPH0TdK4GHPmHq to generate the token. So that our JWT token to access the REST API is
+As shown above, we use HS256 as algorithm and use our secret key zautXStXM9iW3aD3FuyPH0TdK4GHPmHq to generate the token. So that our JWT token to access the REST API is:
 ```
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdHJlYW1JZCI6InN0cmVhbTEiLCJ0eXBlIjoicHVibGlzaCJ9.9otWqr4qTvh8afoBOifR9t9wkeaFQ3FcjMNtPuC2WKk
 ```
@@ -271,3 +271,58 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdHJlYW1JZCI6InN0cmVhbTEiLCJ0eXBlIjoicHV
 Even if it's not necessary to have the payload, there are really useful options that can be used. For instance, you can use exp(expiration time) for JWT token. In order to get more information for the structure, please visit to [Introduction to JWT](https://jwt.io/introduction). Anyway, let me give an example about JWT Token with Expiration Time.
 
 <img src="images/generate-jwt-stream-token-with-expiration.png?raw=true" alt="">
+
+As shown above, the expiration time of the token is Mar 08, 2021 02:14:08 GMT+3. It means that you can use the generated token until the expiration time. The unit of expiration time is [unix timestamp](https://www.unixtimestamp.com/). When it expires, the JWT token becomes invalid.
+
+### Generate Publish/Play JWT Token with REST API
+
+You can also generate Publish/Play JWT Token with REST API. The Server creates JWT tokens with [getJwtTokenV2](https://antmedia.io/rest/#/BroadcastRestService/getJwtTokenV2) Rest Service getting `streamId`, `expireDate` and `type` parameters with query parameters. Service returns `tokenId` and other parameters. It is important that `streamId` and `type` parameters should be defined properly. Because `tokenId` needs to match with both `streamId` and `type`.
+
+**The sample JWT token creation service URL in Publish Scenario:**
+```
+http://[IP_Address]:5080/<Application_Name>/rest/v2/broadcasts/<Stream_Id>/jwt-token?expireDate=<Expire_Date>&type=publish
+```
+**The sample JWT token creation service URL in Play Scenario:**
+```
+http://[IP_Address]:5080/<Application_Name>/rest/v2/broadcasts/<Stream_Id>/jwt-token?expireDate=<Expire_Date>&type=play
+```
+Expire Date format is Unix Timestamp. Check also -> https://www.epochconverter.com/
+
+**RTMP URL usage:**
+```
+rtmp://[IP_Address]/<Application_Name>/streamID?token=tokenId
+```
+
+Here is OBS setting for the JWT Token:
+
+<img src="images/ant-media-server-one-time-token.png?raw=true" alt="">
+
+
+**Live Stream / VoD URL usage:**
+```
+http://[IP_Address]/<Application_Name>/streams/streamID.mp4?token=tokenId
+http://[IP_Address]/<Application_Name>/streams/streamID.m3u8?token=tokenId
+http://[IP_Address]/<Application_Name>/play.html?name=streamID&playOrder=hls&token=tokenId
+```
+
+**WebRTC Publish/Play usages:**
+
+_-Playing usage:_ Again the JWT token parameter should be inserted to play WebSocket message. Also please have a look at the principles described in the [WebRTC playing wiki page](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-WebSocket-Messaging-Details#playing-webrtc-stream).
+```
+{
+command : "play",
+streamId : "stream1",
+token : "tokenId",
+}
+```
+
+_-Publishing usage:_ Again the JWT token parameter should be inserted to publish WebSocket message. Also please have a look at the principles described in the [WebRTC publishing wiki page](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-WebSocket-Messaging-Details#publishing-webrtc-stream).
+```
+{
+command : "publish",
+streamId : "stream1",
+token : "tokenId",
+}
+```
+
+**This feature is available in Ant Media Server 2.4+ versions.**
