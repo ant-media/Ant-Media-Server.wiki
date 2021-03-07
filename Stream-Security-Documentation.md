@@ -262,7 +262,7 @@ Let's assume that our secret key is `zautXStXM9iW3aD3FuyPH0TdK4GHPmHq` so that w
 
 <img src="images/generate-jwt-stream-token.png?raw=true" alt="">
 
-As shown above, we use HS256 as algorithm and use our secret key zautXStXM9iW3aD3FuyPH0TdK4GHPmHq to generate the token. So that our JWT token to access the REST API is:
+As shown above, we use HS256 as algorithm and use our secret key `zautXStXM9iW3aD3FuyPH0TdK4GHPmHq` to generate the token. So that our JWT token to access the REST API is:
 ```
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdHJlYW1JZCI6InN0cmVhbTEiLCJ0eXBlIjoicHVibGlzaCJ9.9otWqr4qTvh8afoBOifR9t9wkeaFQ3FcjMNtPuC2WKk
 ```
