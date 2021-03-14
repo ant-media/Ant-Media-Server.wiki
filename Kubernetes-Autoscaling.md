@@ -67,7 +67,7 @@ Let's check the accuracy of the value we entered using the command below.
 ```
 kubectl describe deployment/ant-media-server
 ```
-Now that the deployment is running, we're going to create a Horizontal Pod Autoscaler for it. To create this, you are able to run the following command.
+Now that the deployment is running, we're going to create a Horizontal Pod Autoscaler for it. To create this, you may run the following command.
 ```
 kubectl autoscale deployment ant-media-server --cpu-percent=60 --min=1 --max=10
 ```
@@ -77,14 +77,14 @@ or you can use the following yaml file.
 
 In the above configuration, we set the CPU average as 60% and we set the pods as min 1 and maximum 10. A new pod will be created every time the CPU avarage passes 60%.
 
-You can see the general situation in the following output.
+You can monitorize the situation in the following output.
 ```
 root@k8s-master:~# kubectl get hpa
 NAME               REFERENCE                     TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
 ant-media-server   Deployment/ant-media-server   3%/60%   1         10         1          20h
 ```
 
-New pods are going to be created when we start giving load and the cpu starts to go above 60%. When the cpu avarage value is below 60%, then the pods are going to be terminated according to the load.
+New pods are going to be created when we start loading and the cpu exceeds 60%. When the cpu avarage value decreases below 60%, then the pods are going to be terminated.
 ```
 root@k8s-master:~# kubectl get hpa
 NAME               REFERENCE                     TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
