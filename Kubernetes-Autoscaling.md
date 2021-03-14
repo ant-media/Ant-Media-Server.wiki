@@ -1,17 +1,17 @@
-You are able to scale automatically the clusters you create by using Kubernetes to optimize resource usage. You are able to do this manually, however, Horizontal Pod Autoscaler is a built-in component that can do this automatically.
+You are able to scale the clusters you created by using Kubernetes automatically to optimize resource usage. You can do this manually, however, Horizontal Pod Autoscaler is a built-in component that can do this automatically.
 
 Kubernetes has to have a Metrics Server to collect the metrics of the pods. To provide metric via the Metrics API, a metric server monitoring must be deployed on the cluster. Horizontal Pod Autoscaler uses this API to collect metrics.
 
-Don't forget to change your deployment name according to yours before starting how it is done.
+Before starting this guide, don't forget to initialize your deployment name.
 
-In Metric Server installation, cloud providers usually come as deployed, if you are using custom a kubernetes or a non-deployed structure, you must deploy to the metric server.
+Metric Server is usually deployed by the cloud providers. If you are using a custom Kubernetes or the Metric Server is not deployed by your cloud provider you should deploy it manually.
 
 We can check if metric-server is installed using the command below.
 
 ```
 kubectl get pods --all-namespaces | grep -i "metric"
 ```
-You are going to see a screen exactly like the output below.
+You are going to see an output exactly like the below.
 
 `kube-system   metrics-server-5bb577dbd8-7f58c           1/1     Running   7          23h`
 
@@ -37,7 +37,7 @@ spec:
          - --kubelet-use-node-status-port
          image: k8s.gcr.io/metrics-server/metrics-server:v0.4.2
 ```
-Now let's deploy the yaml file that we make changes on it.
+Now let's deploy the yaml file that we made changes.
 ```
 kubectl apply -f components.yaml
 ```
