@@ -38,7 +38,7 @@ You just need to `playlist` and `playListItemList` in Broadcast.
 
 Here is the sample create Playlist CURL command:
 ```
-curl -X POST -H "Content-Type: application/json" "https://{domain:port}/{application}/rest/v2/broadcasts/create" -d '{ "name":"testtttttt", "playListItemList":[ { "streamUrl": "https://filesamples.com/samples/video/mp4/sample_1280x720.mp4", "type": "VoD" } ], "type":"playlist" }'
+curl -X POST -H "Content-Type: application/json" "https://{domain:port}/{application}/rest/v2/broadcasts/create" -d '{ "name":"testtttttt", "playListItemList":[ { "streamUrl": "http://SAMPLE_STREAM_URL.com/sample.mp4", "type": "VoD" } ], "type":"playlist" }'
 ```
 
 ## How to play Linear Live Streaming?
