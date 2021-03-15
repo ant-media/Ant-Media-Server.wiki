@@ -24,9 +24,9 @@ Click “New Live Stream > Playlist” as shown above.
 
 Just type the Playlist name and Playlist URL into the fields and click “Create” button.
 
-![Create Playlist with URL](https://antmedia.io/wp-content/uploads/2020/06/ant-media-server-create-playlist.png)
+![Create Playlist with URL](https://antmedia.io/wp-content/uploads/2021/03/ant-media-server-create-playlist.png)
 
-> Note: Please make sure your streams can be accessible with AMS.
+> Note: Please make sure your VoD files can be accessible with AMS.
 
 ## How to Build your online TV channel in AMS?
 
@@ -34,47 +34,11 @@ You can build your online TV channel with Ant Media Server. You just need mp4 fi
 
 ## How can I use Playlist API?
 
-You can call playlist with REST API. We have [REST APIs](https://antmedia.io/rest/#/Playlist%20Rest%20Service) with CRUD processes.
+You just need to `playlist` and `playListItemList` in Broadcast.
 
-
-
- Here are the sample code snippets:
-```json
-{
-"playlistId":"testPlaylistId",
-"currentPlayIndex":0,
-"playlistName":"playlistName",
-"broadcastItemList":[{
-	"streamId":"testStreamID",
-	"hlsViewerCount":0,
-	"webRTCViewerCount":0,
-	"rtmpViewerCount":0,
-	"mp4Enabled":0,
-	"name":"testPlaylistName",
-	"streamUrl":"http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
-	"type":"VoD"},
-	{
-	"streamId":"testStreamID",
-	"hlsViewerCount":0,
-	"webRTCViewerCount":0,
-	"rtmpViewerCount":0,
-	"mp4Enabled":0,
-	"name":"testPlaylistName",
-	"streamUrl":"http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
-	"type":"VoD"},
-	{
-	"streamId":"testStreamID",
-	"hlsViewerCount":0,
-	"webRTCViewerCount":0,
-	"rtmpViewerCount":0,
-	"mp4Enabled":0,
-	"name":"testPlaylistName",
-	"streamUrl":"http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
-	"type":"VoD"}
-	],
-"creationDate":111,
-"duration":1111
-}
+Here is the sample create Playlist CURL command:
+```
+curl -X POST -H "Content-Type: application/json" "https://{domain:port}/{application}/rest/v2/broadcasts/create" -d '{ "name":"testtttttt", "playListItemList":[ { "streamUrl": "https://filesamples.com/samples/video/mp4/sample_1280x720.mp4", "type": "VoD" } ], "type":"playlist" }'
 ```
 
 ## How to play Linear Live Streaming?
