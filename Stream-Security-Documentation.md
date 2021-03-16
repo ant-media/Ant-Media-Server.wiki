@@ -4,7 +4,7 @@ This guide explains stream security options in Ant Media Server. Briefly, Stream
 3. [CORS Filter](#3-cors-filter) 
 4. [Hash-Based Token](#4-hash-based-token)
 5. [Publisher IP Filter](#5-publisher-ip-filter)
-6. [JWT Stream Security Filter](#6-jwt-stream-security-filter) [BETA]
+6. [JWT Stream Security Filter](#6-jwt-stream-security-filter) [Draft]
 
 ## 1. Enable/Disable Accepting Undefined Streams
 
