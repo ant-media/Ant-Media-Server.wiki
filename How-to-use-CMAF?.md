@@ -1,3 +1,9 @@
+## What Is CMAF (Common Media Application Format)? 
+
+Common Media Application Format (CMAF) is basically a new format to simplify the delivery of HTTP-based streaming media. It is an emerging standard to help reduce cost, complexity and provide latency around 3-5 secs in streaming. 
+
+[![Image](https://i0.wp.com/antmedia.io/wp-content/uploads/2020/11/126611-CMAF-Fig1-ORG.jpg)](https://i0.wp.com/antmedia.io/wp-content/uploads/2020/11/126611-CMAF-Fig1-ORG.jpg)
+
 ## How to use CMAF?
 Firstly, you need to enable it on your application’s configuration file. Let’s assume that you’ve already running Ant Media Server v.2.2 Enterprise on your server then we’re going to use WebRTCAppEE for CMAF streaming.
 
