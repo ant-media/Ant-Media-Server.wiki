@@ -7,15 +7,15 @@ Common Media Application Format (CMAF) is basically a new format to simplify the
 ## How to use CMAF?
 Firstly, you need to enable it on your application’s configuration file. Let’s assume that you’ve already running Ant Media Server v.2.2 Enterprise on your server then we’re going to use WebRTCAppEE for CMAF streaming.
 
-Open the following file with your favorite editor
+1. Open the following file with your favorite editor
 ```
 /usr/local/antmedia/webapps/WebRTCAppEE/WEB-INF/red5-web.properties
 ```
-Enable DASH by adding following property to the file above
+2. Enable DASH by adding following property to the file above
 ```
 settings.dashMuxingEnabled=true
 ```
-Restart the Ant Media Server
+3. Restart the Ant Media Server
 ```
 sudo service antmedia restart
 ```
