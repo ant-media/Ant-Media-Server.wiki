@@ -1,21 +1,32 @@
-How to use CMAF?
+## How to use CMAF?
 Firstly, you need to enable it on your application’s configuration file. Let’s assume that you’ve already running Ant Media Server v.2.2 Enterprise on your server then we’re going to use WebRTCAppEE for CMAF streaming.
 
 Open the following file with your favorite editor
+```
 /usr/local/antmedia/webapps/WebRTCAppEE/WEB-INF/red5-web.properties
+```
 Enable DASH by adding following property to the file above
+```
 settings.dashMuxingEnabled=true
+```
 Restart the Ant Media Server
+```
 sudo service antmedia restart
-Send WebRTC stream to Ant Media Server on WebRTC publisher page. Let’s assume your stream id is “stream1”
+```
+Send WebRTC stream to Ant Media Server on WebRTC publisher page. Let’s assume your stream id is `“stream1”`
+```
 https://YOUR_DOMAIN:5443/WebRTCAppEE
+```
 Play the stream with CMAF on the following url
+```
 https://YOUR_DOMAIN:5443/WebRTCAppEE/play.html?id=stream1&playOrder=dash
+```
 Measure the latency. You’ll see something between 3-5 secs. Let us give further configuration parameters for DASH muxing.
-
+```
 settings.dashSegDuration : Duration of segments in DASH. Default value is 2
 settings.dashFragmentDuration : Duration of fragments. Default value is 0.5
 settings.dashTargetLatency : Target latency for measurement. Default value is 3.5.
 settings.dashWindowSize :  DASH window size. Number of files in manifest. Default value is 5
 settings.dashExtraWindowSize : DASH extra window size. Number of segments kept outside of the manifest before removing from disk. Default value is 5
 settings.deleteDASHFilesOnEnded : Delete DASH files after streaming is ended.  Default value is true
+```
