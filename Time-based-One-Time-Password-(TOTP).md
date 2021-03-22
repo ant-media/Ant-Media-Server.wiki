@@ -8,36 +8,34 @@ You can enable TOTP using Management Panel or in configuration file as
 You can also set TOTP period in seconds in configuration file as
 `settings.timeTokenPeriod=60`
 
+![](images/totp_enabling.png)  
+
 ## Subscriber Operations
-You should create subscribers and assign them a base 32 secret to each subscriber. A secret should be in length of multiple of 8 characters.
-You can create, delete, list subscribers using REST API as follows:
-### Create Subscriber
+After enabling TOP in the server the following operations should be performed to publish or play by using TOTP.
+1. Admin creates a new subscriber (publisher or player) by using this [REST Method](https://antmedia.io/rest/#/BroadcastRestService/addSubscriber). You should assign a base 32 secret to each subscriber at the creation. A secret should be in length of multiple of 8 characters.
+
+Here is the curl example for publisher type subscriber creation.
 `curl -X POST -H "Accept: Application/json" -H "Content-Type: application/json" http://localhost:5080/WebRTCAppEE/rest/v2/broadcasts/stream1/subscribers -d '{"subscriberId":"publisherA", "b32Secret":"mysecret", "type":"publish"}'`
 
-or
+Here is the curl example for player type subscriber creation.
 
 `curl -X POST -H "Accept: Application/json" -H "Content-Type: application/json" http://localhost:5080/WebRTCAppEE/rest/v2/broadcasts/stream1/subscribers -d '{"subscriberId":"playerB", "b32Secret":"mysecret", "type":"play"}'`
 
-### Delete subscriber
-`curl -X DELETE -H "Accept: Application/json" -H "Content-Type: application/json"
-http://localhost:5080/WebRTCAppEE/rest/v2/broadcasts/stream1/subscribers/publisherA`
+2. Subscriber(Publisher or Player) needs to have a TOTP token to publish or play the stream. This token should be created using subscriber secret key. Here is an example page that creates TOTP.
 
-### Delete all subscribers
-`curl -X DELETE -H "Accept: Application/json" -H "Content-Type: application/json" http://localhost:5080/WebRTCAppEE/rest/v2/broadcasts/stream1/subscribers`
-### List All Subscribers
-`curl -i -H "Accept: Application/json" -X GET
-"http://localhost:5080/WebRTCAppEE/rest/v2/broadcasts/stream1/subscribers/list/0/5"`
-
-## Publish Play Stream
-A subscriber (publisher or player) should pass subscriber id and generated TOTP to publish or play.
-### Publish URL
+3. Subscriber(Publisher or Player) can request publish or play using the created TOTP. 
+Here is an example of a publish request URL:
 `http://localhost:5080/WebRTCAppEE/?subscriberId=publisherA&subscriberCode=​ 440456`
 
-### Player URL
+Here is an example of a play request.
 `http://localhost:5080/WebRTCAppEE/?subscriberId=playerB&subscriberCode=​ 438610`
 
+![](images/totp_messages.png)  
+
+You can find create, delete, list REST Methods references from [REST API Reference] (https://antmedia.io/rest)
+
 ## Subscriber Statistics
-You can get the stats for each subscriber with the following REST method.
+You can also get the some statistics like connection events, average bitrate for each subscriber with the following REST method.
 
 `curl -i -H "Accept: Application/json" -X GET "http://localhost:5080/WebRTCAppEE/rest/v2/broadcasts/stream1/subscriber-stats/list/0/5"`
 
