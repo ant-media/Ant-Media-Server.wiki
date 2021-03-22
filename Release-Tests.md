@@ -1,10 +1,10 @@
 Ant Media Server is continuously tested in different levels and periods. 
 
 Test Levels:
-_- Unit & Component tests:_ Run on CI/CD environment automatically for each commit
-_- Integration tests:_ Run on CI/CD environment automatically for each commit
-_- Cluster tests:_ Run on CI/CD environment automatically for each commit
-_- Release tests:_ Partially automatic and intersect wit other level tests. Some test are manual.
+- _Unit & Component tests:_ Run on CI/CD environment automatically for each commit
+- _Integration tests:_ Run on CI/CD environment automatically for each commit
+- _Cluster tests:_ Run on CI/CD environment automatically for each commit
+- _Release tests:_ Partially automatic and intersect wit other level tests. Some test are manual.
 
 # Release Tests:
 ## Startup & Graceful Shutdown Test 
@@ -36,4 +36,4 @@ This test performed with the following steps:
 - Check adaptive setting is kept
 - Check SSL is kept
 - Check License Key is kept
-**- Repeat installation test for cluster mode **
+- **Repeat installation test for cluster mode **
