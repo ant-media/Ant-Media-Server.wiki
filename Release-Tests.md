@@ -1,15 +1,16 @@
 Ant Media Server is continuously tested in different levels and periods. 
 
 Test Levels:
-Unit & Component tests: Run on CI/CD environment automatically for each commit
-Integration tests: Run on CI/CD environment automatically for each commit
-Cluster tests:  Run on CI/CD environment automatically for each commit
-Release tests: Partially automatic and intersect wit other level tests. Some test are manual.
+_- Unit & Component tests:_ Run on CI/CD environment automatically for each commit
+_- Integration tests:_ Run on CI/CD environment automatically for each commit
+_- Cluster tests:_ Run on CI/CD environment automatically for each commit
+_- Release tests:_ Partially automatic and intersect wit other level tests. Some test are manual.
 
 # Release Tests:
 ## Startup & Graceful Shutdown Test 
 This is for testing server startup and shutdown scenarios. This is performed in Integration tests automatically.
-## Upgraded Libraries Test: This is is for testing the capabilities of the upgraded 3rd party libraries or running environment (like Tomcat, Java, OS etc) in new release. This test performed in Integration tests automatically.
+## Upgraded Libraries Test:
+This is is for testing the capabilities of the upgraded 3rd party libraries or running environment (like Tomcat, Java, OS etc) in new release. This test performed in Integration tests automatically.
 
 # Performance Tests (Partially automatic)
 These test are performed to determine the following metrics:
