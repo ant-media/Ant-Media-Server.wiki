@@ -36,4 +36,4 @@ This test performed with the following steps:
 - Check adaptive setting is kept
 - Check SSL is kept
 - Check License Key is kept
-- **Repeat installation test for cluster mode **
+- **Repeat installation test for cluster mode**
