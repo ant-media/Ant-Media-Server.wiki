@@ -21,7 +21,7 @@ Here is the curl example for player type subscriber creation.
 
 `curl -X POST -H "Accept: Application/json" -H "Content-Type: application/json" http://localhost:5080/WebRTCAppEE/rest/v2/broadcasts/stream1/subscribers -d '{"subscriberId":"playerB", "b32Secret":"mysecret", "type":"play"}'`
 
-2. Subscriber(Publisher or Player) needs to have a TOTP token to publish or play the stream. This token should be created using subscriber secret key. Here is an example page that creates TOTP.
+2. Subscriber(Publisher or Player) needs to have a TOTP token to publish or play the stream. This token should be created using subscriber secret key. [Here](https://totp.danhersam.com) is an example page that creates TOTP.
 
 3. Subscriber(Publisher or Player) can request publish or play using the created TOTP. 
 Here is an example of a publish request URL:
