@@ -4,7 +4,7 @@ Test Levels:
 - _Unit & Component tests:_ Run on CI/CD environment automatically for each commit
 - _Integration tests:_ Run on CI/CD environment automatically for each commit
 - _Cluster tests:_ Run on CI/CD environment automatically for each commit
-- _Release tests:_ Partially automatic and intersect wit other level tests. Some test are manual.
+- _Release tests:_ Partially automatic and intersect with other test levelss. Some tests are manual for now but will be automatized.
 
 # Release Tests:
 ## Startup & Graceful Shutdown Test 
