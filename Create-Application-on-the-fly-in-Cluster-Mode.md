@@ -2,6 +2,12 @@ Ant Media Server supports application deployment on the fly in cluster mode as w
 
 ### Create Application
 Web panel has the following REST method to create application.
+```
+@POST
+@Path("/applications")
+@Produces(MediaType.APPLICATION_JSON)
+public Result createApplication(@QueryParam("appName") String appName) {
+```
 
 It means that you can call the following method to create an application with curl. Please take a look at the answer here to learn how to access web panel REST methods programmatically
 ```
