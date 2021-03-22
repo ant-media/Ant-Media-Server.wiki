@@ -14,20 +14,23 @@ You can also set TOTP period in seconds in configuration file as
 After enabling TOP in the server the following operations should be performed to publish or play by using TOTP.
 1. Admin creates a new subscriber (publisher or player) by using this [REST Method](https://antmedia.io/rest/#/BroadcastRestService/addSubscriber). You should assign a base 32 secret to each subscriber at the creation. A secret should be in length of multiple of 8 characters.
 
-Here is the curl example for publisher type subscriber creation.
-`curl -X POST -H "Accept: Application/json" -H "Content-Type: application/json" http://localhost:5080/WebRTCAppEE/rest/v2/broadcasts/stream1/subscribers -d '{"subscriberId":"publisherA", "b32Secret":"mysecret", "type":"publish"}'`
+> _Curl example for publisher type subscriber creation._
 
-Here is the curl example for player type subscriber creation.
+> `curl -X POST -H "Accept: Application/json" -H "Content-Type: application/json" http://localhost:5080/WebRTCAppEE/rest/v2/broadcasts/stream1/subscribers -d '{"subscriberId":"publisherA", "b32Secret":"mysecret", "type":"publish"}'`
 
-`curl -X POST -H "Accept: Application/json" -H "Content-Type: application/json" http://localhost:5080/WebRTCAppEE/rest/v2/broadcasts/stream1/subscribers -d '{"subscriberId":"playerB", "b32Secret":"mysecret", "type":"play"}'`
+> _Curl example for player type subscriber creation._
+
+> `curl -X POST -H "Accept: Application/json" -H "Content-Type: application/json" http://localhost:5080/WebRTCAppEE/rest/v2/broadcasts/stream1/subscribers -d '{"subscriberId":"playerB", "b32Secret":"mysecret", "type":"play"}'`
 
 2. Subscriber(Publisher or Player) needs to have a TOTP token to publish or play the stream. This token should be created using subscriber secret key. [Here](https://totp.danhersam.com) is an example page that creates TOTP.
 
 3. Subscriber(Publisher or Player) can request publish or play using the created TOTP. 
-Here is an example of a publish request URL:
+Example of a publish request URL:
+
 `http://localhost:5080/WebRTCAppEE/?subscriberId=publisherA&subscriberCode=​ 440456`
 
-Here is an example of a play request.
+Example of a play request.
+
 `http://localhost:5080/WebRTCAppEE/?subscriberId=playerB&subscriberCode=​ 438610`
 
 ![](images/totp_messages.png)  
