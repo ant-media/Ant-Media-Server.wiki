@@ -5,7 +5,7 @@ XSplit is a free and open source software for live streaming and video recording
 Step by step guide;	
 
 ### 1. Install the XSplit
-Download Open Broadcaster Software from [xsplit.com](https://www.xsplit.com) and Install it. It is only available in Windows 7 or newer.
+Download XSplit from [xsplit.com](https://www.xsplit.com) and Install it. It is only available in Windows 7 or newer.
 
 ### 2. Provide Sources
 When you open the XSplit, it will ask the canvas option for different purposes. They are easy to manipulate with drag and drop. It has some useful features for streaming, for further information you can google about [XSplit tutorial](https://www.google.com/search?q=XSplit+tutorial).
