@@ -4,12 +4,15 @@ Test Levels:
 - _Unit & Component tests:_ Run on CI/CD environment automatically for each commit
 - _Integration tests:_ Run on CI/CD environment automatically for each commit
 - _Cluster tests:_ Run on CI/CD environment automatically for each commit
-- _Release tests:_ Partially automatic and intersect with other test levelss. Some tests are manual for now but will be automatized.
+- _Release tests:_ Partially automatic and intersect with other test levels. Some tests are manual for now but will be automatized.
 
-# Release Tests:
+In this document we tell the release tests that are made on release candidates before releasing the formal version.
+
+# Release Tests
 ## Startup & Graceful Shutdown Test 
 This is for testing server startup and shutdown scenarios. This is performed in Integration tests automatically.
-## Upgraded Libraries Test:
+
+## Upgraded Libraries Test
 This is is for testing the capabilities of the upgraded 3rd party libraries or running environment (like Tomcat, Java, OS etc) in new release. This test performed in Integration tests automatically.
 
 ## Performance Tests (Partially automatic)
