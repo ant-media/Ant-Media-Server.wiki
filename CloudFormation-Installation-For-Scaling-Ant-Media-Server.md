@@ -1,5 +1,8 @@
 Now let's start on to the CloudFormation setup and continue step by step.
 
+[Watch the YouTube Video: Setting up an Ant Media Server Scaling Solution with CloudFormation In 5 minutes](https://www.youtube.com/watch?v=y7bP0u0jQRQ)
+
+
 **1.** Firstly, let's subscribe to the Ant Media Server on the Amazon Marketplace. Open the link: https://aws.amazon.com/marketplace/pp/B07569Y9SJ/ then please proceed by clicking “Continue to Subscribe” button.
 
 ![cloudformation](images/cloudformation/cloudformation-marketplace-1.png)
