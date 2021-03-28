@@ -11,10 +11,16 @@ Firstly, you need to enable it on your applicationâ€™s configuration file. Letâ€
 ```
 /usr/local/antmedia/webapps/WebRTCAppEE/WEB-INF/red5-web.properties
 ```
-**2.** Enable DASH by adding following property to the file above
+**2.** Enable DASH by adding following property to the file above. 
 ```
 settings.dashMuxingEnabled=true
 ```
+If you want to enable LL-HLS(experimental feature), you also need to set the following properties.
+
+```
+settings.dash.llHlsEnabled=true
+```
+
 **3.** Restart the Ant Media Server
 ```
 sudo service antmedia restart
@@ -46,8 +52,5 @@ settings.dashExtraWindowSize=5
 #Enable low latency dash. This settings is effective if dash is enabled
 settings.dash.llEnabled=true
 ```
-If you want to enable LL-HLS(experimental feature), you also need to set the following properties.
 
-```
-settings.dash.llHlsEnabled=true
-```
+
