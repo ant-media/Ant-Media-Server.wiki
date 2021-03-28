@@ -27,14 +27,24 @@ https://YOUR_DOMAIN:5443/WebRTCAppEE
 ```
 https://YOUR_DOMAIN:5443/WebRTCAppEE/play.html?id=stream1&playOrder=dash
 ```
-Measure the latency. You’ll see something between 3-5 secs. Let us give further configuration parameters for DASH muxing.
+Here are the other properties for CMAF and their default values. If they are not specified in the properties file, you may assume that the following values are in effect
 ```
-settings.dashSegDuration : Duration of segments in DASH. Default value is 2
-settings.dashFragmentDuration : Duration of fragments. Default value is 0.5
-settings.dashTargetLatency : Target latency for measurement. Default value is 3.5.
-settings.dashWindowSize :  DASH window size. Number of files in manifest. Default value is 5
-settings.dashExtraWindowSize : DASH extra window size. Number of segments kept outside of the manifest before removing from disk. Default value is 5
-settings.deleteDASHFilesOnEnded : Delete DASH files after streaming is ended.  Default value is true
+#Duration of segments in mpd files.
+settings.dashSegDuration=6
+#Fragments are a property of fragmented MP4 files. Typically a fragment consists of moof + mdat.
+settings.dashFragmentDuration=0.5
+
+#Target latency
+settings.dashTargetLatency=3.5
+
+#DASH window size. Number of files in manifest
+settings.dashWindowSize=5
+
+#DASH extra window size. Number of segments kept outside of the manifest before removing from disk
+settings.dashExtraWindowSize=5
+
+#Enable low latency dash. This settings is effective if dash is enabled
+settings.dash.llEnabled=true
 ```
 If you want to enable LL-HLS(experimental feature), you also need to set the following properties.
 
