@@ -36,3 +36,8 @@ settings.dashWindowSize :  DASH window size. Number of files in manifest. Defaul
 settings.dashExtraWindowSize : DASH extra window size. Number of segments kept outside of the manifest before removing from disk. Default value is 5
 settings.deleteDASHFilesOnEnded : Delete DASH files after streaming is ended.  Default value is true
 ```
+If you want to enable LL-HLS(experimental feature), you also need to set the following properties.
+
+```
+settings.dash.llHlsEnabled=true
+```
