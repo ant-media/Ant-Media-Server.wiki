@@ -55,6 +55,7 @@
   * [GPU Usage](GPU) 
   * [Server Configuration](Server-Configuration-Documentation) 
   * [App Configuration](Application-Configuration-Documentation)
+    * [How to Generate AppSettings Javadoc](How-to-Generate-AppSettings-Javadoc)
   * [Create New Application](Create-New-Application)
   * [Collect Logs in Cluster](Collect-Logs-in-Cluster)
   * [WebRTC Codecs - H.264 & VP8](WebRTC-Codecs)
