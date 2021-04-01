@@ -1,7 +1,7 @@
 The Ant Media Server configurations can be made directly from the files as well as through the management console. The documentation of all the application settings are provided below.
 
 
-### https://antmedia.io/javadoc/io/antmedia/AppSettings.html
+### [App Settings Documentation](https://antmedia.io/javadoc/io/antmedia/AppSettings.html)
 
 ### Settings File Under Applications
 
