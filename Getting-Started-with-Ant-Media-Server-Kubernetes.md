@@ -2,7 +2,7 @@ Kubernetes as known is the open source container orchestration tool that is wide
 
 ![](images/kubernetes.png)  
 
-Running Ant Media Server is fully about clustering. If you are not familiar with Ant Media Server Clustering & Scaling, please read the [Cluster & Scaling documentation](Clustering-&-Scaling)
+Running Ant Media Server in Kubernetes is fully about clustering. If you are not familiar with Ant Media Server Clustering & Scaling, please read the [Cluster & Scaling documentation](Clustering-&-Scaling)
 
 Btw, the scope of this document is giving you the basics about how to run Ant Media Server Kubernetes Cluster. If you're not familiar with Kubernetes then you can get started with [Kubernetes](https://kubernetes.io/docs/home/) and follow [interactive tutorials](https://kubernetes.io/docs/tutorials/kubernetes-basics/create-cluster/cluster-intro/).
 
