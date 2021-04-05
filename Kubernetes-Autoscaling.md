@@ -78,7 +78,7 @@ kube-system   metrics-server-5bb577dbd8-7f58c           1/1     Running   7     
           args: ["-g", "true", "-s", "true", "-r", "true", "-m", "cluster", "-h", "127.0.0.1"]
           resources:
             requests:
-              cpu: 1000m
+              cpu: 4000m
   ``` 
   Check the accuracy of the value we entered using the command below.
   ```
