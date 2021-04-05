@@ -75,8 +75,6 @@ kube-system   metrics-server-5bb577dbd8-7f58c           1/1     Running   7     
         - name: ant-media-server
           imagePullPolicy: IfNotPresent  # change this value accordingly. It can be Never, Always or IfNotPresent
           image: ant-media-server-enterprise-k8s:test  #change this value according to your image.
-# You basically need to update the mongodb server url(-h) below. You may also need to add -u and -p parameters for
-# specifying mongodb username and passwords respectively 
           args: ["-g", "true", "-s", "true", "-r", "true", "-m", "cluster", "-h", "127.0.0.1"]
           resources:
             requests:
