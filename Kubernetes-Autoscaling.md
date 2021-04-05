@@ -1,33 +1,30 @@
-You are able to scale the clusters you created by using Kubernetes automatically to optimize resource usage. You can do this manually, however, Horizontal Pod Autoscaler is a built-in component that can do this automatically.
+Kubernetes lets you scale the pods automatically to optimize resource usage and make the backend ready according to the load in your service. Kubernetes has a Horizontal Pod Autoscaler which is a built-in component can scale your pods automatically.
 
-Kubernetes has to have a Metrics Server to collect the metrics of the pods. To provide metric via the Metrics API, a metric server monitoring must be deployed on the cluster. Horizontal Pod Autoscaler uses this API to collect metrics.
+Secondly, you should to have a Metrics Server to collect the metrics of the pods. To provide metric via the Metrics API, a metric server monitoring must be deployed on the cluster. Horizontal Pod Autoscaler uses this API to collect metrics.
 
 Before starting this guide, don't forget to initialize your deployment name.
 
-Metric Server is usually deployed by the cloud providers. If you are using a custom Kubernetes or the Metric Server is not deployed by your cloud provider you should deploy it manually.
-
-We can check if metric-server is installed using the command below.
+# Install Metrics Server
+Metric Server is usually deployed by the cloud providers. If you are using a custom Kubernetes or the Metric Server is not deployed by your cloud provider you should deploy it manually as explained below. Firstly, Check if metrics-server is installed using the command below.
 
 ```
 kubectl get pods --all-namespaces | grep -i "metric"
 ```
 You are going to see an output exactly like the below.
 
-`kube-system   metrics-server-5bb577dbd8-7f58c           1/1     Running   7          23h`
+```
+kube-system   metrics-server-5bb577dbd8-7f58c           1/1     Running   7          23h`
+```
 
-### 1. Metric Server Installation
+### Manual Installation
 
-For this, download the components.yaml file on the master.
-```
-wget https://github.com/kubernetes-sigs/metrics-server/releases/latest/download/components.yaml
-```
-and add the following line to line 132 of the file.
-```
---kubelet-insecure-tls
-```
-The lines are going to seem exactly as below.
-```
-spec:
+* Download the components.yaml file on the master.
+  ```
+  wget https://github.com/kubernetes-sigs/metrics-server/releases/latest/download/components.yaml
+  ```
+* Add the following line to line 132 of the file. `--kubelet-insecure-tls` . The lines are going to seem exactly as below.
+  ```
+  spec:
        containers:
        - args:
          - --kubelet-insecure-tls
@@ -36,89 +33,89 @@ spec:
          - --kubelet-preferred-address-types=InternalIP,ExternalIP,Hostname
          - --kubelet-use-node-status-port
          image: k8s.gcr.io/metrics-server/metrics-server:v0.4.2
-```
-Now let's deploy the yaml file that we made changes.
-```
-kubectl apply -f components.yaml
-```
-Let's check whether everything is working properly.
-```
-kubectl get apiservices |grep "v1beta1.metrics.k8s.io"
-```
-The output of the command should be as follows.
-```
-v1beta1.metrics.k8s.io                 kube-system/metrics-server   True        21h
-```
-### 2. Configuring Horizontal Pod Autoscaling
+  ```
+* Deploy the yaml file that we have made changes.
+  ```
+  kubectl apply -f components.yaml
+  ```
+* Check whether everything is working properly.
+  ```
+  kubectl get apiservices |grep "v1beta1.metrics.k8s.io"
+  ```
+  The output of the command should be as follows.
+  ```
+  v1beta1.metrics.k8s.io                 kube-system/metrics-server   True        21h
+  ```
 
-If everything is fine, let's make a small change in our yaml file in Ant Media Server.
-```
-kubectl edit deployment ant-media-server
-```
-Edit and save the following lines under the container according to yourself.
-```
-        resources:
-          requests:
-            cpu: 1000m
-```
-> What does 1000m mean: Kubernetes has a new metric called Millicores which is used to measure CPU usage. It is a CPU core divided into 1000 units (milli = 1000). 1000 = 1 core
+# Create Horizontal Pod Autoscaling
 
-Let's check the accuracy of the value we entered using the command below.
-```
-kubectl describe deployment/ant-media-server
-```
-Now that the deployment is running, we're going to create a Horizontal Pod Autoscaler for it. To create this, you may run the following command.
-```
-kubectl autoscale deployment ant-media-server --cpu-percent=60 --min=1 --max=10
-```
-or you can use the following yaml file.
+* Make a small change in our yaml file in Ant Media Server. `kubectl edit deployment ant-media-server`.  Edit and save the following lines under the container according to yourself. Before proceeding let us tell about Millicores. Millicores is a metric which is used to measure CPU usage. It is a CPU core divided into 1000 units (milli = 1000). 1000 = 1 core. So the below configuration uses 1 cores. 
+  ```
+  resources:
+    requests:
+    cpu: 1000m
+  ```
+  Check the accuracy of the value we entered using the command below.
+  ```
+  kubectl describe deployment/ant-media-server
+  ```
+  Now that the deployment is running, we're going to create a Horizontal Pod Autoscaler for it. 
 
-`kubectl create -f https://raw.githubusercontent.com/ant-media/Scripts/master/kubernetes/ams-k8s-hpa.yaml`
+* Create Horizontal Pod AutoScaling
+  ```
+  kubectl autoscale deployment ant-media-server --cpu-percent=60 --min=1 --max=10
+  ```
+  or you can use the following yaml file.
 
-In the above configuration, we set the CPU average as 60% and we set the pods as min 1 and maximum 10. A new pod will be created every time the CPU avarage passes 60%.
+  ```
+  kubectl create -f https://raw.githubusercontent.com/ant-media/Scripts/master/kubernetes/ams-k8s-hpa.yaml
+  ```
 
-You can monitorize the situation in the following output.
-```
-root@k8s-master:~# kubectl get hpa
-NAME               REFERENCE                     TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
-ant-media-server   Deployment/ant-media-server   3%/60%   1         10         1          20h
-```
+  In the above configuration, we set the CPU average as 60% and we set the pods as min 1 and maximum 10. A new pod will be created every time the CPU average passes 60%.
 
-New pods are going to be created when we start loading and the cpu exceeds 60%. When the cpu avarage value decreases below 60%, then the pods are going to be terminated.
-```
-root@k8s-master:~# kubectl get hpa
-NAME               REFERENCE                     TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
-ant-media-server   Deployment/ant-media-server   52%/60%   1         10         4          20h
-```
-We can check the number of pods running using the following command.
-```
-root@k8s-master:~# kubectl get pods
-NAME                                READY   STATUS    RESTARTS   AGE
-ant-media-server-7b9c6844b9-4dtwj   1/1     Running   0          42m
-ant-media-server-7b9c6844b9-7b8hp   1/1     Running   0          19h
-ant-media-server-7b9c6844b9-9rrwf   1/1     Running   0          18m
-ant-media-server-7b9c6844b9-tdxhl   1/1     Running   0          47m
-mongodb-9b99f5c-x8j5x               1/1     Running   0          20h
-```
+* You can monitor the situation in the following output.
+  ```
+  root@k8s-master:~# kubectl get hpa
+  NAME               REFERENCE                     TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+  ant-media-server   Deployment/ant-media-server   3%/60%   1         10         1          20h
+  ```
 
-### 3. Some of Commands:
+  New pods are going to be created when we start loading and the cpu exceeds 60%. When the cpu average value decreases below 60%, then the pods are going to be terminated.
+  ```
+  root@k8s-master:~# kubectl get hpa
+  NAME               REFERENCE                     TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+  ant-media-server   Deployment/ant-media-server   52%/60%   1         10         4          20h
+  ```
+* Check the number of pods running using the following command.
+  ```
+  root@k8s-master:~# kubectl get pods
+  NAME                                READY   STATUS    RESTARTS   AGE
+  ant-media-server-7b9c6844b9-4dtwj   1/1     Running   0          42m
+  ant-media-server-7b9c6844b9-7b8hp   1/1     Running   0          19h
+  ant-media-server-7b9c6844b9-9rrwf   1/1     Running   0          18m
+  ant-media-server-7b9c6844b9-tdxhl   1/1     Running   0          47m
+  mongodb-9b99f5c-x8j5x               1/1     Running   0          20h
+  ```
 
-It gives information about AutoScale.
+## Utilities
 
-`kubectl get hpa`
-
-We can check the load of pods running using the command below.
-
-`kubctl top nodes`
-
-```
-root@k8s-master:~# kubectl top node
-NAME         CPU(cores)   CPU%   MEMORY(bytes)   MEMORY%   
-k8s-node     111m         5%     717Mi           38%       
-k8s-node-2   114m         5%     1265Mi          68%       
-k8s-node-3   98m          4%     663Mi           35%       
-k8s-node-4   102m         5%     666Mi           35%       
-n8s-master   236m         11%    1091Mi          58%
-```
+* Following command gives information about AutoScale.
+  ```
+  kubectl get hpa
+  ```
+* Check the load of pods running using the command below.
+  ```
+  kubectl top nodes
+  ```
+  prints out something below
+  ```
+  root@k8s-master:~# kubectl top node
+  NAME         CPU(cores)   CPU%   MEMORY(bytes)   MEMORY%   
+  k8s-node     111m         5%     717Mi           38%       
+  k8s-node-2   114m         5%     1265Mi          68%       
+  k8s-node-3   98m          4%     663Mi           35%       
+  k8s-node-4   102m         5%     666Mi           35%       
+  n8s-master   236m         11%    1091Mi          58%
+  ```
 
 
