@@ -48,12 +48,40 @@ kube-system   metrics-server-5bb577dbd8-7f58c           1/1     Running   7     
 
 # Create Horizontal Pod Autoscaling
 
-* Make a small change in our yaml file in Ant Media Server. `kubectl edit deployment ant-media-server`.  Edit and save the following lines under the container according to yourself. Before proceeding let us tell about Millicores. Millicores is a metric which is used to measure CPU usage. It is a CPU core divided into 1000 units (milli = 1000). 1000 = 1 core. So the below configuration uses 1 cores. 
+* Make a small change in our yaml file in Ant Media Server. `kubectl edit deployment ant-media-server`.  Edit and save the following lines under the container according to yourself. Before proceeding let us tell about Millicores. Millicores is a metric which is used to measure CPU usage. It is a CPU core divided into 1000 units (milli = 1000). 1000 = 1 core. So the below configuration uses 4 cores. 
   ```
   resources:
     requests:
-    cpu: 1000m
+    cpu: 4000m
   ```
+  After adding file content should be like as follows
+  ```
+  apiVersion: apps/v1
+  kind: Deployment
+  metadata:
+    name: ant-media-server
+  spec:
+    selector:
+      matchLabels:
+        run: ant-media-server
+    replicas: 1
+    template:
+      metadata:
+        labels:
+          run: ant-media-server
+      spec:
+        hostNetwork: true
+        containers:
+        - name: ant-media-server
+          imagePullPolicy: IfNotPresent  # change this value accordingly. It can be Never, Always or IfNotPresent
+          image: ant-media-server-enterprise-k8s:test  #change this value according to your image.
+# You basically need to update the mongodb server url(-h) below. You may also need to add -u and -p parameters for
+# specifying mongodb username and passwords respectively 
+          args: ["-g", "true", "-s", "true", "-r", "true", "-m", "cluster", "-h", "127.0.0.1"]
+          resources:
+            requests:
+              cpu: 1000m
+  ``` 
   Check the accuracy of the value we entered using the command below.
   ```
   kubectl describe deployment/ant-media-server
