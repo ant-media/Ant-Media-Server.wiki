@@ -84,7 +84,7 @@
 * [Create Application on the fly in Cluster Mode](Create-Application-on-the-fly-in-Cluster-Mode)
 * [Release Tests](https://github.com/ant-media/Ant-Media-Server/wiki/Release-Tests)
 * [Spaceport Volumetric Video](Meet-Spaceport)
- * [Initial Configuration](Initial-Spaceport)
+  * [Initial Configuration](Initial-Configuration)
 
 
 ## Proposals
