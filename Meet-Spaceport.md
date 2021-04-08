@@ -156,7 +156,7 @@ Once the Transformation matrices of all cameras have been calculated, move these
 
 ## 4.  Capture Volumetric Video
 
-You are ready to capture volumetric video. To start the capture process you can use startCapture script under the binaries/spaceport folder. But before running it; you have to change the serial names with your Azure Kinect Sensor Serials in the script. 
+You are ready to capture volumetric video. To start the capture process you can use `startCapture` script under the binaries/spaceport folder. But before running it; you have to change the serial names with your Azure Kinect Sensor Serials in the script. 
 
 And then:
 
