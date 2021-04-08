@@ -114,9 +114,11 @@ To get started you need to:
 Step 1: Choose a computer that will act as a server (this computer may also be a client at the same time), we recommend that it is the most powerful of the available machines.
 
 `Our default setup:`
-`hal: Nvidia GTX 1070 – i7 8700K`
-`marvin1: Nvidia GTX 1060 – i5 7400`
-`marvin2: Nvidia GTX 1060 – i5 7400`
+hal: Nvidia GTX 1070 – i7 8700K
+
+marvin1: Nvidia GTX 1060 – i5 7400
+
+marvin2: Nvidia GTX 1060 – i5 7400
 
 Step 2: Run the `roscore` on the chosen machine (hal).
 
