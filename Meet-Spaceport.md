@@ -103,3 +103,70 @@ In the terminal, you should see similar lines below:
 Step 4: Then please try to ping between all machines
 
 Now, you are ready. After completing this tutorial you should be able to configure your devices to work together and exchange data with each other.
+
+## 3. Getting Transformation Matrixes
+
+To get started you need to:
+
+* Plug 6 Azure Kinect Sensor and complete the Initial Configuration Steps on each machine 
+* All of the computers you will use should be on the same network
+* Print the calibration pattern “pattern.jpg” on a piece of paper 
+
+Step 1: Choose a computer that will act as a server (this computer may also be a client at the same time), we recommend that it is the most powerful of the available machines.
+
+`Our default setup:`
+`hal: Nvidia GTX 1070 – i7 8700K`
+`marvin1: Nvidia GTX 1060 – i5 7400`
+`marvin2: Nvidia GTX 1060 – i5 7400`
+
+Step 2: Run the `roscore` on the chosen machine (hal).
+
+Step 3: You can connect to all devices one by one with ssh and then run the publishers. Or use the sendjob script under the script folder. In a nutshell, the sendjob script will connect to your devices and run publishers on each device.
+
+`cd VolumetricVideoRegistration/binaries/spaceport-ros/scripts/`
+`bash sendjob.sh`
+
+Step 4: In order to run the clients you need the printed calibration pattern. Once printed, attach it to something rigid and place it in a position where it is visible to all sensors.
+
+Step 5: Create a serial.txt. The format should be as follows
+
+null = for reference camera
+0 = looking to the same side as the reference camera
+1 = looking to the opposite side with the reference camera
+
+Step 6: Then run the `startRegistration.sh` on the chosen machine.
+
+`cd /VolumetricVideoRegistration/src/registraiton`
+`bash startReg.sh`
+
+Step 7: Press S to get the image and then Press Q to skip the next step
+
+Step 8: Find contours with the trackbar for both image and then press space
+
+Step 9: Back to Step 7 until all camera pairs are registered
+
+Result: You are going to get the transformation matrices for each camera in a similar way below.
+
+`000286592912_to_000009594512.txt`
+`000286592912_to_000018594512.txt`
+`000286592912_to_000023294512.txt`
+`000286592912_to_000274192912.txt`
+`000286592912_to_000288392912.txt`
+
+Once the Transformation matrices of all cameras have been calculated, move these values into binaries/spaceport/TransDir.
+
+## 4.  Capture Volumetric Video
+
+You are ready to capture volumetric video. To start the capture process you can use startCapture script under the binaries/spaceport folder. But before running it; you have to change the serial names with your Azure Kinect Sensor Serials in the script. 
+
+And then:
+
+`cd VolumetricVideoRegistration/binaries/spaceport/`
+`bash startKinfu.sh`
+
+Seeing the following screen means the capture process has started. Simultaneously, your video will be saved to disk. Use ctrl + s to safely terminate the capture process.
+
+When the consumer process is completed you can use the playVideo script to replay your volumetric video on web browsers.
+
+`cd scripts`
+`bash playVideo.sh`
