@@ -5,11 +5,10 @@ Volumetric video is a field of media production technique that captures a three-
 * Web Browsers 
 * Mobile Devices
 
-This document shows how you can install Spaceport and it is laid out in a fashion that allows you to use it as a reference while you’re building Spaceport. It is intended for readers who have prior exposure to Azure SDK and ROS.
+This document shows how you can install Spaceport and it is laid out in a fashion that allows you to use it as a reference while you’re building Spaceport. It is intended for readers who have prior exposure to [Azure Kinect Sensor SDK](https://github.com/microsoft/Azure-Kinect-Sensor-SDK) and ## [ROS](https://www.ros.org/).
 
 ## 1. Initial Configuration
-Before moving forward, you have to have already installed ROS and Ubuntu 18.04. ROS Melodic Morenia is supported until April 2023, when Ubuntu 18.04 will reach EOL as well. So, you can install ROS Noetic by then.
-If you want to perform a quick installation, you can follow these steps. However, keep in mind that not all details are mentioned in the steps here. For a detailed description visit [here](http://wiki.ros.org/melodic/Installation/Ubuntu).
+Before moving forward, you have to have already installed `ROS` and `Ubuntu 18.04`. ROS Melodic Morenia is supported until April 2023, when Ubuntu 18.04 will reach EOL as well. So, you can install ROS Noetic by then. If you want to perform a quick installation, you can follow this documentation. However, keep in mind that not all details are mentioned here. Please, for a detailed description visit [here](http://wiki.ros.org/melodic/Installation/Ubuntu).
 
 Step 1: The first step is adding the ROS repository to your ubuntu sources.list
 
@@ -54,9 +53,9 @@ Your terminal must be stuck here, therefore, you can not execute anything else w
 
 ## 2.Spaceport Network Setup
 
-![](blob:https://imgur.com/0acf7d52-160e-465a-85e3-04452ce40eb9)
+![](https://i.ibb.co/VMzNTmy/Varl-k-2.png)
 
-To run Spaceport on multiple machines, all the devices must be on the same local network. While working on multiple machines, you need only one roscore running. Choose one device for it- we will call it master. The next part of the tutorial is explained over 3 computers and 6 camera setup. For convenience, the devices are assigned sequential IP addresses. You can customize the devices and network settings for yourself In this scenario, hal is both master and client. marvin1 and marvin2 are clients.
+To run Spaceport on multiple machines, all the devices must be on the same local network. While working on multiple machines, you need only one roscore running. Choose one device for it- we will call it master. The next part of the tutorial is explained over 3 computers and 6 camera setup. For convenience, the devices are assigned sequential IP addresses. You can customize the devices and network settings for yourself In this scenario, `hal` is both master and client.` marvin1` and `marvin2` are clients.
 
 Network Options for configuration are:
 
@@ -86,7 +85,7 @@ Step 2: For all devices open the .bashrc file. Add the following line:
 
 Step 3: Basic check – Please Try to ping each machine from itself.
 
-ping hal
+`ping hal`
 
 In the terminal, you should see similar lines below:
 
