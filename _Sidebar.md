@@ -85,6 +85,9 @@
 * [Release Tests](https://github.com/ant-media/Ant-Media-Server/wiki/Release-Tests)
 * [Spaceport Volumetric Video](Meet-Spaceport)
   * [Initial Configuration](Initial-Configuration)
+  * [Spaceport Network Setup](Spaceport-Network-Setup)
+  * [Spaceport Multi-Camera Registration](Getting-Transformation-Matrices)
+  * [Spaceport Volumetric Capture](Spaceport-Volumetric-Capture)
 
 
 ## Proposals
