@@ -49,10 +49,10 @@ Step 9: Back to Step 7 until all camera pairs are registered
 
 Result: You are going to get the transformation matrices for each camera in a similar way below.
 
-`000286592912_to_000009594512.txt`
-`000286592912_to_000018594512.txt`
-`000286592912_to_000023294512.txt`
-`000286592912_to_000274192912.txt`
-`000286592912_to_000288392912.txt`
+`1.out`
+`2.out`
+`3.out`
+`4.out`
+`5.out`
 
 Once the Transformation matrices of all cameras have been calculated, move these values into binaries/spaceport/TransDir.
