@@ -1,4 +1,4 @@
-## 3. Getting Transformation Matrixes
+## Getting Transformation Matrixes
 
 To get started you need to:
 
