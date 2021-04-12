@@ -29,6 +29,7 @@ Step 4: Install ROS Melodic desktop package on Ubuntu 18.04
 Step 5: Let’s configure our environment. This is a very important step, once we have it done, working with ROS will be smooth.
 
 `echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc`
+
 `source ~/.bashrc`
 
 We are almost there!
@@ -40,7 +41,9 @@ Step 6: To install this tool and other dependencies for building ROS packages, r
 Step 7:  With the following, you can initialize rosdep.
 
 `sudo apt install python-rosdep`
+
 `sudo rosdep init`
+
 `rosdep update`
 
 Now, you have ROS Melodic installed and ready to use!
