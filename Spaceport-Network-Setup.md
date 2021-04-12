@@ -1,4 +1,4 @@
-## 2.Spaceport Network Setup
+## Spaceport Network Setup
 
 ![](https://i.ibb.co/VMzNTmy/Varl-k-2.png)
 
