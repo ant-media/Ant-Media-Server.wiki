@@ -6,7 +6,11 @@ To get started you need to:
 * All of the computers you will use should be on the same network
 * Print the calibration pattern “pattern.jpg” on a piece of paper (inside of spaceport/registration”) 
 
-Step 1: Choose a computer that will act as a server (this computer may also be a client at the same time), we recommend that it is the most powerful of the available machines.
+Step 1: Get and then extract the Spaceport 
+
+`wget -O Spaceport1-1.tar.xz https://sourceforge.net/projects/spaceportvolumetric/files/Spaceport1-1.tar.xz/download`
+
+Then Choose a computer that will act as a server (this computer may also be a client at the same time), we recommend that it is the most powerful of the available machines.
 
 `Our default setup:`
 hal: Nvidia GTX 1070 – i7 8700K
