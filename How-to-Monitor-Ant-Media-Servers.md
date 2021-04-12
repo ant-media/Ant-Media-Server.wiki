@@ -17,7 +17,9 @@ Kafka is useful for building real-time streaming data pipelines to get data betw
 **2.** Download the Apache Kafka and then extract the archive file
 
    ```
-   wget -qO- https://archive.apache.org/dist/kafka/2.2.0/kafka_2.12-2.2.0.tgz | tar -zxvf- -C /opt/ && mv /opt/kafka* /opt/kafka
+   wget https://archive.apache.org/dist/kafka/2.2.0/kafka_2.12-2.2.0.tgz
+   tar -zxvf kafka_2.12-2.2.0.tgz
+   sudo mv kafka_2.12-2.2.0 /opt/kafka
    ```
 
 **3.** Edit **server.properties** ` vim /opt/kafka/config/server.properties` file as below.
@@ -26,8 +28,8 @@ Kafka is useful for building real-time streaming data pipelines to get data betw
    ```
 **4.** Start Apache Kafka
    ```
-   /opt/kafka/bin/zookeeper-server-start.sh /opt/kafka/config/zookeeper.properties &
-   /opt/kafka/bin/kafka-server-start.sh /opt/kafka/config/server.properties &
+   sudo /opt/kafka/bin/zookeeper-server-start.sh /opt/kafka/config/zookeeper.properties &
+   sudo /opt/kafka/bin/kafka-server-start.sh /opt/kafka/config/server.properties &
    ```
    Firstly, we've started ZooKeeper because Kafka needs ZooKeeper and then we've started Kafka
 **5.** Check if it's working. Run the command below
