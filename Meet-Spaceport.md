@@ -178,9 +178,11 @@ Seeing the following screen means the capture process has started. Simultaneousl
 Then you have to start `volumetricProcess.sh` to create the Spaceport Volumetric Container.
 
 `cd VolumetricVideoRegistration/binaries/spaceport/`
+
 `bash volumetricProcess.sh`
 
 When the process is completed you can use the `playVideo.sh ` script to replay your volumetric video on web browsers.
 
 `cd scripts`
+
 `bash playVideo.sh`
