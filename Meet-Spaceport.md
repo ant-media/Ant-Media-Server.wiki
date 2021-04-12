@@ -109,7 +109,7 @@ To get started you need to:
 
 * Plug 6 Azure Kinect Sensor and complete the Initial Configuration Steps on each machine 
 * All of the computers you will use should be on the same network
-* Print the calibration pattern “pattern.jpg” on a piece of paper 
+* Print the calibration pattern “pattern.jpg” on a piece of paper (inside of spaceport/registration”) 
 
 Step 1: Choose a computer that will act as a server (this computer may also be a client at the same time), we recommend that it is the most powerful of the available machines.
 
@@ -122,9 +122,9 @@ marvin2: Nvidia GTX 1060 – i5 7400
 
 Step 2: Run the `roscore` on the chosen machine (hal).
 
-Step 3: You can connect to all devices one by one with ssh and then run the publishers. Or use the sendjob script under the script folder. In a nutshell, the sendjob script will connect to your devices and run publishers on each device.
+Step 3: Use the `sendjob` script under the script folder to start all publishers. In a nutshell, the `sendjob` script will connect to your devices and run publishers on each device at the same time to avoid sync issues. 
 
-`cd VolumetricVideoRegistration/binaries/spaceport-ros/scripts/`
+`cd VolumetricVideoRegistration/scripts`
 `bash sendjob.sh`
 
 Step 4: In order to run the clients you need the printed calibration pattern. Once printed, attach it to something rigid and place it in a position where it is visible to all sensors.
@@ -142,7 +142,13 @@ Step 6: Then run the `startRegistration.sh` on the chosen machine.
 
 Step 7: Press S to get the image and then Press Q to skip the next step
 
+![](https://i0.wp.com/antmedia.io/wp-content/uploads/2021/01/Screenshot-from-2021-01-27-18-21-08-768x402.png)
+
 Step 8: Find contours with the trackbar for both image and then press space
+
+![](https://i0.wp.com/antmedia.io/wp-content/uploads/2021/01/Screenshot-from-2021-01-27-18-22-50.png)
+
+Note: After you found contours you can press s and then capture a new frame for the same camera pairs. Thus you can expand registration quality.
 
 Step 9: Back to Step 7 until all camera pairs are registered
 
@@ -158,16 +164,23 @@ Once the Transformation matrices of all cameras have been calculated, move these
 
 ## 4.  Capture Volumetric Video
 
-You are ready to capture volumetric video. To start the capture process you can use `startCapture` script under the binaries/spaceport folder. But before running it; you have to change the serial names with your Azure Kinect Sensor Serials in the script. 
+You are ready to capture volumetric video. To start the capture process you can use `volumetricCapture` script under the binaries/spaceport folder. But before running it; you have to change the serial names with your Azure Kinect Sensor Serials in the script. 
 
 And then:
 
 `cd VolumetricVideoRegistration/binaries/spaceport/`
-`bash startKinfu.sh`
+`bash volumetricCapture.sh`
 
 Seeing the following screen means the capture process has started. Simultaneously, your video will be saved to disk. Use ctrl + s to safely terminate the capture process.
 
-When the consumer process is completed you can use the playVideo script to replay your volumetric video on web browsers.
+![](https://i.imgur.com/0r4D4N0.png)
+
+Then you have to start `volumetricProcess.sh` to create the Spaceport Volumetric Container.
+
+`cd VolumetricVideoRegistration/binaries/spaceport/`
+`bash volumetricProcess.sh`
+
+When the process is completed you can use the `playVideo.sh ` script to replay your volumetric video on web browsers.
 
 `cd scripts`
 `bash playVideo.sh`
