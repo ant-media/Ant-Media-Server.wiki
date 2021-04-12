@@ -68,7 +68,7 @@ If you're planning to have a large deployment for your Enterprise Cluster, pleas
 #### Free Enterprise License for Education and Tech Communities
 Ant Media provides *free Enterprise Licenses** for the *students, academics and communities. To get advantage of this opportunity, just send an email (from your institution or community e-mail address) to contact@antmedia.io
 
-## Architectural Overview
+## Functional Architecture
 
 ![](images/Simple_Architecture.png)
 
