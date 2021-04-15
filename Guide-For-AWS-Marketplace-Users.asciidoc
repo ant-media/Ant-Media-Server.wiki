@@ -9,6 +9,8 @@ echo 'settings.webrtc.stunServerURI=stun:stun1.l.google.com:19302' | sudo tee -a
 ```
 
 # Usage:
+64-bit (x86) Amazon Machine Image (AMI)
+
 * Login to Web Panel `http://INSTANCE_IP_ADDRESS:5080`
 ```
 username: JamesBond 
