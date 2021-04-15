@@ -20,4 +20,4 @@ password: {Your Instance Id, like this i-0fb29b677379280a5}
 * [HLS Playing](https://github.com/ant-media/Ant-Media-Server/wiki/HLS-Playing)
 
 # Support:
-By using this product, you are eligible to request professional support through e-mail: [contact@antmedia.io](contact@antmedia.io)
+By using this product, you are eligible to request professional support through e-mail: [support@antmedia.io](support@antmedia.io)
