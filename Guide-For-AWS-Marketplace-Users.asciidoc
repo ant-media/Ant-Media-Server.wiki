@@ -9,7 +9,16 @@ echo 'settings.webrtc.stunServerURI=stun:stun1.l.google.com:19302' | sudo tee -a
 ```
 
 # Usage:
-64-bit (x86) Amazon Machine Image (AMI)
+
+Server is ready to use as it's designed based on 64-bit (x86) Amazon Machine Image (AMI). No need to install anything. Just wait about 30 seconds after server starts because it will create some initial configurations after that visit http://SERVER_IP:5080/ to access web management console.
+
+
+You can login the Web Management Console with below credentials
+Username: JamesBond
+Password:  {InstanceId*}
+
+*You can learn instance id on EC2 console . It should be something in the following format i-xxxxxxxxxxxxxxxxx. For instance it is i-028bce455e58e62df
+
 
 * Login to Web Panel `http://INSTANCE_IP_ADDRESS:5080`
 ```
