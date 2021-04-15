@@ -61,6 +61,7 @@
   * [WebRTC Codecs - H.264 & VP8](WebRTC-Codecs)
   * [Quality Filter: FPS, Resolution, Bitrate](Quality-Filter)
   * [Build from Source](Build-From-Source)
+  * [Decrease Boot-up time](Decrease-Boot-up-Time)
 * [WebRTC Load Testing](Load-Testing)
 * [TURN Servers](TURN-Servers)
   * [Simple TURN Server Installation](Turn-Server-Installation)
