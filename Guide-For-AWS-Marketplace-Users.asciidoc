@@ -20,7 +20,7 @@ You can login the Web Management Console with below credentials
 Username: JamesBond
 Password:  {InstanceId*}
 
-*You can learn instance id on EC2 console. It should be something in the following format i-xxxxxxxxxxxxxxxxx. For instance it is i-028bce455e58e62df
+*You can learn instance id on EC2 console. It should be in the following format such as i-xxxxxxxxxxxxxxxxx. 
 
 
 * Login to Web Panel `http://INSTANCE_IP_ADDRESS:5080`
