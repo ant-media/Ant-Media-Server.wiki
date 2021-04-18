@@ -1,6 +1,16 @@
 # Guide:
 
-This guide provides IT infrastructure decision-makers and system administrators with technical guidance on how to prepare, configure, deploy, and run Ant Media Server in a stand alone or highly scalable and available mode in on AWS. 
+This guide provides IT infrastructure decision-makers and system administrators with technical guidance on how to prepare, configure, deploy, and run Ant Media Server in a stand alone or highly scalable and available mode on AWS. 
+
+# Installation: 
+
+Please refer to following links for an installation of Ant Media Server on AWS for single instance (stand alone mode) or multi instance mode (highly available and scalable)
+
+* Single Instance - https://github.com/ant-media/Ant-Media-Server/wiki/Start-Ant-Media-Server-on-AWS-(Single-Instance)
+
+* Multi Instance - https://github.com/ant-media/Ant-Media-Server/wiki/Scaling-with-AWS
+
+* Multi Instance with CloudFormation - https://github.com/ant-media/Ant-Media-Server/wiki/CloudFormation-Installation-For-Scaling-Ant-Media-Server
 
 # Preparation:
 
