@@ -62,7 +62,11 @@ Please refer to following links that can help during configuration or execution 
 You can upgrade Ant Media Server in AWS to its latest release as Ant Media publishes new releases in every 2 months. You can refer to a link for more details https://github.com/ant-media/Ant-Media-Server/wiki/How-to-upgrade-AWS-Marketplace-AMI-instance%3F
 
 # Support:
-By using this product, you are eligible to request professional support through e-mail: [support@antmedia.io](support@antmedia.io)
+
+By using this product, you are eligible to request professional support through e-mail: [support@antmedia.io](support@antmedia.io) Our typical response time is 24 hours in week days and max response time is 3 days under high load or at weekends and Ant Media commits to resolve our client's issues or request at the earliest time.
+
+In addition, if you are looking for a quick answer for your technical question, your question can already be answered in stackoverflow with ant-media-server tag (https://stackoverflow.com/questions/tagged/ant-media-server) or in google group (https://groups.google.com/g/ant-media-server). You can have a look there or you can even ask in the community. We also monitor stackoverflow and google group to respond questions. 
+
 
 # Cost and Licenses:
 
