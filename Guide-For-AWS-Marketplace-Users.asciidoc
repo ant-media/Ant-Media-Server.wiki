@@ -28,7 +28,7 @@ echo 'settings.webrtc.stunServerURI=stun:stun1.l.google.com:19302' | sudo tee -a
 
 # Usage:
 
-Server is ready to use as it's designed based on 64-bit (x86) Amazon Machine Image (AMI). No need to install anything. Just wait about 30 seconds after server starts because it will create some initial configurations.
+Server can become ready to use as it's designed based on 64-bit (x86) Amazon Machine Image (AMI). No need to install anything as long as you use AMI.  Just needs to wait about 30 seconds after server starts because it will create and set up some initial configurations.
 
 You can login the Web Management Console with below credentials
 Username: JamesBond
@@ -46,6 +46,23 @@ password: {Your Instance Id, like this i-0fb29b677379280a5}
 * [RTMP Publishing](https://github.com/ant-media/Ant-Media-Server/wiki/RTMP-Publishing)
 * [WebRTC Playing](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-Playing)
 * [HLS Playing](https://github.com/ant-media/Ant-Media-Server/wiki/HLS-Playing)
+
+# Helpful Documents:
+
+Please refer to following links that can help during configuration or execution of Ant Media Server either in Stand alone or multi instance mode. 
+
+* Enabling IP filter for Ant Media Server behind the load balancer https://github.com/ant-media/Ant-Media-Server/wiki/How-to-enable-IP-filter-for-Ant-Media-Servers-behind-load-balancer-in-AWS%3F
+
+* Configuring RTMP Load Balancer in Multi Instance Mode https://github.com/ant-media/Ant-Media-Server/wiki/How-to-configure-RTMP-Load-Balancer-in-AWS
+
+* AWS S3 Integration https://github.com/ant-media/Ant-Media-Server/wiki/Amazon-(AWS)-S3-Integration
+
+# Upgrade Process:
+
+You can upgrade Ant Media Server in AWS to its latest release as Ant Media publishes new releases in every 2 months. You can refer to a link for more details https://github.com/ant-media/Ant-Media-Server/wiki/How-to-upgrade-AWS-Marketplace-AMI-instance%3F
+
+
+
 
 # Support:
 By using this product, you are eligible to request professional support through e-mail: [support@antmedia.io](support@antmedia.io)
