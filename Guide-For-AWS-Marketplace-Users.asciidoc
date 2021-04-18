@@ -4,7 +4,7 @@ This guide provides IT infrastructure decision-makers and system administrators 
 
 # Installation: 
 
-Please refer to following links for an installation of Ant Media Server on AWS for single instance (stand alone mode) or multi instance mode (highly available and scalable)
+Please refer to following links for an installation of Ant Media Server on AWS for single instance (stand alone) or in multi instances (highly available and scalable)
 
 * Single Instance - https://github.com/ant-media/Ant-Media-Server/wiki/Start-Ant-Media-Server-on-AWS-(Single-Instance)
 
