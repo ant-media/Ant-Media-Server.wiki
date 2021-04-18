@@ -63,9 +63,16 @@ You can upgrade Ant Media Server in AWS to its latest release as Ant Media publi
 
 # Support:
 
-By using this product, you are eligible to request professional support through e-mail: [support@antmedia.io](support@antmedia.io) Our typical response time is 24 hours in week days and max response time is 3 days under high load or at weekends and Ant Media commits to resolve our client's issues or request at the earliest time.
+By using this product, you are eligible to request professional support through e-mail: [support@antmedia.io](support@antmedia.io) 
 
-In addition, if you are looking for a quick answer for your technical question, your question can already be answered in stackoverflow with ant-media-server tag (https://stackoverflow.com/questions/tagged/ant-media-server) or in google group (https://groups.google.com/g/ant-media-server). You can have a look there or you can even ask in the community. We also monitor stackoverflow and google group to respond questions. 
+* Our typical response time is 24 hours in week days and max response time is 3 days under high load or at weekends. Ant Media commits to resolve our client's issues or request at the earliest time.
+
+if you are looking for a quick answer for your technical question, your question can already be answered in 
+
+* Stackoverflow with ant-media-server tag (https://stackoverflow.com/questions/tagged/ant-media-server) or 
+* in Google Group (https://groups.google.com/g/ant-media-server). 
+
+You can have a look there or you can even ask in the community as it's being monitored and managed by Ant Media Support team.
 
 
 # Cost and Licenses:
