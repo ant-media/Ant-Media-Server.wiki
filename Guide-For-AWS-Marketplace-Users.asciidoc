@@ -78,7 +78,7 @@ As AWS user, you are responsible for the cost of AWS services used while running
 
 You can upgrade Ant Media Server in AWS to its latest release as Ant Media publishes new releases in every 2 months. You can refer to a link for more details https://github.com/ant-media/Ant-Media-Server/wiki/How-to-upgrade-AWS-Marketplace-AMI-instance%3F
 
-# Sizing of Ant Media Server
+# Sizing:
 
 Ant Media Server provides different benchmark values on different type of EC2 servers. As main criteria to dimension the capacity of Ant Media Server, user should provide concurrent number of broadcast(s) and concurrent number of viewer(s) that will be held on Ant Media Server. In order to make sizing exercise for Ant Media Server, you should refer to https://antmedia.io/cost-calculator/ and enter required information to calculate what would be size of server you should choose.
  
