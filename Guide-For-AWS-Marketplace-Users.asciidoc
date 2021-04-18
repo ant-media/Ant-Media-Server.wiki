@@ -1,3 +1,7 @@
+# Guide:
+
+This guide provides IT infrastructure decision-makers and system administrators with technical guidance on how to prepare, configure, deploy, and run Ant Media Server in a stand alone or highly scalable and available mode in on AWS. 
+
 # Preparation:
 
 * Open `UDP ports(5000-65000)` in order to make WebRTC work.
