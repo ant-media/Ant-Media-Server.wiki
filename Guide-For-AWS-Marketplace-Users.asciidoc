@@ -63,7 +63,7 @@ You can upgrade Ant Media Server in AWS to its latest release as Ant Media publi
 
 # Support:
 
-By using this product, you are eligible to request professional support through e-mail: [support@antmedia.io](support@antmedia.io) 
+By using this product, you are eligible to request professional support through e-mail at support@antmedia.io 
 
 * Our typical response time is 24 hours in week days and max response time is 3 days under high load or at weekends. Ant Media commits to resolve our client's issues or request at the earliest time.
 
