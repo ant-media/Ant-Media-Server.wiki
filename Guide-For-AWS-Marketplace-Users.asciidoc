@@ -61,8 +61,19 @@ Please refer to following links that can help during configuration or execution 
 
 You can upgrade Ant Media Server in AWS to its latest release as Ant Media publishes new releases in every 2 months. You can refer to a link for more details https://github.com/ant-media/Ant-Media-Server/wiki/How-to-upgrade-AWS-Marketplace-AMI-instance%3F
 
-
-
-
 # Support:
 By using this product, you are eligible to request professional support through e-mail: [support@antmedia.io](support@antmedia.io)
+
+# Cost and Licenses:
+
+Ant Media Server is offered in AWS in following edition 
+
+* Community Edition (Free version and limited with its features. Please refer to  https://github.com/ant-media/Ant-Media-Server/wiki#community-edition--enterprise-edition for feature comparison) 
+
+* Enterprise Edition (Paid version and prices of Ant Media Server in AWS can be found in https://aws.amazon.com/marketplace/pp/B07569Y9SJ#pdp-pricing)
+
+* Enterprise Edition with GPU (Paid version enabled with GPU and prices of Ant Media Server in AWS can be found in https://aws.amazon.com/marketplace/pp/B07H44TM25?qid=1618739184036&sr=0-3&ref_=srh_res_product_title#pdp-pricing) 
+
+For additional details about Ant Media Server licensing and usage, please see at https://antmedia.io
+
+As AWS user, you are responsible for the cost of AWS services used while running the system and for cost estimates, please refer to https://antmedia.io/cost-calculator/ for each AWS service you will be using. Prices are subject to change.
