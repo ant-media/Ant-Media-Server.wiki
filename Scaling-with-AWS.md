@@ -2,7 +2,7 @@ In this document, we’re going to tell how to setup a Scalable Ant Media Server
 
 Let’s get started how to start your own scalable ultra low latency streaming service on AWS.
 
-![](images/N-Origin-N-Edge-Cluster-1.png)
+
 
 ![Cluster Picture](https://antmedia.io/wp-content/uploads/2021/04/AWS-cluster.png)
 
