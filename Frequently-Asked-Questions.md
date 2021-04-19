@@ -213,13 +213,12 @@ The order of the certificate should be as follows.
 ```
 Root Certificate
 Intermediate Certificate
-Server Certificate
 ```
 To give an example for Comodo;
 
-`cat AddTrustExternalCARoot.crt COMODORSAAddTrustCA.crt COMODORSADomainValidationSecureServerCA.crt yourdomain.crt  > bundle.crt`
+`cat COMODORSAAddTrustCA.crt COMODORSADomainValidationSecureServerCA.crt AddTrustExternalCARoot.crt > chain.crt`
 
-Now, your full chain certificate is `bundle.crt`
+Now, your full chain certificate is `chain.crt`
 
 #### Common Errors
 ```
