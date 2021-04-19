@@ -4,6 +4,8 @@ Let’s get started how to start your own scalable ultra low latency streaming s
 
 ![](images/N-Origin-N-Edge-Cluster-1.png)
 
+![Cluster Picture](https://antmedia.io/wp-content/uploads/2021/04/AWS-cluster.png)
+
 Let me give some brief definitions.
 
 * **MongoDB Database Server:** Ant Media Server uses MongoDB in clustering. Streams information are saved to MongoDB so that edge instances can learn any stream’s origin node.
