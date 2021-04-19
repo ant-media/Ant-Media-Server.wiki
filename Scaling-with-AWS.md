@@ -1,11 +1,11 @@
-In this document, we’re going to tell how to setup a Scalable Ant Media Server Cluster in Amazon Web Services. 
+In this document, we’re going to explain how to setup a Scalable Ant Media Server Cluster in Amazon Web Services. 
 
-Let’s get started how to start your own scalable ultra low latency streaming service on AWS.
+Here below is the diagram about how Ant Media Server is architecturized within AWS.
 
 
 ![AWS Cluster Architecture](https://antmedia.io/wp-content/uploads/2021/04/AWS-cluster-1.png)
 
-Let me give some brief definitions.
+Lets start with brief definitions
 
 * **MongoDB Database Server:** Ant Media Server uses MongoDB in clustering. Streams information are saved to MongoDB so that edge instances can learn any stream’s origin node.
 * **Load Balancer:**  LB is the entrance point for the publishers and players. Load Balancer accepts the requests from publishers or players and forwards the requests to the available node in the cluster.
@@ -13,7 +13,7 @@ Let me give some brief definitions.
 There may be one node or multiple node in origin group. It may even be manually or auto scalable. In our deployment, it’s auto-scalable in AWS.
 * **Edge Auto-Scalable Group:** Node(Instances) in the edge group accepts the play requests. Then it learns from MongoDB which origin node has the related stream. After that it gets the stream from related origin node and sends the stream to the player.
 
-Right now let’s start with installing MongoDB Server
+Then continue with installing MongoDB Server
 
 ## Step 1: Install MongoDB Server
 
