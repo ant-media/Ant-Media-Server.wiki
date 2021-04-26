@@ -81,6 +81,7 @@
 * [Kubernetes](Getting-Started-with-Ant-Media-Server-Kubernetes)
 * [Time based One Time Password](Time-based-One-Time-Password-(TOTP))
 * [Kubernetes Autoscaling](Kubernetes-Autoscaling)
+* [Kubernetes Ingress](Kubernetes-Ingress)
 * [How to use CMAF](How-to-use-CMAF%3F)
 * [Create Application on the fly in Cluster Mode](Create-Application-on-the-fly-in-Cluster-Mode)
 * [Release Tests](https://github.com/ant-media/Ant-Media-Server/wiki/Release-Tests)
