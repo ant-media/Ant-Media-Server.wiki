@@ -13,6 +13,7 @@
   * Ant-Media-Server-Common/target/site/apidocs/resources (dir)
   * Ant-Media-Server-Common/target/site/apidocs/*.css
   * Ant-Media-Server-Common/target/site/apidocs/*.js
+  * Ant-Media-Server-Common/target/site/apidocs/*.zip
   ```
 * Keep the file/directory structure - Files must be in this order on the document file lets say its (AppSettingsDoc) - ( directory structure io/antmedia should be conserved for proper operation, don't put AppSettings.html directly in the document folder, it should be in io/antmedia/)
   ```
@@ -22,6 +23,7 @@
   * /resources
   * /*.css
   * /*.js
+  * /*.zip
   ```
 * Send the new versions to antmedia.io/javadoc
 
