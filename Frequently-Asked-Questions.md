@@ -31,6 +31,7 @@ If you're using `mongodb` as database, your password will be in `serverdb` datab
    `
    db.User.deleteOne( { "email": "test@antmedia.io" } )
    `
+* As of version 2.3.2, passwords should be hashed with MD5.
 
 ## What is RTMP (Real Time Messaging Protocol) ?
 RTMP means Real Time Messaging Protocol. RTMP is mostly depreciated for use as a viewer-facing video streaming protocol. However, RTMP is the most commonly used streaming protocol.
