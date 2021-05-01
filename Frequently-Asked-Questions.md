@@ -10,6 +10,16 @@ JavaScript SDK is available in the Ant Media Server. It can be accessed via `htt
 ## May I use Docker images to deploy Ant Media Server
 YES. Utilizing Docker images is a very common way of deploying Ant Media Server.  Check the [Installation](https://github.com/ant-media/Ant-Media-Server/wiki/Installation#docker-installation)
 
+## I couldn't login AMS dashboard after the upgrading
+We are storing passwords with MD5 encryption in the latest version. You need to change your passwords to MD5 encryption. You can encrypt your password basically any MD5 encrypter page like:  https://www.md5online.org/md5-encrypt.html
+
+Here are the steps:
+1. Login MongoDB
+2. Run below commands:
+- `use serverdb`
+- `db.getCollection('User').find() //Get User details`
+- `db.User.updateOne({"_id": "5e978ef3c9e77c0001228040"}, {$set:{password: "md5Password"}}) //Use User ID in updateOne section and use password with MD5 protection`
+
 ## How to reset admin password?
 * Stop the server `service antmedia stop`.
 * Delete the `server.db` file under `/usr/local/antmedia/`
