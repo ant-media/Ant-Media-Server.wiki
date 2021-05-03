@@ -7,4 +7,5 @@ You should pass this information by setting the `viewerInfo` field of `WebRTCAda
 **For example**, to assign IDs to viewers according to the time, you may add such a line `webRTCAdaptor.viewerInfo = "test_"+Date.now();` in the [player.html](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/player.html) 
 
 Then you can check it by calling this REST method:
+
 `http://AMS_URL/APP_NAME/rest/v2/broadcasts/STREAM_ID/webrtc-client-stats/0/5`
