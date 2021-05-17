@@ -204,19 +204,28 @@ Right now Everything is ok. Just let me give a brief information about the diffe
 
 ## Logging in Web Panel
 
-You can login to web panel via the https://your-domain-name/ and login with “JamesBond” and the first instances  instance-id in your origin group. If you don’t know the instance-id, please ssh to your mongodb instance and write the below commands via terminal
+You can login to web panel via the https://your-domain-name/ and login with “JamesBond” and the first instances instance-id in your origin group. If you don’t know the instance-id, you need to change your password. 
+
+We are storing passwords with MD5 encryption in the latest version. You need to change your passwords to MD5 encryption. You can encrypt your password basically as follows.
+
+On the terminal program
+```
+echo -n 'new-password' | md5sum
+```
+or any MD5 encrypter page like: https://www.md5online.org/md5-encrypt.html
+
+Please ssh to your MongoDB instance and write the below commands via terminal
 
 ```
 $ mongo
 > use serverdb
-> db.User.find()
+> db.getCollection('User').find()
+> db.User.updateOne({"_id": "5e978ef3c9e77c0001228040"}, {$set:{password: "md5Password"}})
 ```
 
 It gives you an output like this
 
-`{ "_id" : ObjectId("5d31612a4c79142df7c71914"), "className" : "io.antmedia.rest.model.User", "email" : "JamesBond", "password" : "i-1234567890abcdef0", "userType" : "ADMIN" }`
-
-Your password is the one in “password” field in the format “i-xxxxxxxx”
+`{ "_id" : ObjectId("5d31612a4c79142df7c71914"), "className" : "io.antmedia.rest.model.User", "email" : "JamesBond", "password" : "e4e6ca42342f95978a17c6257593c1e1", "userType" : "ADMIN" }`
 
 ## Enable IP Filtering 
 
