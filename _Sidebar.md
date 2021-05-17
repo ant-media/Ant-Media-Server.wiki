@@ -88,6 +88,7 @@
 * [Spaceport Volumetric Video](Meet-Spaceport)
   * [Spaceport Network Setup](Spaceport-Network-Setup)
   * [Spaceport Multi-Camera Registration](Getting-Transformation-Matrices)
+  * [Spaceport Jetson Nano Support](Getting-Transformation-Matrices)
   * [Spaceport Volumetric Capture](Spaceport-Volumetric-Capture)
 * [WebRTC Viewers Info](WebRTC-Viewers-Info)
 
