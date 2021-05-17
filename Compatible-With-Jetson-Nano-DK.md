@@ -11,19 +11,19 @@ Step 1:  Set up the Jetson Nano and configure packages.
 `sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'`
 `sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654`
 
-Step 3: Update the packages 
+Step 2: Update the packages 
 
 `sudo apt update`
 
-Step 4: Install the ROS from packages
+Step 3: Install the ROS from packages
 
 `sudo apt install ros-melodic-desktop-full`
 
-Step 5: Update your .bashrc script:
+Step 4: Update your .bashrc script:
 
 `echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc`
 `source ~/.bashrc`
 
-Step 6: Get Spaceport Jetson Nano Publisher
+Step 5: Get Spaceport Jetson Nano Publisher
 
-Step 7: Run the following command to test the publishers
+Step 6: Run the following command to test the publishers
