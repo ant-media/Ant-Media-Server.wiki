@@ -1,5 +1,5 @@
 # Spaceport 1.1
-Volumetric video is a field of media production technique that captures a three-dimensional space such as a place, person, or any object. Spaceport developed by Ant Media creates an end-to-end solution to capture dynamic scenes and offers a truly three-dimensional viewing experience with 6 Degrees of Freedom. It supports video playback on 
+Volumetric video is a field of a media production technique that captures a three-dimensional space such as a place, person, or any object. Spaceport developed by Ant Media creates an end-to-end solution to capture dynamic scenes and offers a truly three-dimensional viewing experience with 6 Degrees of Freedom. It supports video playback on 
 
 * VR Goggles 
 * Web Browsers 
@@ -9,7 +9,14 @@ This document shows how you can install Spaceport and it is laid out in a fashio
 
 ## Releases
 
-## [  Spaceport 1.1 (April 1, 2021) ](https://sourceforge.net/projects/spaceportvolumetric/files/Spaceport1-1.tar.xz/download)
+## [  Spaceport 1.2 (April 1, 2021) ](https://sourceforge.net/projects/spaceportvolumetric/files/Spaceport1-1.tar.xz/download)
+
+* Support to record raw audio
+* Dynamic light adjustment for varying illumination conditions
+* Support Jetson Nano (It`s also compatible with TX2, Xavier)
+
+
+## [  Spaceport 1.1 (May 10, 2021) ](https://sourceforge.net/projects/spaceportvolumetric/files/Spaceport1-1.tar.xz/download)
 
 * Support end to end volumetric capture
 * Improvements in Volumetric Player 
