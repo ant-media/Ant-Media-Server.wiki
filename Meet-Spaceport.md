@@ -11,15 +11,17 @@ This document shows how you can install Spaceport and it is laid out in a fashio
 
 ## [  Spaceport 1.2 (May 10, 2021) ](https://sourceforge.net/projects/spaceportvolumetric/files/Spaceport1-1.tar.xz/download)
 
-* Support to record raw audio
-* Dynamic light adjustment for varying illumination conditions
 * Support Jetson Nano (It`s also compatible with TX2, Xavier)
+* Raw audio recording support for Volumetric Capture
+* Improvements in texture quality
+* Dynamic light adjustment for varying illumination condition
+* Fix memory leaks during processing volumetric video
 
 
 ## [  Spaceport 1.1 (April 1, 2021) ](https://sourceforge.net/projects/spaceportvolumetric/files/Spaceport1-1.tar.xz/download)
 
-* Support end to end volumetric capture
-* Improvements in Volumetric Player 
+* Improvements in the end to end volumetric capture
+* Fix Memory Leak in Volumetric Web Player 
 
 ## Initial Configuration
 Before moving forward, you have to have already installed `ROS` and `Ubuntu 18.04`. ROS Melodic Morenia is supported until April 2023, when Ubuntu 18.04 will reach EOL as well. So, you can install ROS Noetic by then. If you want to perform a quick installation, you can follow this documentation. However, keep in mind that not all details are mentioned here. Please, for a detailed description visit [here](http://wiki.ros.org/melodic/Installation/Ubuntu).
