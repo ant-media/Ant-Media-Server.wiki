@@ -9,14 +9,14 @@ This document shows how you can install Spaceport and it is laid out in a fashio
 
 ## Releases
 
-## [  Spaceport 1.2 (April 1, 2021) ](https://sourceforge.net/projects/spaceportvolumetric/files/Spaceport1-1.tar.xz/download)
+## [  Spaceport 1.2 (May 10, 2021) ](https://sourceforge.net/projects/spaceportvolumetric/files/Spaceport1-1.tar.xz/download)
 
 * Support to record raw audio
 * Dynamic light adjustment for varying illumination conditions
 * Support Jetson Nano (It`s also compatible with TX2, Xavier)
 
 
-## [  Spaceport 1.1 (May 10, 2021) ](https://sourceforge.net/projects/spaceportvolumetric/files/Spaceport1-1.tar.xz/download)
+## [  Spaceport 1.1 (April 1, 2021) ](https://sourceforge.net/projects/spaceportvolumetric/files/Spaceport1-1.tar.xz/download)
 
 * Support end to end volumetric capture
 * Improvements in Volumetric Player 
