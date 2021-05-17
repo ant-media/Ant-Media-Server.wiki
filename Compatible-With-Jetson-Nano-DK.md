@@ -2,27 +2,27 @@ Jetson Nano is a small, powerful computer of the NVIDIA Jetson family for embedd
 
 ![](https://antmedia.io/wp-content/uploads/2021/05/IMG_3385-1024x683.jpg)
 
-How To Publish With Jetson Nano:
+# How To Publish With Jetson Nano:
 
 The following installation steps were tested on a Jetson Nano, but can work to any Jetson Platform (TX2, Xavier) with Ubuntu.
 
 Step 1:  Set up the Jetson Nano and configure packages.
 
-sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
-sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654
+`sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'`
+`sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654`
 
 Step 3: Update the packages 
 
-sudo apt update
+`sudo apt update`
 
 Step 4: Install the ROS from packages
 
-sudo apt install ros-melodic-desktop-full
+`sudo apt install ros-melodic-desktop-full`
 
 Step 5: Update your .bashrc script:
 
-echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc
-source ~/.bashrc
+`echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc`
+`source ~/.bashrc`
 
 Step 6: Get Spaceport Jetson Nano Publisher
 
