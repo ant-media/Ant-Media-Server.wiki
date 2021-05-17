@@ -2,7 +2,7 @@ Jetson Nano is a small, powerful computer of the NVIDIA Jetson family for embedd
 
 ![](https://antmedia.io/wp-content/uploads/2021/05/IMG_3385-1024x683.jpg)
 
-# How To Publish With Jetson Nano:
+# How To Publish Yor Stream With Jetson Nano:
 
 The following installation steps were tested on a Jetson Nano, but can work to any Jetson Platform (TX2, Xavier) with Ubuntu.
 
