@@ -206,7 +206,7 @@ Right now Everything is ok. Just let me give a brief information about the diffe
 
 You can login to web panel via the https://your-domain-name/ and login with “JamesBond” and the first instances instance-id in your origin group. If you don’t know the instance-id, you need to change your password. 
 
-We are storing passwords with MD5 encryption in the latest version. You need to change your passwords to MD5 encryption. You can encrypt your password basically as follows.
+We are storing passwords with MD5 encryption in the latest version. You can encrypt your password basically as follows.
 
 On the terminal program
 ```
