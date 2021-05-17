@@ -24,6 +24,6 @@ Step 4: Update your .bashrc script:
 `echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc`
 `source ~/.bashrc`
 
-Step 5: Get Spaceport Jetson Nano Publisher
+Step 5: [Get Spaceport Jetson Nano Publisher](https://sourceforge.net/projects/spaceportvolumetric/files/jetson.zip/download)
 
 Step 6: Run the following command to test the publishers
