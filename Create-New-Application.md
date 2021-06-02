@@ -85,7 +85,7 @@ Web panel has the following REST Method to delete the application.
 Call the following method to delete an application(apptest) with curl.
 
 ```
-curl -X DELETE -H "https://{YOUR_SERVER_ADDRESS}:5443/rest/applications/apptest"
+curl -X DELETE -H "https://{YOUR_SERVER_ADDRESS}:5443/rest/v2/applications/myapp"
 ```
 
 
