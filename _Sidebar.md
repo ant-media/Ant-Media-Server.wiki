@@ -83,7 +83,6 @@
 * [Time based One Time Password](Time-based-One-Time-Password-(TOTP))
 * [Kubernetes Autoscaling](Kubernetes-Autoscaling)
 * [Kubernetes Ingress](Kubernetes-Ingress)
-* [Create Application on the fly in Cluster Mode](Create-Application-on-the-fly-in-Cluster-Mode)
 * [Release Tests](https://github.com/ant-media/Ant-Media-Server/wiki/Release-Tests)
 * [Spaceport Volumetric Video](Meet-Spaceport)
   * [Spaceport Network Setup](Spaceport-Network-Setup)
