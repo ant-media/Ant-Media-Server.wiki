@@ -11,7 +11,7 @@ JavaScript SDK is available in the Ant Media Server. It can be accessed via `htt
 YES. Utilizing Docker images is a very common way of deploying Ant Media Server.  Check the [Installation](https://github.com/ant-media/Ant-Media-Server/wiki/Installation#docker-installation)
 
 ## I couldn't login AMS dashboard after the upgrading
-We are storing passwords with MD5 encryption in the latest version. You need to change your passwords to MD5 encryption. You can encrypt your password basically any MD5 encrypter page like:  https://www.md5online.org/md5-encrypt.html
+We are storing passwords with MD5 encryption in the versions 2.2+. You need to change your passwords to MD5 encryption. You can encrypt your password basically any MD5 encrypter page like:  https://www.md5online.org/md5-encrypt.html
 
 Here are the steps:
 1. Login MongoDB
