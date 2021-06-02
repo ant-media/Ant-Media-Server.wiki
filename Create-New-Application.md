@@ -1,8 +1,10 @@
-Ant Media Server has 2 built-in applications. Our customers want to able to use different settings for each application and able to specify the name of the application.
+Ant Media Server supports application deployment on the fly. This feature actually resolves the multi-tenancy problem for online video platforms.Ant Media Server has 2 built-in applications. Users want to able to use different settings for each application and able to specify the name of the application.
 
-Because of that, customers want to add/create new applications. The fastest and easies way to create new applications on the web panel.
+Because of that, customers want to add/create new applications. There are several ways to create/delete application. Let us tell how to do that. 
 
 ## Web Panel
+
+  The fastest and easies way to create new applications on the web panel.
 
 ### Step 1
 
@@ -50,5 +52,43 @@ Restart Ant Media Service
     sudo service antmedia restart
 
 *This feature is available in Ant Media Server 1.9.0+ versions.
+
+
+## Rest Method
+
+### Create Application
+
+Web panel has the following REST method to create application.
+
+```
+@POST
+@Path("/applications/{appName}")
+@Produces(MediaType.APPLICATION_JSON)
+```
+
+It means that you can call the following method to create an application with curl. Please take a look at the answer here to learn
+[how to access web panel REST methods programmatically](https://stackoverflow.com/questions/64444673/ant-media-dashboard-settings-through-rest-api/64458222#64458222)
+
+```
+curl -X POST -H "Content-Type: application/json" "https://{YOUR_SERVER_ADDRESS}:5443/rest/v2/applications/myapp"
+```
+
+### Delete Application
+
+Web panel has the following REST Method to delete the application.
+```
+@DELETE
+@Path("/applications/{appName}")
+@Produces(MediaType.APPLICATION_JSON)
+```
+
+Call the following method to delete an application(apptest) with curl.
+
+```
+curl -X DELETE -H "https://{YOUR_SERVER_ADDRESS}:5443/rest/applications/apptest"
+```
+
+
+
 
 
