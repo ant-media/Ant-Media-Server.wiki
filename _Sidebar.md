@@ -12,7 +12,7 @@
   * [WebRTC Playing](WebRTC-Playing)
     * [Force Quality](Force-Stream-Quality)
   * [HLS Playing](HLS-Playing)
-  * [DASH Playing](Dash-Playing(CMAF))
+  * [DASH Playing - CMAF](Dash-Playing(CMAF))
   * [Embedded Web Player](Embedded-Web-Player)
   * [Preview Guide](Preview-Guide)
 * [Conference Call](WebRTC-Conference-Call)
