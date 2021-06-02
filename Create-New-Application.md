@@ -1,11 +1,12 @@
 Ant Media Server has 2 built-in applications. Our customers want to able to use different settings for each application and able to specify the name of the application.
 
 Because of that, customers want to add/create new applications. The fastest and easies way to create new applications on the web panel.
-1. Login to the web panel 
-2. Click the New Application
-<img src="images/click_new_application.png" width=500 />
+### 1. Login to the web panel 
+### 2. Click the New Application
 
-3. Enter application name and click the `Create` button
+<img src="images/click_new_application.png" width=800 />
+
+### 3. Enter application name and click the `Create` button
 ![New Application Form](images/new_application_form.png)
 
  So, we have prepared a script that creates new applications in Ant Media Server easily. You just need to type a few simple commands.
