@@ -52,16 +52,16 @@ After you are sure that your GPU contains hardware-based encoder, the only thing
   sudo apt-get update 
   ```
 
-* Install CUDA Runtime 11.0 . For versions earlier than 2.2, please install CUDA Runtime 10.0
+* Install CUDA Runtime 11.2( for v2.3.1+).  **For version 2.3.0 install 11.0, For versions earlier than 2.2, please install CUDA Runtime 10.0**
 
   ``` 
-  sudo apt-get install cuda-runtime-11-0
+  sudo apt-get install cuda-runtime-11-2
   ```
 
-  If you've installed latest version of CUDA runtime(such 11.2) and it does not work, you can install following packets for compatibility
+  If you've installed another version and it does not work, you may install compatibility packets
   ```
-  sudo apt-get install cuda-cudart-11-0
-  sudo apt-get install cuda-compat-11-0
+  sudo apt-get install cuda-cudart-11-2
+  sudo apt-get install cuda-compat-11-2
   ```
 
 * If everthing is ok, you can run the command below to see the status of your GPU

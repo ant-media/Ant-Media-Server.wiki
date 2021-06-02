@@ -10,6 +10,16 @@ JavaScript SDK is available in the Ant Media Server. It can be accessed via `htt
 ## May I use Docker images to deploy Ant Media Server
 YES. Utilizing Docker images is a very common way of deploying Ant Media Server.  Check the [Installation](https://github.com/ant-media/Ant-Media-Server/wiki/Installation#docker-installation)
 
+## I couldn't login AMS dashboard after the upgrading
+We are storing passwords with MD5 encryption in the versions 2.2+. You need to change your passwords to MD5 encryption. You can encrypt your password basically any MD5 encrypter page like:  https://www.md5online.org/md5-encrypt.html
+
+Here are the steps:
+1. Login MongoDB
+2. Run below commands:
+- `use serverdb`
+- `db.getCollection('User').find() //Get User details`
+- `db.User.updateOne({"_id": "5e978ef3c9e77c0001228040"}, {$set:{password: "md5Password"}}) //Use User ID in updateOne section and use password with MD5 protection`
+
 ## How to reset admin password?
 * Stop the server `service antmedia stop`.
 * Delete the `server.db` file under `/usr/local/antmedia/`
@@ -31,6 +41,7 @@ If you're using `mongodb` as database, your password will be in `serverdb` datab
    `
    db.User.deleteOne( { "email": "test@antmedia.io" } )
    `
+* As of version 2.3.2, passwords should be hashed with MD5.
 
 ## What is RTMP (Real Time Messaging Protocol) ?
 RTMP means Real Time Messaging Protocol. RTMP is mostly depreciated for use as a viewer-facing video streaming protocol. However, RTMP is the most commonly used streaming protocol.
@@ -203,7 +214,7 @@ When you added domain address in your hosts file, you need run `enable_ssl.sh` s
 
 `/usr/local/antmedia/enable_ssl.sh -f ams.crt -p ams.key -c ams.crt -d domain.com`
 
-## How to install custom ssl by building full chain certificate ?
+## How to install custom ssl by building chain certificate ?
 
 The most important reason to upload your Intermediate certificate with your SSL certificate is because the browser attempts to verify if your SSL certificate is real.
 
@@ -213,13 +224,12 @@ The order of the certificate should be as follows.
 ```
 Root Certificate
 Intermediate Certificate
-Server Certificate
 ```
 To give an example for Comodo;
 
-`cat AddTrustExternalCARoot.crt COMODORSAAddTrustCA.crt COMODORSADomainValidationSecureServerCA.crt yourdomain.crt  > bundle.crt`
+`cat COMODORSAAddTrustCA.crt COMODORSADomainValidationSecureServerCA.crt AddTrustExternalCARoot.crt > chain.crt`
 
-Now, your full chain certificate is `bundle.crt`
+Now, your full chain certificate is `chain.crt`
 
 #### Common Errors
 ```

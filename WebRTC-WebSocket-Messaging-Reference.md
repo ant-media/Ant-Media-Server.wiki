@@ -124,6 +124,24 @@ ws://SERVER_NAME:5080/WebRTCAppEE/websocket
     streamId: "stream1",
 }
 ```
+8. Client sends toggle video to stop/start incoming video packets from a video track ( streamId = trackId for single track use )
+```yml
+{
+    command : "toggleVideo",
+    streamId: "stream1",
+    trackId: "track1",
+    enabled: boolean
+}
+```
+9. Client sends toggle audio to stop/start incoming audio packets from an audio track ( streamId = trackId for single track use )
+```yml
+{
+    command : "toggleAudio",
+    streamId: "stream1",
+    trackId: "track1",
+    enabled: boolean
+}
+```
 
 
 ## Peer to Peer WebRTC Stream
