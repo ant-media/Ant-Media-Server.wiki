@@ -530,3 +530,30 @@ It's sent when data store is not available.
     ATTR_ROOM_NAME: "roomName"
   }
   ```
+* `getTrackList`: Sends a request to server to get track list in specified stream.
+  ```yml
+  {
+
+    command : "getTrackList",
+    streamId: "stream1",
+    token: "token"
+  }
+  ```
+* `trackList`: Server returns track list of the specified stream after receiving getTrackList command.
+  ```yml
+  {
+
+    command : "trackList",
+    streamId: "stream1",
+    trackList: [tracks]
+  }
+  ```
+* `enabletrack`: Publisher can enable or disable the tracks in the broadcast.
+  ```yml
+  {
+    command : "trackList",
+    streamId: "stream1",
+    trackId: "id of track",
+    enabled: boolean
+  }
+  ```
