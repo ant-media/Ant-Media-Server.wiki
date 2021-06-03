@@ -354,6 +354,14 @@ ws://SERVER_NAME:5080/WebRTCAppEE/websocket
     definition : "publishTimeoutError",
   }
   ```
+* `invalidStreamName`: it is send when stream name contains special characters.
+
+```yml
+{
+    command : "error",
+    definition : "invalidStreamName",
+}
+```
 
 ## Miscellaneous WebSocket Methods
 * `ping` & `pong` 
