@@ -9,13 +9,18 @@ for publishing & playing streams. Let's make it step by step
 ws://SERVER_NAME:5080/WebRTCAppEE/websocket
 ```
 
-2. Client sends publish JSON command to the server with stream name parameter. (Remove token parameter if token control is not enabled) 
+2. Client sends publish JSON command to the server with stream name parameter. (Remove token parameter if token control is not enabled) `Command` and `streamId` is mandatory. Audio and video is enabled default, it can be overwritten.
 
 ```yml
 {
     command : "publish",
     streamId : "stream1",
     token : "tokenId",
+    video: "boolean",
+    audio: "boolean",
+    subscriberId: "publisher",
+    subscriberCode: "subscriberCode"
+    
 }
 ```
 
@@ -75,13 +80,16 @@ to the server with takeConfiguration command
 ws://SERVER_NAME:5080/WebRTCAppEE/websocket
 ```
 
-2. Client sends play JSON command to the server with stream name parameter. (Remove token parameter if token control is not enabled) 
+2. Client sends play JSON command to the server with stream name parameter. (Remove token parameter if token control is not enabled) Only  `command` and `streamId` is mandatory, rest is situational, such as `subscriber id`, `code`, `token` and `enabled tracks`.
 
 ```yml
 {
     command : "play",
     streamId : "stream1",
     token : "tokenId",
+    trackList: [enabledtracksarray],
+    subscriberId: "player",
+    subscriberCode: "subscriberCode"
 
 }
 ```
@@ -152,12 +160,14 @@ ws://SERVER_NAME:5080/WebRTCAppEE/websocket
 ws://SERVER_NAME:5080/WebRTCAppEE/websocket
 ```
 
-2. Client sends join JSON command to the server with stream name parameter. 
+2. Client sends join JSON command to the server with stream name parameter. If only want to play, mode can be set to play, if user wants to publish and play at the same time, both can be set. Only `command` and `streamId` is mandatory. As default, `mode` is set to `both` and multiPeer is `false`.
 
 ```yml
 {
     command : "join",
     streamId : "stream1",
+    multiPeer: boolean,
+    mode: "play or both"
 }
 ```
 
@@ -257,7 +267,6 @@ ws://SERVER_NAME:5080/WebRTCAppEE/websocket
 }
 ```
 5. Server returns the active streams in the room as follows. Application should synchronize the players in their side.
-
 ```yml
 {
    command:"roomInformation",
@@ -269,7 +278,6 @@ ws://SERVER_NAME:5080/WebRTCAppEE/websocket
             ]
 }
 ```
-
 6. Any user can leave the room by sending below message
 ```yml
 {
@@ -295,7 +303,7 @@ ws://SERVER_NAME:5080/WebRTCAppEE/websocket
 }
 ```
 
-  * `no_room_specified`: This is sent back to the user when there is no room specified in  joining the video conference.
+  * `no_room_specified`: This is sent back to the user when there is no room specified in joining the video conference.
 ```yml
 {
     command : "error",
@@ -334,35 +342,92 @@ ws://SERVER_NAME:5080/WebRTCAppEE/websocket
 }
 ```
   * `highResourceUsage`: It is sent when server is overloaded. Server overload means over CPU usage or over RAM usage. Over CPU usage means CPU load is more than the `server.cpu_limit` value  in `conf/red5.properties`. Its default value is %85. Over RAM usage means available memory in the system is less than `server.min_free_ram` value in `conf/red5.properties`. Its unit is MB and default value is 10.
-  ```yml
-  {
+```yml
+{
     command : "error",
     definition : "highResourceUsage",
-  }
-  ```
-  * `streamIdInUse`: The server sends this message if it detects that there is already an active stream(preparing or publishing state) with that same stream id when a user tries to publish a stream. One may get this error if s/he tries to re-publish a stream with the same stream id without closing the previous WebRTC connection. 
-  ```yml
-  {
+}
+```
+* `streamIdInUse`: The server sends this message if it detects that there is already an active stream(preparing or publishing state) with that same stream id when a user tries to publish a stream. One may get this error if s/he tries to re-publish a stream with the same stream id without closing the previous WebRTC connection. 
+```yml
+{
     command : "error",
     definition : "streamIdInUse",
-  }
-  ```
-  * `publishTimeoutError`: The server sends this message if WebRTC publishing is not started in a specified time period. This value is configurable via `settings.webrtc.client.start.timeoutMs` property in App Configuration. Its default value is 5000 milliseconds   
-  ```yml
-  {
+}
+```
+* `publishTimeoutError`: The server sends this message if WebRTC publishing is not started in a specified time period. This value is configurable via `settings.webrtc.client.start.timeoutMs` property in App Configuration. Its default value is 5000 milliseconds   
+```yml
+{
     command : "error",
     definition : "publishTimeoutError",
-  }
-  ```
+}
+```
 * `invalidStreamName`: it is send when stream name contains special characters.
-
 ```yml
 {
     command : "error",
     definition : "invalidStreamName",
 }
 ```
-
+* `data_store_not_available`: 
+It's sent when data store is not available.
+```yml
+{
+    command : "error",
+    definition : "data_store_not_available"
+}
+```
+* `license_suspended_please_renew_license`: 
+  It's send when license is suspended
+```yml
+{
+    command : "error",
+    definition : "license_suspended_please_renew_license"
+}
+```
+* `already_playing`: 
+  This is sent back to the user when a new play message received while it is playing or it is about to play
+```yml
+{
+    command : "error",
+    definition : "already_playing",
+    streamId: "stream1"
+}
+```
+* `already_publishing`: 
+  This is sent back to the user when a new publish message received while there it is publishing or it about to publish
+```yml
+{
+    command : "error",
+    definition : "already_publishing",
+    streamId: "stream1"
+}
+```
+* `no_codec_enabled_in_the_server`: 
+  This is sent back to the user when there is no codec enabled in the server and someone try to make a publish
+```yml
+{
+    command : "error",
+    definition : "no_codec_enabled_in_the_server",
+    streamId: "stream1"
+}
+```
+* `stream_not_active_or_expired`: 
+  This is sent back to the user when stream plannedStartDate and plannedEndDate values are in interval or not.
+```yml
+{
+    command : "error",
+    definition : "stream_not_active_or_expired",
+}
+```
+* `viewerLimitReached`: 
+  This is send when viewer limit reached. when user is trying to watch a broadcast that already hit the limit, this error is send to client.
+```yml
+{
+    command : "error",
+    definition : "viewerLimitReached",
+}
+```
 ## Miscellaneous WebSocket Methods
 * `ping` & `pong` 
   Whenever you send a ping command to the server, it will respond you with pong command. 
@@ -444,5 +509,24 @@ ws://SERVER_NAME:5080/WebRTCAppEE/websocket
     command: "forceStreamQuality",
     streamId: "write_the_stream_id",
     streamHeight: write_the_height_of_the_resolution_you_want_to_force
+  }
+  ```
+* `server_will_stop`: 
+  It's sent when server is in shutdown process.
+  ```yml
+  {
+
+    command : "notification",
+    definition : "server_will_stop"
+  }
+  ```
+* `leavedFromRoom`: 
+  It's sent after stop command received or if client sents leaveFromRoom command.
+  ```yml
+  {
+
+    command : "notification",
+    definition : "leavedFromRoom",
+    ATTR_ROOM_NAME: "roomName"
   }
   ```
