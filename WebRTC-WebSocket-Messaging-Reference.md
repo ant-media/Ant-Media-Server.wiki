@@ -548,10 +548,10 @@ It's sent when data store is not available.
     trackList: [tracks]
   }
   ```
-* `enabletrack`: Publisher can enable or disable the tracks in the broadcast.
+* `enableTrack`: Publisher can enable or disable the tracks in the broadcast.
   ```yml
   {
-    command : "trackList",
+    command : "enableTrack",
     streamId: "stream1",
     trackId: "id of track",
     enabled: boolean
