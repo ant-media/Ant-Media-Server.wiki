@@ -244,25 +244,19 @@ You can [read more](https://whatismyipaddress.com/cidr/) about CIDR notation.
 
 ## 6. JWT Stream Security Filter
 
-JWT Stream Security feature usage is in Dashboard / Application(LiveApp or etc.) / Publish/Play with JWT Filter for Stream.
+JWT Stream Security feature is enabled/disabled in `Dashboard/LiveApp( or any other)/ Settings/Publish/Play with JWT Filter`. Just take a look at the image for the related part. You can use JWT Stream Security Filter for Stream Publishing and Playing. Publish/Play requests without JWT tokens will not be streamed if you enable the JWT Stream Security Filter as shown below by also adding Secret Key on web panel.
 
 ![Ant Media Server JWT Stream Security Filter](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/ant-media-server-jwt-stream-security-filter-dashboard.png)
 
-You can use JWT Stream Security Filter for Stream Publishing and Playing. Publish/Play requests without JWT tokens will not be streamed.
-
-After version 2.4 JWT Stream Security filter option in the Dashboard will be divided into two parts. There will be separate options for enabling/disabling JWT Stream Security for publishing and for playing. This will allow for example using JWT Stream Security for only players and other security (or no security) for publishers or vice-versa.
-
-### Enable JWT Filter
-
-We are using [JJWT Library](https://github.com/jwtk/jjwt) for Ant Media Server Stream security. If you want to enable this filter, you just need to enable Publish/Play with JWT Filter for Stream and type the Secret key on web panel. Secret key encrypts with `HMAC-SHA256` in JWT Stream Security Filter.
+After version 2.3.3 JWT Stream Security filter option in the Dashboard will be divided into two parts. There will be separate options for enabling/disabling JWT Stream Security for publishing and for playing. This will allow for example using JWT Stream Security for only players and other security (or no security) for publishers or vice-versa. 
 
 ### Generate Publish/Play JWT Token
 
-Let's assume that our secret key is `zautXStXM9iW3aD3FuyPH0TdK4GHPmHq` so that we just need to create a JWT token. Luckily, there are plenty of libraries available at [Libraries for JWT](https://jwt.io/#libraries-io) for your development. For our case, we will just use [Debugger at JWT](https://jwt.io/#debugger-io).
+Let's assume that our secret key is `zautXStXM9iW3aD3FuyPH0TdK4GHPmHq` so that we just need to create a JWT token. Luckily, there are plenty of [libraries available for JWT](https://jwt.io/#libraries-io) for your development. For our case, we will just use [Debugger at JWT](https://jwt.io/#debugger-io).
 
 <img src="images/generate-jwt-stream-token.png?raw=true" alt="">
 
-As shown above, we use HS256 as algorithm and use our secret key `zautXStXM9iW3aD3FuyPH0TdK4GHPmHq` to generate the token. So that our JWT token to access the REST API is:
+As shown above, we use HS256 as algorithm and use our secret key `zautXStXM9iW3aD3FuyPH0TdK4GHPmHq` to generate the token. The payload is not critical for this authorization. You can use any payload to create the token. On the server side, it just checks the token is signed with secret key. So that our JWT token to publish/play the stream is:
 ```
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdHJlYW1JZCI6InN0cmVhbTEiLCJ0eXBlIjoicHVibGlzaCJ9.9otWqr4qTvh8afoBOifR9t9wkeaFQ3FcjMNtPuC2WKk
 ```
