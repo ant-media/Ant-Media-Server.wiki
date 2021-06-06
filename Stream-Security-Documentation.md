@@ -250,7 +250,7 @@ JWT Stream Security feature is enabled/disabled in `Dashboard/LiveApp( or any ot
 
 After version 2.3.3 JWT Stream Security filter option in the Dashboard will be divided into two parts. There will be separate options for enabling/disabling JWT Stream Security for publishing and for playing. This will allow for example using JWT Stream Security for only players and other security (or no security) for publishers or vice-versa. 
 
-### Generate Publish/Play JWT Token
+## Generate Publish/Play JWT Token
 
 Let's assume that our secret key is `zautXStXM9iW3aD3FuyPH0TdK4GHPmHq` so that we just need to create a JWT token. Luckily, there are plenty of [libraries available for JWT](https://jwt.io/#libraries-io) for your development. For our case, we will just use [Debugger at JWT](https://jwt.io/#debugger-io).
 
@@ -282,7 +282,9 @@ http://[IP_Address]:5080/<Application_Name>/rest/v2/broadcasts/<Stream_Id>/jwt-t
 ```
 Expire Date format is Unix Timestamp. Check also -> https://www.epochconverter.com/
 
-**RTMP URL usage:**
+## How to use Publish/Play JWT Token
+ 
+### RTMP URL usage
 ```
 rtmp://[IP_Address]/<Application_Name>/streamID?token=tokenId
 ```
@@ -292,16 +294,16 @@ Here is OBS setting for the JWT Token:
 <img src="images/ant-media-server-one-time-token.png?raw=true" alt="">
 
 
-**Live Stream / VoD URL usage:**
+### HLS/ VoD & Embedded Player Usage
 ```
 http://[IP_Address]/<Application_Name>/streams/streamID.mp4?token=tokenId
 http://[IP_Address]/<Application_Name>/streams/streamID.m3u8?token=tokenId
 http://[IP_Address]/<Application_Name>/play.html?name=streamID&playOrder=hls&token=tokenId
 ```
 
-**WebRTC Publish/Play usages:**
+### WebRTC Publish/Play Usage
 
-_-Playing usage:_ Again the JWT token parameter should be inserted to play WebSocket message. Also please have a look at the principles described in the [WebRTC playing wiki page](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-WebSocket-Messaging-Details#playing-webrtc-stream).
+* Playing:_ Again the JWT token parameter should be inserted to play WebSocket message. Also please have a look at the principles described in the [WebRTC playing wiki page](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-WebSocket-Messaging-Details#playing-webrtc-stream).
 ```
 {
 command : "play",
@@ -310,7 +312,7 @@ token : "tokenId",
 }
 ```
 
-_-Publishing usage:_ Again the JWT token parameter should be inserted to publish WebSocket message. Also please have a look at the principles described in the [WebRTC publishing wiki page](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-WebSocket-Messaging-Details#publishing-webrtc-stream).
+* Publishing:_ Again the JWT token parameter should be inserted to publish WebSocket message. Also please have a look at the principles described in the [WebRTC publishing wiki page](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-WebSocket-Messaging-Details#publishing-webrtc-stream).
 ```
 {
 command : "publish",
@@ -319,4 +321,4 @@ token : "tokenId",
 }
 ```
 
-**This feature is available in Ant Media Server 2.4+ versions.**
+**This feature is available in Ant Media Server 2.3.3+ versions.**
