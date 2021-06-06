@@ -303,22 +303,22 @@ http://[IP_Address]/<Application_Name>/play.html?name=streamID&playOrder=hls&tok
 
 ### WebRTC Publish/Play Usage
 
-* Playing:_ Again the JWT token parameter should be inserted to play WebSocket message. Also please have a look at the principles described in the [WebRTC playing wiki page](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-WebSocket-Messaging-Details#playing-webrtc-stream).
-```
-{
-command : "play",
-streamId : "stream1",
-token : "tokenId",
-}
-```
+* Playing: Again the JWT token parameter should be inserted to play WebSocket message. Also please have a look at the principles described in the [WebRTC playing wiki page](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-WebSocket-Messaging-Details#playing-webrtc-stream).
+  ```
+  {
+  command : "play",
+  streamId : "stream1",
+  token : "tokenId",
+  }
+  ```
 
-* Publishing:_ Again the JWT token parameter should be inserted to publish WebSocket message. Also please have a look at the principles described in the [WebRTC publishing wiki page](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-WebSocket-Messaging-Details#publishing-webrtc-stream).
-```
-{
-command : "publish",
-streamId : "stream1",
-token : "tokenId",
-}
-```
+* Publishing: Again the JWT token parameter should be inserted to publish WebSocket message. Also please have a look at the principles described in the [WebRTC publishing wiki page](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-WebSocket-Messaging-Details#publishing-webrtc-stream).
+  ```
+  {
+  command : "publish",
+  streamId : "stream1",
+  token : "tokenId",
+  }
+  ```
 
 **This feature is available in Ant Media Server 2.3.3+ versions.**
