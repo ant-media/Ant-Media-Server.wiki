@@ -250,7 +250,7 @@ JWT Stream Security feature is enabled/disabled in `Dashboard/LiveApp( or any ot
 
 After version 2.3.3 JWT Stream Security filter option in the Dashboard will be divided into two parts. There will be separate options for enabling/disabling JWT Stream Security for publishing and for playing. This will allow for example using JWT Stream Security for only players and other security (or no security) for publishers or vice-versa. 
 
-## Generate Publish/Play JWT Token
+## Generate JWT Token
 
 Let's assume that our secret key is `zautXStXM9iW3aD3FuyPH0TdK4GHPmHq` so that we just need to create a JWT token. Luckily, there are plenty of [libraries available for JWT](https://jwt.io/#libraries-io) for your development. For our case, we will just use [Debugger at JWT](https://jwt.io/#debugger-io).
 
@@ -260,7 +260,7 @@ As shown above, we use HS256 as algorithm and use our secret key `zautXStXM9iW3a
 ```
 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdHJlYW1JZCI6InN0cmVhbTEiLCJ0eXBlIjoicHVibGlzaCJ9.9otWqr4qTvh8afoBOifR9t9wkeaFQ3FcjMNtPuC2WKk
 ```
-### Generate Publish/Play JWT Token with Expiration Time
+### Generate JWT Token with Expiration Time
 
 Even if it's not necessary to have the payload, there are really useful options that can be used. For instance, you can use exp(expiration time) for JWT token. In order to get more information for the structure, please visit to [Introduction to JWT](https://jwt.io/introduction). Anyway, let me give an example about JWT Token with Expiration Time.
 
@@ -268,7 +268,7 @@ Even if it's not necessary to have the payload, there are really useful options 
 
 As shown above, the expiration time of the token is Mar 08, 2021 02:14:08 GMT+3. It means that you can use the generated token until the expiration time. The unit of expiration time is [unix timestamp](https://www.unixtimestamp.com/). When it expires, the JWT token becomes invalid.
 
-### Generate Publish/Play JWT Token with REST API
+### Generate JWT Token with REST API
 
 You can also generate Publish/Play JWT Token with REST API. The Server creates JWT tokens with [getJwtTokenV2](https://antmedia.io/rest/#/BroadcastRestService/getJwtTokenV2) Rest Service getting `streamId`, `expireDate` and `type` parameters with query parameters. Service returns `tokenId` and other parameters. It is important that `streamId` and `type` parameters should be defined properly. Because `tokenId` needs to match with both `streamId` and `type`.
 
@@ -282,7 +282,7 @@ http://[IP_Address]:5080/<Application_Name>/rest/v2/broadcasts/<Stream_Id>/jwt-t
 ```
 Expire Date format is Unix Timestamp. Check also -> https://www.epochconverter.com/
 
-## How to use Publish/Play JWT Token
+## How to use JWT Token
  
 ### RTMP URL usage
 ```
