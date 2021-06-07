@@ -9,7 +9,8 @@ for publishing & playing streams. Let's make it step by step
 ws://SERVER_NAME:5080/WebRTCAppEE/websocket
 ```
 
-2. Client sends publish JSON command to the server with stream name parameter. (Remove token parameter if token control is not enabled) `Command` and `streamId` is mandatory. Audio and video is enabled default, it can be overwritten.
+2. Client sends publish JSON command to the server with stream name parameter. (Remove token parameter if token control is not enabled) Only `Command` and `streamId` is mandatory. Audio and video is enabled default, it can be overwritten. `Token`, `subscriberId` and `subscriberCode` is for stream security and optional like setting audio and video. You can take a look at this [guide](https://antmedia.io/time-based-one-time-password-totp-makes-streams-secure/) to learn more about `subscriberId` and `subscriberCode` and how to use them. For general `stream security` information take a look at [here](https://github.com/ant-media/Ant-Media-Server/wiki/Stream-Security-Documentation).
+
 
 ```yml
 {
@@ -18,7 +19,7 @@ ws://SERVER_NAME:5080/WebRTCAppEE/websocket
     token : "tokenId",
     video: "boolean",
     audio: "boolean",
-    subscriberId: "publisher",
+    subscriberId: "subscriberId",
     subscriberCode: "subscriberCode"
     
 }
@@ -80,7 +81,7 @@ to the server with takeConfiguration command
 ws://SERVER_NAME:5080/WebRTCAppEE/websocket
 ```
 
-2. Client sends play JSON command to the server with stream name parameter. (Remove token parameter if token control is not enabled) Only  `command` and `streamId` is mandatory, rest is situational, such as `subscriber id`, `code`, `token` and `enabled tracks`.
+2. Client sends play JSON command to the server with stream name parameter. (Remove token parameter if token control is not enabled) Only  `command` and `streamId` is mandatory, rest is situational, such as `subscriber id`, `code`, `token` and `enabled tracks`. You can take a look at this [guide](https://antmedia.io/time-based-one-time-password-totp-makes-streams-secure/) to learn more about `subscriberId` and `subscriberCode` and how to use them. For general `stream security` information take a look at [here](https://github.com/ant-media/Ant-Media-Server/wiki/Stream-Security-Documentation).
 
 ```yml
 {
@@ -88,7 +89,7 @@ ws://SERVER_NAME:5080/WebRTCAppEE/websocket
     streamId : "stream1",
     token : "tokenId",
     trackList: [enabledtracksarray],
-    subscriberId: "player",
+    subscriberId: "subscriberId",
     subscriberCode: "subscriberCode"
 
 }
