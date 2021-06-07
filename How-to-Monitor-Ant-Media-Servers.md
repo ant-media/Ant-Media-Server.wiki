@@ -2,7 +2,7 @@ In this document, you'll learn how to monitor Ant Media Servers with Apache Kafk
 
 * [Install Apache Kafka](#Install-Apache-Kafka)
 * [Install Elasticsearch and Logstash](#Install-Elasticsearch-and-Logstash)
-* [Install Grafan](#Install-Grafana)
+* [Install Grafana](#Install-Grafana)
 
 # Install Apache Kafka
 
