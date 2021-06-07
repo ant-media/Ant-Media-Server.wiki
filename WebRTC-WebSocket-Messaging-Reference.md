@@ -371,7 +371,7 @@ ws://SERVER_NAME:5080/WebRTCAppEE/websocket
 }
 ```
 * `data_store_not_available`: 
-It's sent when data store is not available.
+It's sent when data store is not available. It's not available if it's closed or not available.
 ```yml
 {
     command : "error",
