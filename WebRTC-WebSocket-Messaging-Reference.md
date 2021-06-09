@@ -531,7 +531,7 @@ It's sent when data store is not available. It's not available if it's closed or
     ATTR_ROOM_NAME: "roomName"
   }
   ```
-* `getTrackList`: Sends a request to server to get track list in specified stream.
+* `getTrackList`: Sends a request to server to get track list in specified stream. Token is not mandatory. If stream has token, token needs to be used, otherwise not needed.
   ```yml
   {
 
