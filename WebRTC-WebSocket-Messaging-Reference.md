@@ -82,7 +82,7 @@ ws://SERVER_NAME:5080/WebRTCAppEE/websocket
 ```
 
 2. Client sends play JSON command to the server with stream name parameter. (Remove token parameter if token control is not enabled) Only  `command` and `streamId` is mandatory, rest is situational, such as `subscriber id`, `code`, `token` and `enabled tracks`. You can take a look at this [guide](https://antmedia.io/time-based-one-time-password-totp-makes-streams-secure/) to learn more about `subscriberId` and `subscriberCode` and how to use them. For general `stream security` information take a look at [here](https://github.com/ant-media/Ant-Media-Server/wiki/Stream-Security-Documentation).
-
+When there are multitracks on the webrtc stream user can speficy the tracks that needs to be played. If there are 2 tracks on the stream, user can specify the both and both track will be played. To get all tracks in a stream you can take a look in `getTrackList` command that is in the [miscellaneous](https://github.com/ant-media/Ant-Media-Server/wiki/WebRTC-WebSocket-Messaging-Reference/_edit#miscellaneous-websocket-methods) part.
 ```yml
 {
     command : "play",
@@ -133,7 +133,7 @@ ws://SERVER_NAME:5080/WebRTCAppEE/websocket
     streamId: "stream1",
 }
 ```
-8. Client sends toggle video to stop/start incoming video packets from a video track ( streamId = trackId for single track use )
+8. Client sends toggle video to stop/start incoming video packets from a video track ( streamId = trackId for single track use ) Enabled is `true` as default. `trackId` and `streamId` is mandatory.
 ```yml
 {
     command : "toggleVideo",
@@ -142,7 +142,7 @@ ws://SERVER_NAME:5080/WebRTCAppEE/websocket
     enabled: boolean
 }
 ```
-9. Client sends toggle audio to stop/start incoming audio packets from an audio track ( streamId = trackId for single track use )
+9. Client sends toggle audio to stop/start incoming audio packets from an audio track ( streamId = trackId for single track use ) Enabled is `true` as default. `trackId` and `streamId` is mandatory.
 ```yml
 {
     command : "toggleAudio",
