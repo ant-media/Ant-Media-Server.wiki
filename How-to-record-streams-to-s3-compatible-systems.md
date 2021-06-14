@@ -20,23 +20,12 @@ You will see the Dashboard below after clicking the **Create the Container**.
 
 ![](https://github.com/ant-media/Ant-Media-Server/wiki/images/ovh-object-storage-dashboard.png)
 
-You need to add a new bean to `red5-web.xml` of your app as seen below. `red5-web.xml` file is under `WEB-INF` folder of your app. For example: `webapps / LiveApp / WEB-INF / red5-web.xml`
-
 Here you see the sample S3 credentials. You need to set to yours:
 
-```
-<bean id="app.storageClient" class="io.antmedia.storage.AmazonS3StorageClient">
-    <property name="accessKey" value="xxxxxxxxxxxxxxxxxxxxxxxxxxxxx" />
-    <property name="secretKey" value="yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy" /> 
-    <property name="endpoint" value="https://s3.sbg.cloud.ovh.net" />
-    <property name="region" value="sbg" />
-    <property name="storageName" value="test-storage" />
-</bean>
-```
-Save the file and restart the server
-```
-sudo service antmedia restart
-```
+Then, log in the `http://your_ams_server:5080`, enable the `Record Live Streams as MP4` and `Enable S3 Recording`, enter the S3 credentials you have created and save the settings.
+
+![](https://github.com/ant-media/Ant-Media-Server/wiki/images/ams_s3_ovh.png)
+
 Your MP4 files and Preview files will be uploaded to your OVH Object Storage automatically.
 
 ### How to record streams on Digital Ocean Spaces?
@@ -59,21 +48,10 @@ After generating Access keys and Secret keys, there is only one step left.
 
 ![](https://github.com/ant-media/Ant-Media-Server/wiki/images/digital-ocean-s3-endpoint.png)
 
-You need to add a new bean to `red5-web.xml` of your app as seen below. `red5-web.xml` file is under `WEB-INF` folder of your app. For example: `webapps / LiveApp / WEB-INF / red5-web.xml`
+Then, log in the `http://your_ams_server:5080`, enable the `Record Live Streams as MP4` and `Enable S3 Recording`, enter the S3 credentials you have created and save the settings.
 
-```
-<bean id="app.storageClient" class="io.antmedia.storage.AmazonS3StorageClient">
-    <property name="accessKey" value="xxxxxxxxxxxxxxxxxxxxxxxxxxxxx" />
-    <property name="secretKey" value="yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy" /> 
-    <property name="endpoint" value="fra1.digitaloceanspaces.com" />
-    <property name="region" value="fra1" />
-    <property name="storageName" value="test-storage-s3" />
-</bean>
-```
-Save the file and restart the server
-```
-sudo service antmedia restart
-```
+![](https://github.com/ant-media/Ant-Media-Server/wiki/images/ams_s3_do.png)
+
 Your MP4 files and Preview files will be uploaded to your Digital Ocean Spaces automatically.
 
 ### How to record streams on Wasabi Storage?
@@ -88,22 +66,10 @@ After generating Access keys and Secret keys, you need to create a bucket. Just 
 
 ![](https://github.com/ant-media/Ant-Media-Server/wiki/images/wasabi-create-a-bucket.png)
 
-You need to add a new bean to `red5-web.xml` of your app as seen below. `red5-web.xml` file is under `WEB-INF` folder of your app. For example: `webapps / LiveApp / WEB-INF / red5-web.xml`
+Then, log in the `http://your_ams_server:5080`, enable the `Record Live Streams as MP4` and `Enable S3 Recording`, enter the S3 credentials you have created and save the settings.
 
-```
-<bean id="app.storageClient" class="io.antmedia.storage.AmazonS3StorageClient">
-    <property name="accessKey" value="xxxxxxxxxxxxxxxxxxxxxxxxxxxxx" />
-    <property name="secretKey" value="yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy" />
-    <property name="region" value="us-west-1" />
-    <property name="endpoint" value="https://s3.us-west-1.wasabisys.com" />
-    <property name="storageName" value="testselim" />
-</bean>
-```
+![](https://github.com/ant-media/Ant-Media-Server/wiki/images/ams_s3_wasabi.png)
 
-Save the file and restart the server
-```
-sudo service antmedia restart
-```
 Your MP4 files and Preview files will be uploaded to your Wasabi storage automatically.
 
 ### Conclusion:
