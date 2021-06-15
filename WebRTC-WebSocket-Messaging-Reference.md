@@ -161,7 +161,7 @@ When there are multitracks on the webrtc stream user can speficy the tracks that
 ws://SERVER_NAME:5080/WebRTCAppEE/websocket
 ```
 
-2. Client sends join JSON command to the server with stream name parameter. If only want to play, mode can be set to play, if user wants to publish and play at the same time, both can be set. Only `command` and `streamId` is mandatory. As default, `mode` is set to `both` and multiPeer is `false`.
+2. Client sends join JSON command to the server with stream name parameter. If only want to play, mode can be set to play, if user wants to publish and play at the same time, both can be set. Only `command` and `streamId` is mandatory. Mode and multiPeer is only for embedded SDK and should not be used unless you are using embedded SDK. As default, `mode` is set to `both` and multiPeer is `false`.
 
 ```yml
 {
