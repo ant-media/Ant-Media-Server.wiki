@@ -6,4 +6,4 @@ Installation On Running AWS Instance:
 * Contact Us: send email to contact@antmedia.io and ask for the new version  
 * Connect your server with ssh  
 * Download the new version of Ant Media Server to your instance  
-* Install new version as told in [this document](https://github.com/ant-media/Ant-Media-Server/wiki/Installation)  
+* Install new version as explained in [this document](https://github.com/ant-media/Ant-Media-Server/wiki/Installation)  
