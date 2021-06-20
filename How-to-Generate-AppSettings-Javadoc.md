@@ -1,4 +1,4 @@
-* Clone the Ant-Media-Server-Commong and cd to Ant-Media-Server-Common/
+* Clone the Ant-Media-Server-Common and cd to Ant-Media-Server-Common/
 * Run the command 
   ```
   $ mvn javadoc:javadoc -Dshow=private
