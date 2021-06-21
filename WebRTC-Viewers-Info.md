@@ -7,7 +7,7 @@ You should pass this information by setting the `viewerInfo` field of `WebRTCAda
 ![](images/viewer_info.png)
 
 
-**For example**, to assign IDs to viewers according to the time, you may add such a line `viewerInfo = "test_"+Date.now();` in the [player.html](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/player.html) 
+**For example**, to assign IDs to viewers according to the time, you may add such a line `viewerInfo : "test_"+Date.now(),` in the [player.html](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/player.html) 
 
 Then you can check it by calling this REST method:
 
