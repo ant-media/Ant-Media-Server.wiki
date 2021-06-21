@@ -2,7 +2,9 @@ Ant Media Server doesn't get any information for WebRTC viewers in the server si
 
 This data is involved in the return of the [webrtc-client-stats](https://antmedia.io/rest/#/BroadcastRestService/getWebRTCClientStatsListV2) REST method and also in Grafana reports. 
 
-You should pass this information by setting the `viewerInfo` field of `WebRTCAdaptor` object in your WebRTC player.
+You should pass this information by setting the `viewerInfo` field of `WebRTCAdaptor` object in your WebRTC player as in the picture:
+![](images/viewer_info.png)
+
 
 **For example**, to assign IDs to viewers according to the time, you may add such a line `webRTCAdaptor.viewerInfo = "test_"+Date.now();` in the [player.html](https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/player.html) 
 
