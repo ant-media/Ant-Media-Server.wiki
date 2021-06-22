@@ -165,7 +165,7 @@ If you want to monitor Ant Media Server, you need to set the IP address of your 
 **2.** Update package lists and install elastic search
 
    ```
-   apt-get update && apt-get install elasticsearch
+   sudo apt-get update && sudo apt-get install elasticsearch
    ```
 
 **3.** Enable and start elasticsearch service
