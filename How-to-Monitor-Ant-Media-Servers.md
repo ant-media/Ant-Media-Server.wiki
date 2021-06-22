@@ -170,8 +170,8 @@ If you want to monitor Ant Media Server, you need to set the IP address of your 
 
 **3.** Enable and start elasticsearch service
    ```
-   systemctl enable elasticsearch.service
-   systemctl start elasticsearch.service
+   sudo systemctl enable elasticsearch.service
+   sudo systemctl start elasticsearch.service
    ```
 ### Install Logstash
 
@@ -179,11 +179,11 @@ Logstash is a server‑side data processing pipeline that ingests data from mult
 
 **1.** Update your package lists, then install `logstash` with the following command
    ```
-   apt-get update && apt-get install logstash
+   sudo apt-get update && sudo apt-get install logstash
    ```
 **2.** Enable logstash service
    ```
-   systemctl enable logstash.service
+   sudo systemctl enable logstash.service
    ```
 **3.** Configure logstash. Create **/etc/logstash/conf.d/logstash.conf** file and add below content. Please don't forget to replace `kafka_server_ip` and make sure `elasticsearch_ip` is correct.
    ```
