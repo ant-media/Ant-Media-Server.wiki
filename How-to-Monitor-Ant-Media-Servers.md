@@ -212,7 +212,7 @@ Logstash is a server‑side data processing pipeline that ingests data from mult
    ```
 **4.** Save and close the file, then restart `logstash` service
    ```
-   systemctl restart logstash
+   sudo systemctl restart logstash
    ```
 
 ### Test Elasticsearch and Logstash Configuration
