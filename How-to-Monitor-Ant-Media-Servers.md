@@ -238,8 +238,8 @@ Grafana is an open source metric analytics & visualization suite.
    ```
 **2.** Enable and start grafana server 
    ```
-   systemctl enable grafana-server
-   systemctl start grafana-server
+   sudo systemctl enable grafana-server
+   sudo systemctl start grafana-server
    ```
 ### Configure Grafana 
 
