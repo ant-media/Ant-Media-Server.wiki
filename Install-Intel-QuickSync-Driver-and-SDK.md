@@ -57,15 +57,21 @@ sudo ldconfig
 
 ## Install and Configure Ant Media Server
 
-Just install the Ant Media Server with the traditional way
+* Just install the Ant Media Server with the traditional way
+* Edit the properties file
 ```
 sudo nano /usr/local/antmedia/webapps/WebRTCAppEE/WEB-INF/red5-web.properties 
 ````
 
 Add `settings.encoding.encoderName=h264_qsv` save and exit from the editor.
 
+* Add `antmedia` user to `video` group
 ```
 sudo usermod -aG video antmedia
+```
+
+* Restart the Ant Media Server
+```
 sudo service antmedia restart
 ```
 
