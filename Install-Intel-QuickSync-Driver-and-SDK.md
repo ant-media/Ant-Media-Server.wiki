@@ -1,4 +1,3 @@
-# Instal Intel QuickSync Driver and SDK
 
 In order to use QuickSync encoders(currently supported h264_qsv), following packages should be installed. 
 This setup procedure is for ubuntu 18.04. (We've tried to install apt packages for ubuntu 20.04. However we've not succeed.)
