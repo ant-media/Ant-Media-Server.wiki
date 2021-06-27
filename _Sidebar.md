@@ -93,6 +93,7 @@
   * [Spaceport Volumetric Capture](Spaceport-Volumetric-Capture)
 * [WebRTC Viewers Info](WebRTC-Viewers-Info)
 * [How to record streams to s3 compatible systems](How-to-record-streams-to-s3-compatible-systems)
+* [Install QuickSync Driver and SDK](Install-Intel-QuickSync-Driver-and-SDK)
 
 
 ## Proposals
