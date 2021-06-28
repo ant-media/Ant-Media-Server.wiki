@@ -28,7 +28,7 @@ As shown above, the expiration time of the token is Mar 20, 2021 14:17:02 GMT+3.
 ## Use Token for Accessing REST Filter API
 Using JWT token is so simple just add `Authorization` header with JWT Token as shown below.  
   ```
-  curl -X POST -H "Content-Type: application/json" -H "Authorization: {JWTToken}" "https://{domain:port}/{application}/rest/v2/broadcasts/create -d '{"name":" {streamName}"}'"
+  curl -X POST -H "Content-Type: application/json" -H "Authorization: {JWTToken}" "https://{domain:port}/{application}/rest/v2/broadcasts/create" -d '{"name":"{streamName}"}'
   ```
 
 You can also use Postman as in the image below
