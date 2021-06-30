@@ -27,7 +27,7 @@ cd libva/
  ./autogen.sh
 make 
 sudo make install
-cd ..
+cd ../..
 ```
 
 ## Install Intel Media Driver
