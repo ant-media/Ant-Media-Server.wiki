@@ -36,7 +36,7 @@ git clone https://github.com/intel/media-driver.git
 mkdir build_media
 cd build_media
 cmake ../media-driver
-make -j"$(nproc)"
+make 
 sudo make install
 cd ..
 ```
