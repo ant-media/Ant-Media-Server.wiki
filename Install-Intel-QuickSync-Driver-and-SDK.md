@@ -25,7 +25,7 @@ cd ..
 git clone https://github.com/intel/libva.git
 cd libva/
  ./autogen.sh
-make -j"$(nproc)"
+make 
 sudo make install
 cd ..
 ```
