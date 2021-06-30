@@ -47,7 +47,7 @@ git clone https://github.com/Intel-Media-SDK/MediaSDK msdk
 cd msdk
 mkdir build && cd build
 cmake ..
-make -j"$(nproc)"
+make
 sudo make install
 echo "/opt/intel/mediasdk/lib/" > msdk.conf
 sudo mv msdk.conf /etc/ld.so.conf.d/
