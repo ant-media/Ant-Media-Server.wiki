@@ -17,7 +17,7 @@ mkdir build && cd build
 cmake -DCMAKE_BUILD_TYPE=Release -DARCH=64 ..
 make 
 sudo make install
-cd ..
+cd ../..
 ```
 
 ## Install Libva
