@@ -15,7 +15,7 @@ git clone https://github.com/intel/gmmlib.git
 cd gmmlib/
 mkdir build && cd build
 cmake -DCMAKE_BUILD_TYPE=Release -DARCH=64 ..
-make -j"$(nproc)"
+make 
 sudo make install
 cd ..
 ```
