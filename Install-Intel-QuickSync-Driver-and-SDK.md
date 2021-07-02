@@ -6,7 +6,7 @@ QuickSync is supported in Ant Media Server v2.4.0 and later versions.
 
 ## Basic Requirements
 ``` 
-sudo apt install cmake build-essential pkg-config autoconf libtool libdrm-dev libva-dev
+sudo apt install cmake build-essential pkg-config autoconf libtool libdrm-dev libva-dev libx11-dev
 ```
 
 ## Install GMMLIB
