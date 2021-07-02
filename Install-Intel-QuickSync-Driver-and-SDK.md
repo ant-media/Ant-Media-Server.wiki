@@ -12,7 +12,7 @@ sudo apt install cmake build-essential pkg-config autoconf libtool libdrm-dev li
 Make sure that BIOS settings enables the graphics cards as follows
 
 `Chipset` > `North Bridge` > `Graphics Configuration`
-
+![OBS (QuickSync Bios Software) interface](images/quick_sync_bios_configuration.jpeg)
 
 
 
