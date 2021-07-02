@@ -9,6 +9,13 @@ QuickSync is supported in Ant Media Server v2.4.0 and later versions.
 sudo apt install cmake build-essential pkg-config autoconf libtool libdrm-dev libva-dev libx11-dev
 ```
 
+Make sure that BIOS settings enables the graphics cards as follows
+
+`Chipset` > `North Bridge` > `Graphics Configuration`
+
+
+
+
 ## Install GMMLIB
 ```
 git clone https://github.com/intel/gmmlib.git
