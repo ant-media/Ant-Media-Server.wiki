@@ -15,7 +15,6 @@ Nginx started out as an open source web server designed for maximum performance 
 ![Open WebRTCAppEE](images/origin_edge.png)
 
 ## Nginx Installation
-> We prefer to install latest Nginx version
 
 Install the prerequisites
 
@@ -28,48 +27,58 @@ To set up the apt repository for stable nginx packages, run the following comman
 echo "deb http://nginx.org/packages/`lsb_release -d | awk '{print $2}' | tr '[:upper:]' '[:lower:]'` `lsb_release -cs` nginx" \
     | sudo tee /etc/apt/sources.list.d/nginx.list
 ```
-import an official nginx signing key
+Import an official nginx signing key
 
 ```
 curl -fsSL https://nginx.org/keys/nginx_signing.key | sudo apt-key add -
 ```
 
-run the following commands to install nginx
+Run the following commands to install nginx
 ```
 apt update 
 apt install nginx -y
 ```
+
 ### Let's Encrypt for Nginx SSL Termination
-run the following commands to install certbot
+Run the following commands to install certbot
 ```
 apt install certbot python-certbot-nginx
 ```
-run the following commands to create certificate
+Run the following commands to create certificate
 ```
 certbot --nginx -d yourdomain.com -d www.yourdomain.com
 ```
-edit crontab file
-`crontab -e`
+Edit crontab file
+```
+crontab -e
+```
 
 add below line to renew certificate each 80 days.
-`0 0 */80 * * root certbot -q renew --nginx`
+```
+0 0 */80 * * root certbot -q renew --nginx
+```
 
 ## Configure NGINX as a Load Balancer
 
-### Backup default nginx configuration
-`mv /etc/nginx/nginx.conf{,_bck}`
+Backup default nginx configuration
+```
+mv /etc/nginx/nginx.conf{,_bck}
+```
 
-create new a nginx.conf file with your favorite editor
+Create new a nginx.conf file with your favorite editor
 
-`vim /etc/nginx/nginx.conf`
+```
+vim /etc/nginx/nginx.conf
+```
 
-In that file, copy the following contents
+In that file, copy the following contents. Change `{AMS_ORIGIN1_IP}` and `{AMS_ORIGIN2_IP}` with your origin Ant Media Server instances.    
 ```
 # RTMP stream configuration
 stream {
     upstream stream_backend {
-	server AMS_ORIGIN1_IP:1935;
-        server AMS_ORIGIN2_IP:1935;
+	server {AMS_ORIGIN1_IP}:1935;
+        server {AMS_ORIGIN2_IP}:1935;
+        #you can more instances
     }
     
     server {
@@ -79,13 +88,13 @@ stream {
         proxy_connect_timeout 1s;
     }
 
-# If you want to use RTMPS, uncomment the lines below.
+# If you want to use RTMPS, uncomment the lines below. Change `{YOUR_DOMAIN}` with your fully qualified domain name. 
 
 #    server {
 #        listen 1936 ssl;
 #        proxy_pass backend;
-#        ssl_certificate /etc/letsencrypt/live/yourdomain/fullchain.pem;
-#        ssl_certificate_key /etc/letsencrypt/live/yourdomain/privkey.pem;
+#        ssl_certificate /etc/letsencrypt/live/{YOUR_DOMAIN}/fullchain.pem;
+#        ssl_certificate_key /etc/letsencrypt/live/{YOUR_DOMAIN}/privkey.pem;
 #    }
     
 }
@@ -101,18 +110,21 @@ events {
     use epoll;
 }
 
+# Change `{AMS_ORIGIN1_IP}` and `{AMS_ORIGIN2_IP}` with your origin Ant Media Server instance addresses  
 http {
       #Ant Media Origin
       upstream antmedia_origin {
       ip_hash;
-      server AMS_ORIGIN1_IP:5080;
-      server AMS_ORIGIN2_IP:5080;
+      server {AMS_ORIGIN1_IP}:5080;
+      server {AMS_ORIGIN2_IP}:5080;
     }
+
+# Change `{AMS_EDGE1_IP}` and `{AMS_EDGE2_IP}` with your origin Ant Media Server instance addresses  
     #Ant Media Edge
     upstream antmedia_edge {
       ip_hash;
-      server AMS_EDGE1_IP:5080;
-      server AMS_EDGE2_IP:5080;
+      server {AMS_EDGE1_IP}:5080;
+      server {AMS_EDGE2_IP}:5080;
     }
 
     sendfile on;
@@ -161,10 +173,11 @@ http {
     }  
 
     #Origin Configuration
+    #Change `{YOUR_DOMAIN}` with your fully qualified domain name. 
     server {
             listen 443 ssl;
-            ssl_certificate /etc/letsencrypt/live/yourdomain.com/fullchain.pem;
-            ssl_certificate_key /etc/letsencrypt/live/yourdomain.com/privkey.pem;
+            ssl_certificate /etc/letsencrypt/live/{YOUR_DOMAIN}/fullchain.pem;
+            ssl_certificate_key /etc/letsencrypt/live/{YOUR_DOMAIN}/privkey.pem;
             server_name yourdomain.com;
 
             location / {
@@ -179,10 +192,11 @@ http {
     
     
     #Edge Configuration
+    #  Change `{YOUR_DOMAIN}` with your fully qualified domain name. 
     server {
             listen 5443 ssl;
-	        ssl_certificate /etc/letsencrypt/live/yourdomain.com/fullchain.pem;
-                ssl_certificate_key /etc/letsencrypt/live/yourdomain.com/privkey.pem;
+	        ssl_certificate /etc/letsencrypt/live/{YOUR_DOMAIN}/fullchain.pem;
+                ssl_certificate_key /etc/letsencrypt/live/{YOUR_DOMAIN}/privkey.pem;
 	        server_name yourdomain.com;
 
  	        location / {
@@ -205,13 +219,17 @@ Save and close that file.
 
 On our server, we have to remove the symbolic link to default, in the /etc/nginx/sites-enabled folder.
 
-`sudo rm /etc/nginx/sites-enabled/default`
+```
+sudo rm -f /etc/nginx/sites-enabled/default
+```
 
 Check your configuration for any Error using the following command.
 
-`nginx -t`
+```
+nginx -t
+```
 
-And Finally Enable and Restart nginx service
+Enable and restart nginx service
 ```
 systemctl enable nginx
 systemctl restart nginx
