@@ -159,7 +159,7 @@ Add the following lines in **haproxy.conf**
   ```
   listen rtmps
 	mode tcp
-	bind :1935 ssl crt /etc/haproxy/ssl.pem # Your cert file.
+	bind :8443 ssl crt /etc/haproxy/ssl.pem # Your cert file.
 	server rtmp {WRITE_YOUR_FIRST_AMS_SERVER_IP_ADDRESS}:1935
         server rtmp {WRITE_YOUR_SECOND_AMS_SERVER_IP_ADDRESS}:1935
   ```
