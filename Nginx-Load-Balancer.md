@@ -75,7 +75,7 @@ In that file, copy the following contents. Please change the content in curl bra
 ```
 # RTMP stream configuration
 stream {
-    # Change `{AMS_ORIGIN1_IP}` and `{AMS_ORIGIN2_IP}` with your origin Ant Media Server instances.    
+    # Change {AMS_ORIGIN1_IP} and {AMS_ORIGIN2_IP} with your origin Ant Media Server instances.    
     upstream stream_backend {
 	server {AMS_ORIGIN1_IP}:1935;
         server {AMS_ORIGIN2_IP}:1935;
@@ -89,7 +89,7 @@ stream {
         proxy_connect_timeout 1s;
     }
 
-# If you want to use RTMPS, uncomment the lines below. Change `{YOUR_DOMAIN}` with your fully qualified domain name. 
+# If you want to use RTMPS, uncomment the lines below. Change {YOUR_DOMAIN} with your fully qualified domain name. 
 
 #    server {
 #        listen 1936 ssl;
@@ -111,7 +111,7 @@ events {
     use epoll;
 }
 
-# Change `{AMS_ORIGIN1_IP}` and `{AMS_ORIGIN2_IP}` with your origin Ant Media Server instance addresses  
+# Change {AMS_ORIGIN1_IP} and {AMS_ORIGIN2_IP} with your origin Ant Media Server instance addresses  
 http {
       #Ant Media Origin
       upstream antmedia_origin {
@@ -120,7 +120,7 @@ http {
       server {AMS_ORIGIN2_IP}:5080;
     }
 
-# Change `{AMS_EDGE1_IP}` and `{AMS_EDGE2_IP}` with your origin Ant Media Server instance addresses  
+# Change {AMS_EDGE1_IP} and {AMS_EDGE2_IP} with your origin Ant Media Server instance addresses  
     #Ant Media Edge
     upstream antmedia_edge {
       ip_hash;
@@ -174,7 +174,7 @@ http {
     }  
 
     #Origin Configuration
-    #Change `{YOUR_DOMAIN}` with your fully qualified domain name. 
+    #Change {YOUR_DOMAIN} with your fully qualified domain name. 
     server {
             listen 443 ssl;
             ssl_certificate /etc/letsencrypt/live/{YOUR_DOMAIN}/fullchain.pem;
@@ -193,7 +193,7 @@ http {
     
     
     #Edge Configuration
-    #  Change `{YOUR_DOMAIN}` with your fully qualified domain name. 
+    #  Change {YOUR_DOMAIN} with your fully qualified domain name. 
     server {
             listen 5443 ssl;
 	        ssl_certificate /etc/letsencrypt/live/{YOUR_DOMAIN}/fullchain.pem;
