@@ -71,10 +71,11 @@ Create new a nginx.conf file with your favorite editor
 vim /etc/nginx/nginx.conf
 ```
 
-In that file, copy the following contents. Change `{AMS_ORIGIN1_IP}` and `{AMS_ORIGIN2_IP}` with your origin Ant Media Server instances.    
+In that file, copy the following contents. Please change the content in curl brackets '{' '}' with your own values
 ```
 # RTMP stream configuration
 stream {
+    # Change `{AMS_ORIGIN1_IP}` and `{AMS_ORIGIN2_IP}` with your origin Ant Media Server instances.    
     upstream stream_backend {
 	server {AMS_ORIGIN1_IP}:1935;
         server {AMS_ORIGIN2_IP}:1935;
