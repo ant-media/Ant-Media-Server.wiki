@@ -96,7 +96,7 @@ sudo apt-get install haproxy=2.0.\*
   ```
   With the configuration above you can visit `http://HAPROXY_LB:6080/haproxy_stats` URL to monitor the HAProxy
 
-  * RTMP Load Balancing
+  #### RTMP Load Balancing
 
   Add following lines for RTMP Load balancing. Please change "{WRITE_YOUR_FIRST_AMS_SERVER_IP_ADDRESS}" and "{WRITE_YOUR_SECOND_AMS_SERVER_IP_ADDRESS}" with your Ant Media Server addresses.
 
@@ -112,7 +112,7 @@ sudo apt-get install haproxy=2.0.\*
       server ams2 {WRITE_YOUR_SECOND_AMS_SERVER_IP_ADDRESS}:1935 check  # Ant Media Server instance 2
       # you can add more instances 
   ```
-  * HTTP Load Balancing
+  #### HTTP Load Balancing
 
   Add following lines to add HTTP Load Balancing
   ```
@@ -123,7 +123,8 @@ sudo apt-get install haproxy=2.0.\*
     reqadd X-Forwarded-Proto:\ http
     default_backend backend_http
   ```
-  * HTTPS Load Balancing
+  #### HTTPS Load Balancing
+
   Add following lines to add HTTPS Load Balancing
   ```
   frontend frontend_https
@@ -132,9 +133,9 @@ sudo apt-get install haproxy=2.0.\*
     reqadd X-Forwarded-Proto:\ https
     default_backend backend_http
   ```
-  * Backend Servers
+  #### HTTP Backend Servers
   
-  Specify the backend servers for HTTP Load Balancing. Please change "{WRITE_YOUR_FIRST_AMS_SERVER_IP_ADDRESS}" and "{WRITE_YOUR_SECOND_AMS_SERVER_IP_ADDRESS}" with your Ant Media Server addresses.
+  Specify the backend servers for HTTP Load Balancing. Please change `{WRITE_YOUR_FIRST_AMS_SERVER_IP_ADDRESS}` and `{WRITE_YOUR_SECOND_AMS_SERVER_IP_ADDRESS}` with your Ant Media Server addresses.
   ```
   backend backend_http
     # below line forwards http requests to https, if you do not have SSL termination, remove it
@@ -146,7 +147,8 @@ sudo apt-get install haproxy=2.0.\*
     # you can add more instances 
   ```
 
-* If you want to encrypt your RTMP traffic, follow the instructions below.
+  #### RTMPS Load Balancing
+If you want to encrypt your RTMP traffic, follow the instructions below.
 
 Append KEY and CRT to ssl.pem
 ```
@@ -157,7 +159,7 @@ Add the following lines in **haproxy.conf**
   ```
   listen rtmps
 	mode tcp
-	bind :443 ssl crt /etc/haproxy/ssl.pem # Your cert file.
+	bind :1935 ssl crt /etc/haproxy/ssl.pem # Your cert file.
 	server rtmp {WRITE_YOUR_FIRST_AMS_SERVER_IP_ADDRESS}:1935
         server rtmp {WRITE_YOUR_SECOND_AMS_SERVER_IP_ADDRESS}:1935
   ```
