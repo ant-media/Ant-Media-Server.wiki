@@ -83,7 +83,7 @@ sudo apt-get install haproxy=2.0.\*
  hardware and cluster size.
 
   * Add Monitoring Parameters
-  Please change `Username` and `Password`. You can use these parameters while entering the monitor panel
+  Please change `{WRITE_YOUR_USERNAME}` and `{WRITE_YOUR_PASSWORD}` with your own username and password. You can use these parameters while entering the monitor panel
   ```
   listen stats # Define a listen section called "stats"
     bind :6080 
@@ -92,11 +92,14 @@ sudo apt-get install haproxy=2.0.\*
     stats hide-version  # Hide HAProxy version
     stats realm Haproxy\ Statistics  # Title text for popup window
     stats uri /haproxy_stats  # Stats URI
-    stats auth Username:Password  # Authentication credentials
+    stats auth {WRITE_YOUR_USERNAME}:{WRITE_YOUR_PASSWORD}  # Authentication credentials
   ```
   With the configuration above you can visit `http://HAPROXY_LB:6080/haproxy_stats` URL to monitor the HAProxy
 
   * RTMP Load Balancing
+
+  Add following lines for RTMP Load balancing. Please change "{WRITE_YOUR_FIRST_AMS_SERVER_IP_ADDRESS}" and "{WRITE_YOUR_SECOND_AMS_SERVER_IP_ADDRESS}" with your Ant Media Server addresses.
+
   ```
   frontend rtmp_lb
       bind *:1935 
@@ -105,11 +108,13 @@ sudo apt-get install haproxy=2.0.\*
 
   backend backend_rtmp
       mode tcp
-      server ams1 172.30.0.42:1935 check  # Ant Media Server instance 1
-      server ams2 172.30.0.48:1935 check  # Ant Media Server instance 2
+      server ams1 {WRITE_YOUR_FIRST_AMS_SERVER_IP_ADDRESS}:1935 check  # Ant Media Server instance 1
+      server ams2 {WRITE_YOUR_SECOND_AMS_SERVER_IP_ADDRESS}:1935 check  # Ant Media Server instance 2
       # you can add more instances 
   ```
   * HTTP Load Balancing
+
+  Add following lines to add HTTP Load Balancing
   ```
   frontend http_lb
     bind *:80
@@ -119,6 +124,7 @@ sudo apt-get install haproxy=2.0.\*
     default_backend backend_http
   ```
   * HTTPS Load Balancing
+  Add following lines to add HTTPS Load Balancing
   ```
   frontend frontend_https
     bind *:443 ssl crt  /etc/haproxy/certs/$DOMAIN.pem
@@ -127,14 +133,16 @@ sudo apt-get install haproxy=2.0.\*
     default_backend backend_http
   ```
   * Backend Servers
+  
+  Specify the backend servers for HTTP Load Balancing. Please change "{WRITE_YOUR_FIRST_AMS_SERVER_IP_ADDRESS}" and "{WRITE_YOUR_SECOND_AMS_SERVER_IP_ADDRESS}" with your Ant Media Server addresses.
   ```
   backend backend_http
     # below line forwards http requests to https, if you do not have SSL termination, remove it
     redirect scheme https if ! { ssl_fc }  
     # below line provides session stickiness
     cookie JSESSIONID prefix nocache  
-    server ams1 172.30.0.42:5080 check cookie ams1  #if you do not use session stickiness, remove cookie ams1
-    server ams2 172.30.0.42:5080 check cookie ams2  #if you do not use session stickiness, remove cookie ams2
+    server ams1 {WRITE_YOUR_FIRST_AMS_SERVER_IP_ADDRESS}:5080 check cookie ams1  #if you do not use session stickiness, remove cookie ams1
+    server ams2 {WRITE_YOUR_SECOND_AMS_SERVER_IP_ADDRESS}:5080 check cookie ams2  #if you do not use session stickiness, remove cookie ams2
     # you can add more instances 
   ```
 
@@ -150,8 +158,8 @@ Add the following lines in **haproxy.conf**
   listen rtmps
 	mode tcp
 	bind :443 ssl crt /etc/haproxy/ssl.pem # Your cert file.
-	server rtmp 172.30.0.42:1935
-    server rtmp 172.30.0.48:1935
+	server rtmp {WRITE_YOUR_FIRST_AMS_SERVER_IP_ADDRESS}:1935
+        server rtmp {WRITE_YOUR_SECOND_AMS_SERVER_IP_ADDRESS}:1935
   ```
 
 ### Starting HAProxy
