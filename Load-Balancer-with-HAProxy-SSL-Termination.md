@@ -148,18 +148,27 @@ sudo apt-get install haproxy=2.0.\*
   ```
 
   #### RTMPS Load Balancing
-If you want to encrypt your RTMP traffic, follow the instructions below.
+In order to encrypt your RTMP traffic, follow the instructions below.
 
-Append KEY and CRT to ssl.pem
+* If you're using let's encrypt, run the following command. Replace $DOMAIN with your own FQDN 
 ```
-cat ssl.key ssl.crt >> /etc/haproxy/ssl.pem
+sudo -E bash -c 'cat /etc/letsencrypt/live/$DOMAIN/fullchain.pem /etc/letsencrypt/live/$DOMAIN/privkey.pem > /etc/haproxy/certs/$DOMAIN.pem'
+``` 
+* If you're having a third party certificate, you can even generate pem file like this. 
+
+Append KEY and CRT to ssl.pem. Replace $DOMAIN with your own FQDN 
 ```
+cat ssl.key ssl.crt >> /etc/haproxy/certs/$DOMAIN.pem 
+```
+If you
+
 Add the following lines in **haproxy.conf**
 
   ```
   listen rtmps
 	mode tcp
-	bind :8443 ssl crt /etc/haproxy/ssl.pem # Your cert file.
+        #Replace $DOMAIN with your own FQDN 
+	bind :8443 ssl crt /etc/haproxy/certs/$DOMAIN.pem # Your cert file.
 	server rtmp {WRITE_YOUR_FIRST_AMS_SERVER_IP_ADDRESS}:1935
         server rtmp {WRITE_YOUR_SECOND_AMS_SERVER_IP_ADDRESS}:1935
   ```
