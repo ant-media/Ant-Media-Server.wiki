@@ -7,6 +7,35 @@ HLS AES encryption refers to video streaming using HLS protocol where the video 
 Advanced Encryption Standard (AES) is a block cipher that encrypts and decrypts data in 128-bit blocks. As AES is a symmetric key algorithm, there needs to be a secret key that’s used for both encryption and decryption. That means the broadcaster encrypts the video using the key and the viewer’s browser decrypts it using the same key.
 
 ## How to use HLS AES Encryption?
+Ant Media Server uses `key_info_file` for segment encryption. The first line of `key_info_file` specifies the key URI written to the playlist. The key URL is used to access the encryption key during playback. The second line specifies the path to the key file used to obtain the key during the encryption process. The key file is read as a single packed array of 16 octets in binary format. The optional third line specifies the initialization vector (IV) as a hexadecimal string to be used instead of the segment sequence number (default) for encryption. Changes to key_info_file will result in segment encryption with the new key/IV and an entry in the playlist for the new key URI/IV if hls_flags periodic_rekey is enabled.
+
+Key info file format:
+```
+key URI
+key file path
+IV (optional)
+```
+Example key URIs:
+```
+http://server/file.key
+/path/to/file.key
+file.key
+```
+Example key file paths:
+```
+file.key
+/path/to/file.key
+```
+Example IV:
+```
+0123456789ABCDEF0123456789ABCDEF
+```
+Key info file example:
+```
+http://server/file.key
+/path/to/file.key
+0123456789ABCDEF0123456789ABCDEF
+```
 Firstly, you need to add `settings.hlsEncryptionKeyInfoFile` parameter into your application’s configuration file. Let’s assume that you’ve already running Ant Media Server v2.4+ on your server then we’re going to use WebRTCAppEE for enabling HLS AES Encryption.
 
 1. Open the following file with your favorite editor
