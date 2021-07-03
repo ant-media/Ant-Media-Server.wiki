@@ -98,7 +98,7 @@ sudo apt-get install haproxy=2.0.\*
 
   #### RTMP Load Balancing
 
-  Add following lines for RTMP Load balancing. Please change "{WRITE_YOUR_FIRST_AMS_SERVER_IP_ADDRESS}" and "{WRITE_YOUR_SECOND_AMS_SERVER_IP_ADDRESS}" with your Ant Media Server addresses.
+  Add following lines for RTMP Load balancing. Please change `{WRITE_YOUR_FIRST_AMS_SERVER_IP_ADDRESS}` and `{WRITE_YOUR_SECOND_AMS_SERVER_IP_ADDRESS}` with your Ant Media Server addresses.
 
   ```
   frontend rtmp_lb
@@ -125,11 +125,11 @@ sudo apt-get install haproxy=2.0.\*
   ```
   #### HTTPS Load Balancing
 
-  Add following lines to add HTTPS Load Balancing
+  Add following lines to add HTTPS Load Balancing. Please change `{DOMAIN_NAME}` with your full qualified domain name.
   ```
   frontend frontend_https
-    bind *:443 ssl crt  /etc/haproxy/certs/$DOMAIN.pem
-    bind *:5443 ssl crt /etc/haproxy/certs/$DOMAIN.pem
+    bind *:443 ssl crt  /etc/haproxy/certs/{DOMAIN_NAME}.pem
+    bind *:5443 ssl crt /etc/haproxy/certs/{DOMAIN_NAME}.pem
     reqadd X-Forwarded-Proto:\ https
     default_backend backend_http
   ```
