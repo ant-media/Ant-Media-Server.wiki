@@ -45,7 +45,7 @@ Firstly, you need to add `settings.hlsEncryptionKeyInfoFile` parameter into your
 
 2. Add AES Encryption URI Path by following property to the file above
 ```
-settings.hlsEncryptionKeyInfoFile={FULL_PATH_OF_DIRECTORY}/hls_aes.key
+settings.hlsEncryptionKeyInfoFile={FULL_PATH_OF_DIRECTORY}/hls_aes.keyinfo
 ```
 
 3. Restart the Ant Media Server
