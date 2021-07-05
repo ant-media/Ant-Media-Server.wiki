@@ -261,3 +261,37 @@ http.port=5080 // You need to change `5080` port what you want
 	  </init-param>
 	</servlet>
 ```
+## How can I install the Ant Media Server on Ubuntu 18.04 with ARM64?
+**1.** Build glibc 2.29
+```
+sudo apt install build-essential bison
+wget http://ftp.gnu.org/gnu/glibc/glibc-2.29.tar.gz
+tar -xf glibc-2.29.tar.gz
+cd glibc-2.29/
+mkdir build
+cd build
+../configure --prefix=/opt/glibc-2.29
+make
+sudo make install
+```
+**2.** Run ant media as a init.d service
+```
+sudo systemctl stop antmedia
+sudo systemctl disable antmedia
+sudo rm /etc/systemd/system/antmedia.service
+sudo cp /usr/local/antmedia/antmedia /etc/init.d/
+sudo update-rc.d antmedia defaults
+sudo update-rc.d antmedia enable
+```
+**3.** Add LD_PRELOAD to the init.d script
+```
+sudo nano /etc/init.d/antmedia 
+# ADD the following line before the line case "$1" in
+export LD_PRELOAD="/opt/glibc-2.29/lib/libm.so.6"
+```
+**4.** Save and exit the editor. Run the following commands
+```
+sudo systemctl daemon-reload
+sudo service antmedia stop
+sudo service antmedia start
+```
