@@ -32,7 +32,7 @@ Enterprise Edition can be purchased [on antmedia.io](https://antmedia.io)
 | CMAF  | ![false](images/false-icon.png)  |  ![true](images/true-icon.png)  |
 | Scaling  | ![false](images/false-icon.png)  |  ![true](images/true-icon.png)  |
 | RTMP(Ingesting) to WebRTC (Playing)  | ![false](images/false-icon.png)  |  ![true](images/true-icon.png)  |
-| Hardware Encoding(GPU)  | ![false](images/false-icon.png)  |  ![true](images/true-icon.png)  |
+| Hardware Encoding(Nvidia GPU, QuickSync)  | ![false](images/false-icon.png)  |  ![true](images/true-icon.png)  |
 | Adaptive Bitrate  | ![false](images/false-icon.png)  |  ![true](images/true-icon.png)  |
 | Secure Streaming  | ![false](images/false-icon.png)  |  ![true](images/true-icon.png)  |
 | iOS & Android RTMP SDK  | ![true](images/true-icon.png)  |  ![true](images/true-icon.png)  |
