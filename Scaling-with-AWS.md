@@ -231,7 +231,7 @@ It gives you an output like this
 
 Please visit [How to enable IP filter behind a load balancer?](https://github.com/ant-media/Ant-Media-Server/wiki/How-to-enable-IP-filter-for-Ant-Media-Servers-behind-load-balancer-in-AWS%3F)
 
-## Test Fly
+## Test Flight
 
 For publishing please visit the `https://your-domain-name/WebRTCAppEE/` and click “Start Publishing” button. The default stream id is “stream1”
 For playing please visit the `https://your-domain-name:5443/WebRTCAppEE/player.html` and click “Start Playing” button. The default stream will be played
