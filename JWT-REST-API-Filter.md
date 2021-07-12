@@ -39,7 +39,7 @@ You can also use Postman as in the image below
 ## JWKS Enable
 The JSON Web Key Set (JWKS) is a set of keys containing the public keys used to verify any JSON Web Token (JWT) issued by the authorization server and signed using the RS256 signing algorithm.
 
-If you want to use JWKS feature, you need to have Remote 
+If you want to use JWKS feature, you need to have an OAuth server like auth0.com. You can build your own OAuth server system with Hydra. Check this out for installation: https://www.ory.sh/hydra/docs/install
  
 1. Add JWKS configurations on app settings. Add below parameters to `/usr/local/antmedia/webapps/<App-Name>/WEB-INF/red5-web.properties` file like as attached image.
 ```
