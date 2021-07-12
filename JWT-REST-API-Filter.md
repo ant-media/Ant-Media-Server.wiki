@@ -77,9 +77,9 @@ Ant Media Server using JWKS to expose the public keys used by the signing party 
 }
 ```
 2. Restart Ant Media Server
-
+```
 sudo service antmedia restart
-
+```
 After these configurations, you can use the JWKS feature in your structure. 
 
 ***This feature is available in Ant Media Server 2.4+ versions.**
