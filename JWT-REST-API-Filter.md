@@ -51,9 +51,8 @@ For example:
 settings.jwtControlEnabled=true
 settings.jwksURL=https://antmedia.us.auth0.com
 ```
-Ant Media Server will check https://antmedia.us.auth0.com/.well-known/jwks.json path for signature verification.
 
-We use JWKS to expose the public keys used by the signing party to all the clients that need to validate signatures. The anatomy of a JWKS is something like this:
+Ant Media Server using JWKS to expose the public keys used by the signing party to all the clients that need to validate signatures. The anatomy of a JWKS is something like this: https://antmedia.us.auth0.com/.well-known/jwks.json
 ```
 {
   "keys": [
