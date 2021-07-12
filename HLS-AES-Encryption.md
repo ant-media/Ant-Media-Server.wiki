@@ -48,6 +48,11 @@ Firstly, you need to add `settings.hlsEncryptionKeyInfoFile` parameter into your
 settings.hlsEncryptionKeyInfoFile={FULL_PATH_OF_DIRECTORY}/hls_aes.keyinfo
 ```
 
+For example:
+```
+settings.hlsEncryptionKeyInfoFile=https://gist.githubusercontent.com/SelimEmre/0256120ad418e9f3184160da63977f99/raw/37f4ea5f161d89b6d05555b0421945e3237499a0/hls_aes.keyinfo
+```
+
 3. Restart the Ant Media Server
 ```
 sudo service antmedia restart
