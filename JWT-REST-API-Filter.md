@@ -36,3 +36,20 @@ You can also use Postman as in the image below
 
 ***This feature is available in Ant Media Server 2.3+ versions.**
 
+## JWKS Enable
+The JSON Web Key Set (JWKS) is a set of keys containing the public keys used to verify any JSON Web Token (JWT) issued by the authorization server and signed using the RS256 signing algorithm.
+ 
+1- Add JWKS configurations on app settings.
+Add below parameters to /usr/local/antmedia/webapps/<App-Name>/WEB-INF/red5-web.properties file like as attached image.
+settings.jwtControlEnabled=true
+settings.jwksURL=JWKS URL
+
+For example:
+settings.jwksURL=https://antmedia.us.auth0.com
+
+Ant Media Server will check https://antmedia.us.auth0.com/.well-known/jwks.json path for signature verification.
+
+2- Restart Ant Media Server 
+sudo service antmedia restart
+
+***This feature is available in Ant Media Server 2.4+ versions.**
