@@ -41,7 +41,8 @@ The JSON Web Key Set (JWKS) is a set of keys containing the public keys used to 
 
 If you want to use JWKS feature, you need to have an OAuth server like auth0.com. You can build your own OAuth server system with Hydra. Check this out for installation: https://www.ory.sh/hydra/docs/install
  
-1. Add JWKS configurations on app settings. Add below parameters to `/usr/local/antmedia/webapps/<App-Name>/WEB-INF/red5-web.properties` file like as attached image.
+1. Add JWKS configurations on app settings. 
+Add below parameters to `/usr/local/antmedia/webapps/<App-Name>/WEB-INF/red5-web.properties` file like as attached image.
 ```
 settings.jwtControlEnabled=true
 settings.jwksURL=JWKS URL
@@ -75,8 +76,10 @@ Ant Media Server using JWKS to expose the public keys used by the signing party 
   ]
 }
 ```
+2. Restart Ant Media Server
 
-2. Restart Ant Media Server 
 sudo service antmedia restart
+
+After these configurations, you can use the JWKS feature in your structure. 
 
 ***This feature is available in Ant Media Server 2.4+ versions.**
