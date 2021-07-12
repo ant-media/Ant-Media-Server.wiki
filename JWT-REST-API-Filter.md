@@ -75,6 +75,7 @@ Ant Media Server using JWKS to expose the public keys used by the signing party 
   ]
 }
 ```
+
 2. Restart Ant Media Server 
 sudo service antmedia restart
 
