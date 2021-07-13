@@ -5,7 +5,7 @@ This guide explains stream security options in Ant Media Server. Briefly, Stream
 4. [Hash-Based Token](#4-hash-based-token)
 5. [Publisher IP Filter](#5-publisher-ip-filter)
 6. [JWT Stream Security Filter](#6-jwt-stream-security-filter)
-7. [Time based One Time Password] (#7-TOTP)
+7. [Time based One Time Password](https://github.com/ant-media/Ant-Media-Server/wiki/Time-based-One-Time-Password-(TOTP)) 
 
 ## 1. Enable/Disable Accepting Undefined Streams
 
