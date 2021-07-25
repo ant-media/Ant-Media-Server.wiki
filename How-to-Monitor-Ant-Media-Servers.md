@@ -3,6 +3,7 @@ In this document, you'll learn how to monitor Ant Media Servers with Apache Kafk
 * [Install Apache Kafka](#Install-Apache-Kafka)
 * [Install Elasticsearch and Logstash](#Install-Elasticsearch-and-Logstash)
 * [Install Grafana](#Install-Grafana)
+* [Use Automatic Installation Script](#Automatic-Installation-Script)
 
 # Install Apache Kafka
 
@@ -473,6 +474,12 @@ output {
 Finally, restart logstash and kafka service.
 
 `systemctl restart logstash && systemctl restart kafka`
+
+# Automatic Installation Script
+
+If you would like automatic installation instead of dealing with the steps above, you can use the script below.
+
+[https://raw.githubusercontent.com/ant-media/Scripts/master/install-monitoring-tools.sh](https://raw.githubusercontent.com/ant-media/Scripts/master/install-monitoring-tools.sh)
 
 This is the whole setup of monitoring Ant Media Servers. 
 If you have any questions, please just drop a line to contact (at) antmedia.io
