@@ -481,5 +481,11 @@ If you would like automatic installation instead of dealing with the steps above
 
 [https://raw.githubusercontent.com/ant-media/Scripts/master/install-monitoring-tools.sh](https://raw.githubusercontent.com/ant-media/Scripts/master/install-monitoring-tools.sh)
 
+**Usage:**
+```
+wget https://raw.githubusercontent.com/ant-media/Scripts/master/install-monitoring-tools.sh && chmod +x install-monitoring-tools.sh
+
+sudo ./install-monitoring-tools.sh
+```
 This is the whole setup of monitoring Ant Media Servers. 
 If you have any questions, please just drop a line to contact (at) antmedia.io
