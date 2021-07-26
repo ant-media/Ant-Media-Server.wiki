@@ -2,42 +2,50 @@ In this article, I'm going to guide you about how to set up a MongoDB replica se
 
 First, we determine the primary server ourselves, if any failure occurs on the primary server, other nodes re-determine the primary server among themselves, and when the failed server starts again, the data is automatically synchronized to the failed server.
 
-Test Environment
-3 x Ubuntu 20.04
+#### Test Environment
+Ubuntu 20.04
 MongoDB 5.0
 
 In the MongoDB Replica Set installation, we will use a total of 3 servers, 1 primary and 2 secondaries. You can start the installation by following the steps below.
 
-Installation
+## Installation
 
 Set the hostnames and host files on all nodes as below.
 
 #node1
+```
 hostnamectl set-hostname mongodb1
+```
 
 #node2
+```
 hostnamectl set-hostname mongodb2
-
+```
 #node3
+```
 hostnamectl set-hostname mongodb3
+```
 
+Run the following command on all nodes.
+```
 cat <<EOF>> /etc/hosts
 192.168.1.231  mongodb1
 192.168.1.232 mongodb2
 192.168.1.233 mongodb3
 EOF
+``` 
 
 Install the 5.0 version of MongoDB on all nodes.
-
+```
 wget -qO - https://www.mongodb.org/static/pgp/server-5.0.asc | sudo apt-key add -
 echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu `lsb_release -cs`/mongodb-org/5.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-5.0.list
 sudo apt-get update
 sudo apt-get install -y mongodb-org
+```
+I have added the admin user by selecting the `mongodb1` server as primary.
 
-I have added the admin user by selecting mongodb1 server as primary.
-
-Run the query below by writing mongo in CL and accessing the mongodb console.
-
+Run the query below by writing `mongo` in CL and accessing the MongoDB console.
+```
 use admin
 
 db.createUser(
@@ -47,9 +55,9 @@ db.createUser(
         roles: [ "root" ]
     }
 )
-
-Edit the mongodb.conf file on all nodes as below.
-
+```
+Edit the `mongodb.conf` file on all nodes as below.
+```
 net:
   port: 27017
   bindIp: 0.0.0.0
@@ -60,35 +68,36 @@ security:
 
 replication:
   replSetName: antmediarepl
-
+```
 Save the changes and exit.
 
-Create a key with openssl on the primary node as below and copy the same key to all nodes.
-
+Create a key with OpenSSL on the primary node as below and copy the same key to all nodes.
+```
 openssl rand -base64 756 > /etc/key
-
+```
 After copying the key file to all nodes, run the command below and give them the necessary permissions and ownership.
-
+```
 chown -R mongodb:mongodb /etc/key && chmod 400 /etc/key
-
-Lastly, enable the mongodb service on all nodes and restart.
-
+```
+Lastly, enable the MongoDB service on all nodes and restart.
+```
 systemctl enable mongod
 systemctl restart mongod
-
-Now, let’s start the replication process. Login to mongodb on Primary as below and start the replicaset process by using rs.initiate()
-
+```
+Now, let’s start the replication process. Login to MongoDB on Primary as below and start the replica set process by using `rs.initiate()`
+```
 mongo -u superadmin -p 
-
+```
+```
 rs.initiate()
-
-Use the rs.add(“node:port”) parameter to add the other nodes.
-
+```
+Use the `rs.add("node:port")` parameter to add the other nodes.
+```
 rs.add("192.168.1.231:27017")
 rs.add("192.168.1.232:27017")
-
-After all the nodes are added, you can see the status of the nodes in detail with the rs.status() command. What you should pay attention to here is that PRIMARY/SECONDARY nodes should be correct and they have the same timestamp.
-
+```
+After all the nodes are added, you can see the status of the nodes in detail with the `rs.status()` command. What you should pay attention to here is that `PRIMARY/SECONDARY` nodes should be correct and they have the same `timestamp`.
+```
 rs.status() 
 
 antmediarepl:PRIMARY> rs.status()
@@ -232,7 +241,10 @@ antmediarepl:PRIMARY> rs.status()
  },
  "operationTime" : Timestamp(1627215401, 1)
 }
+```
 
 You can login to the replica set as following.
+```
 mongo --host "antmediarepl/mongodb1,mongodb2,mongodb3"
+```
 
