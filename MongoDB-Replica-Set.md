@@ -5,8 +5,8 @@ In this article, I'm going to guide you about how to set up a MongoDB replica se
 First, we determine the primary server ourselves, if any failure occurs on the primary server, other nodes re-determine the primary server among themselves, and when the failed server starts again, the data is automatically synchronized to the failed server.
 
 #### Test Environment
-Ubuntu 20.04
-MongoDB 5.0
+* Ubuntu 20.04
+* MongoDB 5.0
 
 In the MongoDB Replica Set installation, we will use a total of 3 servers, 1 primary and 2 secondaries. You can start the installation by following the steps below.
 
