@@ -46,7 +46,7 @@ sudo apt-get install -y mongodb-org
 ```
 I have added the admin user by selecting the `mongodb1` server as primary.
 
-Run the query below by writing `mongo` in CL and accessing the MongoDB console.
+Run the query below by writing `mongo` in CLI and accessing the MongoDB console.
 ```
 use admin
 
