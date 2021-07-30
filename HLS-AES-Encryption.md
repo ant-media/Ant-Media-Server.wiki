@@ -1,7 +1,5 @@
 HLS AES encryption refers to video streaming using HLS protocol where the video files are encrypted by using AES-128 algorithms. There are many types of encryption algorithms, the most commonly used method for HLS is AES-128. 
 
-1. [What is HLS AES Encryption?](#what-is-hls-aes-encryption)
-2. [How to use HLS AES Encryption?](#how-to-use-hls-aes-encryption)
 
 ## What is HLS AES Encryption?
 Advanced Encryption Standard (AES) is a block cipher that encrypts and decrypts data in 128-bit blocks. As AES is a symmetric key algorithm, there needs to be a secret key that’s used for both encryption and decryption. That means the broadcaster encrypts the video using the key and the viewer’s browser decrypts it using the same key.
