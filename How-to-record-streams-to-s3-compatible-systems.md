@@ -2,12 +2,12 @@ Today, I’m going to show you **How to record streams to S3 compatible systems(
 
 ### Table of Contents
 
-* How to record streams on AWS S3 ?
-* How to record streams on OVH Object Storage?
-* How to record streams on Digital Ocean Spaces?
-* How to record streams on Wasabi Storage?
+* [How to record streams on AWS S3?](#how-to-record-streams-on-aws-s3)
+* [How to record streams on OVH Object Storage?](#how-to-record-streams-on-ovh-object-storage)
+* [How to record streams on Digital Ocean Spaces?](#how-to-record-streams-on-digital-ocean-spaces)
+* [How to record streams on Wasabi Storage?](#how-to-record-streams-on-wasabi-storage)
 
-### How to record streams on AWS S3 ?
+### How to record streams on AWS S3?
 
 In order to programmatically access to S3, you should have an access token and secret keys. You can create a programmatic user to have an access token and secret key from AWS IAM(Identity and Access Management) console.
 
@@ -31,6 +31,14 @@ You also need to know the region of your bucket. If you do not have any bucket, 
 
 ![AWS S3 Create New Bucket](https://antmedia.io/wp-content/uploads/2020/05/aws-s3-create-new-bucket.png)
 
+Here you see the sample S3 credentials. You need to set to yours:
+
+Then, log in the `http://your_ams_server:5080`, enable the `Record Live Streams as MP4` and `Enable S3 Recording`, enter the S3 credentials you have created and save the settings.
+
+![](https://antmedia.io/wp-content/uploads/2021/08/ams-s3-sample-credentials.png)
+
+Your MP4 files and Preview files will be uploaded to your OVH Object Storage automatically.
+
 ### How to record streams on OVH Object Storage?
 
 OVH is a cost-effective cloud provider and it is preferred by many people. If you installed Ant Media Server on an OVH cloud instance, you may want to upload your stream recordings to S3 storage. You could do that with a few steps. Let start!
@@ -51,7 +59,7 @@ Then, log in the `http://your_ams_server:5080`, enable the `Record Live Streams 
 
 ![](https://github.com/ant-media/Ant-Media-Server/wiki/images/ams_s3_ovh.png)
 
-Your MP4 files and Preview files will be uploaded to your OVH Object Storage automatically.
+Your MP4 files and Preview files will be uploaded to your S3 Storage automatically.
 
 ### How to record streams on Digital Ocean Spaces?
 
