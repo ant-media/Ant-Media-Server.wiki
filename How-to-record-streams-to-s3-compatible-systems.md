@@ -37,7 +37,7 @@ Then, log in the `http://your_ams_server:5080`, enable the `Record Live Streams 
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/ams-s3-sample-credentials.png)
 
-Your MP4 files and Preview files will be uploaded to your OVH Object Storage automatically.
+Your MP4 files and Preview files will be uploaded to your S3 Storage automatically.
 
 ### How to record streams on OVH Object Storage?
 
@@ -59,7 +59,7 @@ Then, log in the `http://your_ams_server:5080`, enable the `Record Live Streams 
 
 ![](https://github.com/ant-media/Ant-Media-Server/wiki/images/ams_s3_ovh.png)
 
-Your MP4 files and Preview files will be uploaded to your S3 Storage automatically.
+Your MP4 files and Preview files will be uploaded to your OVH Object Storage automatically.
 
 ### How to record streams on Digital Ocean Spaces?
 
