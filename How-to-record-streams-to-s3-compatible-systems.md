@@ -2,9 +2,34 @@ Today, I’m going to show you **How to record streams to S3 compatible systems(
 
 ### Table of Contents
 
+* How to record streams on AWS S3 ?
 * How to record streams on OVH Object Storage?
 * How to record streams on Digital Ocean Spaces?
 * How to record streams on Wasabi Storage?
+
+### How to record streams on AWS S3 ?
+
+In order to programmatically access to S3, you should have an access token and secret keys. You can create a programmatic user to have an access token and secret key from AWS IAM(Identity and Access Management) console.
+
+![](https://antmedia.io/wp-content/uploads/2019/12/1-aws-iam-management-console.png)
+
+![Add User in IAM](https://antmedia.io/wp-content/uploads/2019/12/2-aws-add-user-iam-management-console.png)
+
+Just `Add User` by checking `Programmatic Access` box and then in the next section click `Attach existing policies directly` and add `AmazonS3FullAccess` access permission to this user. Copy access token and secret key for this user. 
+
+![Add User in IAM detail](https://antmedia.io/wp-content/uploads/2019/12/3-aws-add-user-detail-in-iam.png)
+
+![](https://antmedia.io/wp-content/uploads/2019/12/4-aws-add-user-detail2-in-iam.png)
+
+* Right now, you should have `access token`, `secret key`, `bucket name` in your hand.
+
+![](https://antmedia.io/wp-content/uploads/2019/12/4-aws-add-user-detail3-in-iam.png)
+
+You also need to know the region of your bucket. If you do not have any bucket, you can create it on [S3 Console](https://s3.console.aws.amazon.com/s3/home)  
+
+![](https://antmedia.io/wp-content/uploads/2019/12/5-aws-add-s3-console.png)
+
+![AWS S3 Create New Bucket](https://antmedia.io/wp-content/uploads/2020/05/aws-s3-create-new-bucket.png)
 
 ### How to record streams on OVH Object Storage?
 
