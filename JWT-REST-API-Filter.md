@@ -36,7 +36,7 @@ You can also use Postman as in the image below
 
 ***This feature is available in Ant Media Server 2.3+ versions.**
 
-## How to use JWKS
+## Enable JWKS
 The JSON Web Key Set (JWKS) is a set of keys containing the public keys used to verify any JSON Web Token (JWT) issued by the authorization server and signed using the RS256 signing algorithm.
 
 If you want to use JWKS feature, you need to have an OAuth server like auth0.com. You can build your own OAuth server system with Hydra. Check this out for installation: https://www.ory.sh/hydra/docs/install
@@ -79,6 +79,6 @@ Ant Media Server using JWKS needs to have the public keys used by the signing pa
 ```
 sudo service antmedia restart
 ```
-After these configurations, you can use the JWKS feature in your structure. 
+After these configurations, you can use the JWKS feature in your structure with the same way with JWT Filter.
 
 ***This feature is available in Ant Media Server 2.4+ versions.**
