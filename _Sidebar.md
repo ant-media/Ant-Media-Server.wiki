@@ -54,7 +54,8 @@
   * [User-defined Scripts](User-defined-Scripts)
   * [HTTP Forwarding](HTTP-Forwarding)
 * [Advanced](Advanced)
-  * [GPU Usage](GPU) 
+  * [GPU Usage - Hardware Encoder NVENC](GPU) 
+  * [Install QuickSync Driver and SDK](Install-Intel-QuickSync-Driver-and-SDK)
   * [Server Configuration](Server-Configuration-Documentation) 
   * [App Configuration](Application-Configuration-Documentation)
     * [How to Generate AppSettings Javadoc](How-to-Generate-AppSettings-Javadoc)
@@ -93,7 +94,7 @@
   * [Spaceport Volumetric Capture](Spaceport-Volumetric-Capture)
 * [WebRTC Viewers Info](WebRTC-Viewers-Info)
 * [How to record streams to s3 compatible systems](How-to-record-streams-to-s3-compatible-systems)
-* [Install QuickSync Driver and SDK](Install-Intel-QuickSync-Driver-and-SDK)
+
 
 
 ## Proposals
