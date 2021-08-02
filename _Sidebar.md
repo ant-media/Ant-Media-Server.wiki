@@ -12,6 +12,7 @@
   * [WebRTC Playing](WebRTC-Playing)
     * [Force Quality](Force-Stream-Quality)
   * [HLS Playing](HLS-Playing)
+    * [HLS AES](HLS-AES-Encryption)
   * [DASH Playing - CMAF](Dash-Playing(CMAF))
   * [Embedded Web Player](Embedded-Web-Player)
   * [Preview Guide](Preview-Guide)
@@ -79,7 +80,6 @@
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 
 ## Draft 
-* [HLS AES Encryption](HLS-AES-Encryption)
 * [Playlist](Playlist)
 * [Kubernetes](Getting-Started-with-Ant-Media-Server-Kubernetes)
 * [Time based One Time Password](Time-based-One-Time-Password-(TOTP))
