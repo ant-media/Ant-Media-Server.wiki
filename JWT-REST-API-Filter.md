@@ -1,4 +1,4 @@
-In this section, we're going to explain simply how to use JWT REST API Filter in Ant Media Server. By default, JWT REST API Filter is disabled and REST API IP Filter is enabled. 
+In this section, we're going to explain simply how to use `JWT REST API Filter` in Ant Media Server. By default, `JWT REST API Filter` is disabled and `REST API IP Filter` is enabled. 
 You can use JWT Filter when you're consuming REST API from different endpoints. Before starting, you can get more information about JWT on [jwt.io](https://jwt.io). Here is a simple step by step guide for using JWT REST API Filter.
 
 ## Enable JWT Filter
@@ -18,7 +18,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0b2tlbiIsImlhdCI6MTUxNjIzOTAyMn0
 ```
 
 ### Generate JWT Token with Expiration Time
-Even if it's not necessary to have the payload, there are really useful options that can be used. For instance you can use **exp**(expiration time) for JWT token. In order to get more information for the structure, please visit to [Introduction to JWT](https://jwt.io/introduction).  Anyway, let me give an example about JWT Token with Expiration Time.
+Even if it's not necessary to have the payload, there are really useful options that can be used in JWT. For instance you can use **exp**(expiration time) for JWT token. In order to get more information for the structure, please visit to [Introduction to JWT](https://jwt.io/introduction).  Anyway, let me give an example about JWT Token with Expiration Time.
 
 <img src="images/generate-jwt-expire-time.png?raw=true" alt="">
 
@@ -26,7 +26,7 @@ As shown above, the expiration time of the token is Mar 20, 2021 14:17:02 GMT+3.
 
 
 ## Use Token for Accessing REST Filter API
-Using JWT token is so simple just add `Authorization` header with JWT Token as shown below.  
+Using JWT token is so simple. Just add `Authorization` header with JWT Token as shown below.  
   ```
   curl -X POST -H "Content-Type: application/json" -H "Authorization: {JWTToken}" "https://{domain:port}/{application}/rest/v2/broadcasts/create" -d '{"name":"{streamName}"}'
   ```
@@ -36,13 +36,12 @@ You can also use Postman as in the image below
 
 ***This feature is available in Ant Media Server 2.3+ versions.**
 
-## JWKS Enable
+## How to use JWKS
 The JSON Web Key Set (JWKS) is a set of keys containing the public keys used to verify any JSON Web Token (JWT) issued by the authorization server and signed using the RS256 signing algorithm.
 
 If you want to use JWKS feature, you need to have an OAuth server like auth0.com. You can build your own OAuth server system with Hydra. Check this out for installation: https://www.ory.sh/hydra/docs/install
  
-1. Add JWKS configurations on app settings. 
-Add parameters to `/usr/local/antmedia/webapps/<App-Name>/WEB-INF/red5-web.properties` file as below
+1. Add JWKS configurations on app settings.  Add parameters to `/usr/local/antmedia/webapps/<App-Name>/WEB-INF/red5-web.properties` file as below
 ```
 settings.jwtControlEnabled=true
 settings.jwksURL=JWKS URL
@@ -53,7 +52,7 @@ settings.jwtControlEnabled=true
 settings.jwksURL=https://antmedia.us.auth0.com
 ```
 
-Ant Media Server using JWKS to expose the public keys used by the signing party to all the clients that need to validate signatures. The anatomy of a JWKS is something like this: https://antmedia.us.auth0.com/.well-known/jwks.json
+Ant Media Server using JWKS needs to have the public keys used by the signing party to validate signatures. The anatomy of a JWKS is something like this: https://antmedia.us.auth0.com/.well-known/jwks.json
 ```
 {
   "keys": [
