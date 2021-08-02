@@ -12,7 +12,7 @@
   * [WebRTC Playing](WebRTC-Playing)
     * [Force Quality](Force-Stream-Quality)
   * [HLS Playing](HLS-Playing)
-    * [HLS AES](HLS-AES-Encryption)
+    * [AES Encryption](HLS-AES-Encryption)
   * [DASH Playing - CMAF](Dash-Playing(CMAF))
   * [Embedded Web Player](Embedded-Web-Player)
   * [Preview Guide](Preview-Guide)
