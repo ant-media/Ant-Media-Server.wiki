@@ -9,7 +9,7 @@ Please consider there will be two different _"Cluster"_ word usage in this docum
 - Navigate Clusters
 - Click *Create Cluster*
 - Select Networking Only Type then click next
-- Write *ams-clsuter* as cluster name then click create
+- Write *ams-cluster* as cluster name then click create
   
   ![](images/ecs-fargate-create-cluster.png)
 
@@ -95,7 +95,7 @@ Please consider there will be two different _"Cluster"_ word usage in this docum
   ![](images/ecs-fargate-edge-target-group.png)
 
 - Create an Application Load Balancer
-- Add listeners for HHTP(S) 80, 5080, 443, 5443 
+- Add listeners for HTTP(S) 80, 5080, 443, 5443 
 - Add Sertificate to ALB
 - Add Security group that allows the ports 80, 5080, 443, 5443
 - Configure routing using the previously created *origin-target-group*. Note that we will edit the routing after creation.
@@ -139,6 +139,5 @@ Please consider there will be two different _"Cluster"_ word usage in this docum
 - Follow Step 6 by changing all *origin* to *edge* and *80/443* to *5080/5443*
 
 ### Step 8. Test the structure
-- Publish with WebRTC from https://Load-Balancer-URL/WebRTCAppEE
-- Play with WebRTC from https://Load-Balancer-URL:5443/WebRTCAppEE/player.html
-- If you can play your stream then it is done
+- Access the login page http://Load-Balancer-URL:5080
+- Login to access to the dashboard
