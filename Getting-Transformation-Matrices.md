@@ -8,7 +8,7 @@ To get started you need to:
 
 Step 1: Get and then extract the Spaceport 
 
-`wget -O Spaceport1-1.tar.xz https://sourceforge.net/projects/spaceportvolumetric/files/Spaceport1-1.tar.xz/download`
+`wget -O Spaceport1-2.tar.xz https://sourceforge.net/projects/spaceportvolumetric/files/spaceport-1.2.zip/download`
 
 Then Choose a computer that will act as a server (this computer may also be a client at the same time), we recommend that it is the most powerful of the available machines.
 
