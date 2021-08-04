@@ -57,7 +57,7 @@ In this document we will tell how you can run Ant Media Server Enterprise editio
 
 - Click *Run Task*
 
-### Step 7. Test the structure
-- Access the login page http://Load-Balancer-URL:5080
+### Step 4. Test the structure
+- Access the login page http://EC2-Instance-IP:5080
 - Login to access to the dashboard
   
