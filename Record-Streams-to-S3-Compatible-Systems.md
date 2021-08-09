@@ -7,7 +7,7 @@ Today, I’m going to show you **How to record streams to S3 compatible systems(
 * [How to record streams on Digital Ocean Spaces?](#how-to-record-streams-on-digital-ocean-spaces)
 * [How to record streams on Wasabi Storage?](#how-to-record-streams-on-wasabi-storage)
 
-### How to record streams on AWS S3?
+## Record streams to AWS S3
 
 In order to programmatically access to S3, you should have an access token and secret keys. You can create a programmatic user to have an access token and secret key from AWS IAM(Identity and Access Management) console.
 
@@ -39,7 +39,7 @@ Then, log in the `http://your_ams_server:5080`, enable the `Record Live Streams 
 
 Your MP4 files and Preview files will be uploaded to your S3 Storage automatically.
 
-### How to record streams on OVH Object Storage?
+## Record streams to OVH Object Storage
 
 OVH is a cost-effective cloud provider and it is preferred by many people. If you installed Ant Media Server on an OVH cloud instance, you may want to upload your stream recordings to S3 storage. You could do that with a few steps. Let start!
 
@@ -61,7 +61,7 @@ Then, log in the `http://your_ams_server:5080`, enable the `Record Live Streams 
 
 Your MP4 files and Preview files will be uploaded to your OVH Object Storage automatically.
 
-### How to record streams on Digital Ocean Spaces?
+## Record streams to Digital Ocean Spaces
 
 DigitalOcean is another cloud provider that is preferred by many Ant Media Server users. You could integrate your DigitalOcean cloud instance easily with S3 cloud storage. Let’s see how it can be done with a few steps!
 
@@ -87,7 +87,7 @@ Then, log in the `http://your_ams_server:5080`, enable the `Record Live Streams 
 
 Your MP4 files and Preview files will be uploaded to your Digital Ocean Spaces automatically.
 
-### How to record streams on Wasabi Storage?
+## Record streams to Wasabi Storage
 
 Wasabi is another cloud provider that is preferred by many Ant Media Server users. You could integrate your Wasabi storage. Let’s see how it can be done with a few steps!
 
