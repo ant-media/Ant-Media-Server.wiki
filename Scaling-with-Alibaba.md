@@ -38,35 +38,19 @@ Search for “Ubuntu” and Select “Ubuntu 18.04” and Click
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/4_alibaba_cloud_create_instance_step1.png)
 
-* Click “Edit Security Groups” in the image.
+* Create a VPC and security group for your structure 
 
-![](images/aws5.png)
+![](https://antmedia.io/wp-content/uploads/2021/08/12_alibaba_cloud_create_instance_mongodb_system_configuration_step3.png)
 
-* Add “22” and “27017” TCP ports as follows in the image. Warning is critical for security. We’ll restrict source into a VPC later. Just click “Review and Launch” .
+* Just click "Create Instance" button
 
-Important Note: You need to open TCP port range(TCP:5000-65000) for the internal network. It should not be open to public. 
+![](https://antmedia.io/wp-content/uploads/2021/08/15_alibaba_cloud_create_instance_step5.png)
 
-![](images/aws6.png)
+* Login your Instance according to Instance public IP address and generated SSH key.
 
-* In the coming window, Click “Launch” button again. Then it will ask to specify key file. Choose “Create new key pair” and click “Download Key Pair” button. After key file is downloaded. Click “Launch Instances”
+* Right now, you should connect to your instance. To Connect your instance, open a terminal and run a command something like. Please change {YOUR_KEY_FILE} and {INSTANCE_PUBLIC_IP} with your own credentials.
 
-![](images/aws7.png)
-
-* Right now, your instances should be launching as shown in the image
-
-![](images/aws8.png)
-
-* Go to EC2 Instances and Click “Connect” button.
-
-![](images/aws9.png)
-
-* It shows a dialog as follow and connect to instance via ssh
-
-![](images/aws10.png)
-
-* Right now, you should connect to your instance. To Connect your instance, open a terminal and run a command something like. Please change {YOUR_KEY_FILE} and {INSTANCE_PUBLIC_IP} with your own credentials. For our case, they are “ant.pem” and “ec2-35-159-50-16.eu-central-1.compute.amazonaws.com”
-
-> ssh -i {YOUR_KEY_FILE} ubuntu@{INSTANCE_PUBLIC_IP}
+> ssh -i {YOUR_KEY_FILE} root@{INSTANCE_PUBLIC_IP}
 
 ## Install MongoDB to Your Instance
 
@@ -81,7 +65,7 @@ sudo apt-get install -y mongodb-org
 
 `sudo nano /etc/mongod.conf`
 
-![](images/mongodb.png)
+![](https://antmedia.io/wp-content/uploads/2021/08/16_alibaba_cloud_mongodb_installation_configurations.png)
 
 Press “Ctrl + X” to save the file.
 
