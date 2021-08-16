@@ -81,6 +81,7 @@
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 
 ## Draft 
+* [Clustering in Alibaba](Scaling-with-Alibaba)
 * [Playlist](Playlist)
 * [Kubernetes](Getting-Started-with-Ant-Media-Server-Kubernetes)
 * [Time based One Time Password](Time-based-One-Time-Password-(TOTP))
