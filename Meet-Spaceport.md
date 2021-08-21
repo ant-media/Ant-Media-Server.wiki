@@ -9,7 +9,16 @@ This document shows how you can install Spaceport and it is laid out in a fashio
 
 ## Releases
 
-## [  Spaceport 1.2 (May 10, 2021) ](https://sourceforge.net/projects/spaceportvolumetric/files/spaceport-1.2.zip/download)
+## [  Spaceport 1.3 (August 10, 2021) ](https://sourceforge.net/projects/spaceportvolumetric/files/spaceport-1.2.zip/download)
+
+* Support point cloud recording and replay in Web-Player
+* Voxel grid filter & statistical condition filter
+* Fix audio-video sync && memory leakage
+* Off-screen canvas support for [Volumetric Video Player](https://ant-media.github.io/spaceport-web-player/)
+
+
+
+## [  Spaceport 1.2 (June 10, 2021) ](https://sourceforge.net/projects/spaceportvolumetric/files/spaceport-1.2.zip/download)
 
 * Dynamic light adjustment for varying illumination condition
 * Support Jetson Nano (It`s also compatible with TX2, Xavier)
