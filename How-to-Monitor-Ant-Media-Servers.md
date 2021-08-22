@@ -488,10 +488,7 @@ wget https://raw.githubusercontent.com/ant-media/Scripts/master/install-monitori
 
 sudo ./install-monitoring-tools.sh
 ```
-
-**Username and Password:** `admin/admin`
-
-**Login URL Address:** `http://your_ip_address:3000/`
+After the installation is completed successfully, login to Web panel `http://your_ip_address:3000/` through your web browser. The default username and password is `admin/admin`
 
 This is the whole setup of monitoring Ant Media Servers. 
 If you have any questions, please just drop a line to contact (at) antmedia.io
