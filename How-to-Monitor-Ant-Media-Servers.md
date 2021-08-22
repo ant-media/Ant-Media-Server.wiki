@@ -295,6 +295,7 @@ You can define an alert in Grafana and it can notify when specific events happen
        1254341629:AAHYHhJK8TgsUXa7jqBK7wU1bJ8hzWhUFzs
        Keep your token secure and store it safely, it can be used by anyone to control your bot.
        ```
+
 **2.** Create a Channel and retrieve the channel's chat ID. 
    * Create a channel in telegram and Invite your bot as an admin
    * Send a test message and Get the Chat ID
@@ -487,5 +488,10 @@ wget https://raw.githubusercontent.com/ant-media/Scripts/master/install-monitori
 
 sudo ./install-monitoring-tools.sh
 ```
+
+**Username and Password:** `admin/admin`
+
+**Login URL Address:** `http://your_ip_address:3000/`
+
 This is the whole setup of monitoring Ant Media Servers. 
 If you have any questions, please just drop a line to contact (at) antmedia.io
