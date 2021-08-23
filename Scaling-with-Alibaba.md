@@ -214,7 +214,7 @@ Installing scalable edge group almost same as scalable origin group.  Please go 
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/20_alibaba_cloud_load_balancer_https_listener_step3.png)
 
-* Installation is almost done.
+* Add listeners ports to origin/edge groups 
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/21_alibaba_cloud_load_balancer_listeners_setup.png)
 
@@ -222,7 +222,7 @@ Installing scalable edge group almost same as scalable origin group.  Please go 
 
 ### Logging in Web Panel
 
-You can login to web panel via the https://your-domain-name/. You just need to register a first user!
+You can login to web panel via the https://your-domain-name/. After these steps, you just need to add your domain address CNAME to your Load Balancer URL
 
 ### Test Fly
 - For publishing please visit the https://your-domain-name/WebRTCAppEE/ and click “Start Publishing” button. The default stream id is “stream1”
