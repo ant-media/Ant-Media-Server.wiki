@@ -19,52 +19,52 @@ Then continue with installing MongoDB Server
 
 The procedure below shows how to start an instance in Alibaba Elastic Compute Service as well. In other words, if you have no experience with Alibaba, you can even install MongoDB Server as follows. If you know how to start an instance in Alibaba, just skip to “Install MongoDB to Your Instance”
 
-* [Signup](https://www.alibabacloud.com//) to Alibaba Cloud if you don’t have an account yet.  Login to [Alibaba Cloud Console](https://homenew-intl.console.aliyun.com/). Then click Elastic Compute Service as shown in the image below.
+* [Signup](https://www.alibabacloud.com) to Alibaba Cloud if you don’t have an account yet.  Login to [Alibaba Cloud Console](https://homenew-intl.console.aliyun.com/). Then click Elastic Compute Service as shown in the image below.
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/1_alibaba_cloud_home_console.png)
 
-* Click “Create Instance”.
+* Click `Create Instance`.
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/2_alibaba_cloud_create_instance.png)
 
-* Select Billing model and Instance type according to your use case.
+* Select `Billing model` and `Instance type` according to your use case.
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/3_alibaba_cloud_create_instance_step1.png)
 
-* Choose Instance Type like Enhanced General Purpose Type g6e series.
+* Choose `Instance Type` like `Enhanced General Purpose Type g6e series`.
   * You may optionally choose a bigger instance according to your streaming load.
 
-Search for “Ubuntu” and Select “Ubuntu 18.04” and Click Next button
+Search for `Ubuntu` and Select `Ubuntu 18.04` and Click `Next` button
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/4_alibaba_cloud_create_instance_step1.png)
 
-* Create a VPC and security group for your structure 
+* Create a `VPC` and `security group` 
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/5_alibaba_cloud_create_instance_step2.png)
 
-You need to have VPC and security groups for creating MongoDB instance. If you already have VPC and security group options, you can skip `Create VPC` and `Create Security Group` parts.
+You need to have `VPC` and `security groups` for creating MongoDB instance. If you already have `VPC` and `Security Group` options, you can skip `Create VPC` and `Create Security Group` parts.
 
 ### Create VPC
 
-- Go to Elastic Compute Service / Network & Security / Virtual Private Cloud section and click Create VPC button.
+- Go to `Elastic Compute Service / Network & Security / Virtual Private Cloud` section and click `Create VPC` button.
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/6_alibaba_cloud_create_instance_vpc_create_step2.png)
 
-- Fill `Name` and `IPv4 CIDR Block` parameters according to your use case. 
+- Fill `Name` and `IPv4 CIDR Block` parameters. 
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/7_alibaba_cloud_create_instance_vpc_create_step2.png)
 
-- You need to have 2 vSwitch for autoscaling mechanism. Fill vSwitch `Name`, `Zone` and `IPv4 CIDR Block` parameters.
+- You need to have 2 vSwitch for loadbalancing mechanism. Fill vSwitch `Name`, `Zone` and `IPv4 CIDR Block` parameters.
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/8_alibaba_cloud_create_instance_vpc_create_step2.png)
 
 ### Create Security Group
 
-- Go to Elastic Compute Service / Network & Security / Security Groups section and click Create Security Group button.
+- Go to `Elastic Compute Service / Network & Security / Security Groups` section and click `Create Security Group` button.
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/10_alibaba_cloud_create_instance_mongodb_security_group_step2.png)
 
-- Add "22" and "27017" TCP ports as follows in the image.
+- Add `22` and `27017` TCP ports as follows in the image.
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/11_alibaba_cloud_create_instance_mongodb_security_group_dashboard_step2.png)
 
@@ -72,7 +72,7 @@ You need to have VPC and security groups for creating MongoDB instance. If you a
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/12_alibaba_cloud_create_instance_mongodb_system_configuration_step3.png)
 
-* You need to create an SSH key. If you already created SSH key, you can skip SSH key step.
+* You need to create an `SSH key`. If you already created an SSH key, you can skip SSH key step.
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/13_alibaba_cloud_create_instance_create_ssh_step3.png)
 
@@ -229,4 +229,4 @@ You can login to web panel via the https://your-domain-name/. You just need to r
 
 - For playing please visit the https://your-domain-name:5443/WebRTCAppEE/ and click “Start Playing” button. The default stream will be played
 
-
+- As you figure out, we connect default https port(443) for publishing and 5443 port for playing. Because we configure load balancer to forward default port(443) to origin group and 5443 to edge group.
