@@ -64,16 +64,23 @@ You need to have VPC and security groups for creating MongoDB instance. If you a
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/10_alibaba_cloud_create_instance_mongodb_security_group_step2.png)
 
+- Add "22" and "27017" TCP ports as follows in the image.
 
+![](https://antmedia.io/wp-content/uploads/2021/08/11_alibaba_cloud_create_instance_mongodb_security_group_dashboard_step2.png)
 
+* Go back to creating instance steps.
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/12_alibaba_cloud_create_instance_mongodb_system_configuration_step3.png)
 
-* Just click "Create Instance" button
+* Create an SSH key
+
+![](https://antmedia.io/wp-content/uploads/2021/08/13_alibaba_cloud_create_instance_ssh_create_step3.png)
+
+* After creating SSH key, just click "Create Instance" button
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/15_alibaba_cloud_create_instance_step5.png)
 
-* Login your Instance according to Instance public IP address and generated SSH key.
+* Login your Instance according to Instance public IP address with generated SSH key.
 
 * Right now, you should connect to your instance. To Connect your instance, open a terminal and run a command something like. Please change {YOUR_KEY_FILE} and {INSTANCE_PUBLIC_IP} with your own credentials.
 
