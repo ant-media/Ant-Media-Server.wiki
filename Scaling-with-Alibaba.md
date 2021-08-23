@@ -160,8 +160,15 @@ After that Click "Confirm Complete Configuration"
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/9_alibaba_cloud_create_origin_scaling_group_step1.png)
 
+* Set `Minimum Number of Instances`, `Maximum Number of Instances` and `Expected Number of Instances` and `Default Cooldown Time (Seconds)` as follows
 
+![](https://antmedia.io/wp-content/uploads/2021/08/10_alibaba_cloud_create_origin_scaling_group_step1.png)
 
+* Set `VPC`, `Select vSwitch` and `Create Associated ALB Server Group`
+
+![](https://antmedia.io/wp-content/uploads/2021/08/11_alibaba_cloud_create_origin_scaling_group_step1.png)
+
+* 
 
 
 
