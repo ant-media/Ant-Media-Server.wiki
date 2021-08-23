@@ -74,7 +74,7 @@ You need to have VPC and security groups for creating MongoDB instance. If you a
 
 * Create an SSH key
 
-![](https://antmedia.io/wp-content/uploads/2021/08/13_alibaba_cloud_create_instance_ssh_create_step3.png)
+![](https://antmedia.io/wp-content/uploads/2021/08/13_alibaba_cloud_create_instance_create_ssh_step3.png)
 
 * After creating SSH key, just click "Create Instance" button
 
