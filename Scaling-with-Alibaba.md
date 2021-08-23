@@ -194,7 +194,7 @@ Installing scalable edge group almost same as scalable origin group.  Please go 
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/16_alibaba_cloud_create_load_balancer.png)
 
-* Select fields as follows
+* Fill the fields as follows
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/17_alibaba_cloud_create_load_balancer.png)
 
