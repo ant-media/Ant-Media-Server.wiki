@@ -198,7 +198,35 @@ Installing scalable edge group almost same as scalable origin group.  Please go 
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/17_alibaba_cloud_create_load_balancer.png)
 
+* You need to add listeners to load balancers as follows
 
+![](https://antmedia.io/wp-content/uploads/2021/08/18_alibaba_cloud_load_balancer_https_listener_step1.png)
 
+* You need to have SSL. But no need to buy certificate. Just click `Buy Certificate` text.
+
+![](https://antmedia.io/wp-content/uploads/2021/08/19_alibaba_cloud_load_balancer_https_listener_step2.png)
+
+* After click `Buy Certificate` button, just click `Upload Certificate` button and upload your custom certificate. You can get free let's encrypt SSL with https://zerossl.com service.
+
+![](https://antmedia.io/wp-content/uploads/2021/08/22_alibaba_cloud_load_balancer_listener_ssl_setup.png)
+
+* Just add created Server group
+
+![](https://antmedia.io/wp-content/uploads/2021/08/20_alibaba_cloud_load_balancer_https_listener_step3.png)
+
+* Installation is almost done.
+
+![](https://antmedia.io/wp-content/uploads/2021/08/21_alibaba_cloud_load_balancer_listener_setup.png)
+
+* Right now Everything is ok. Just let me give a brief information about the difference between publish and play. In our load balancer configuration, we forward HTTP(80) and HTTPS(443) to Origin Group and we forward HTTP(5080) and HTTPS(5443) to Edge Group. It means that we should connect 80 or 443 ports to publish and connect 5080 or 5443 to play streams. Otherwise, play requests goes to origin group and publish request goes to edge group and it’s likely create some performance issues according to your configurations. 
+
+### Logging in Web Panel
+
+You can login to web panel via the https://your-domain-name/. You just need to register a first user!
+
+### Test Fly
+- For publishing please visit the https://your-domain-name/WebRTCAppEE/ and click “Start Publishing” button. The default stream id is “stream1”
+
+- For playing please visit the https://your-domain-name:5443/WebRTCAppEE/ and click “Start Playing” button. The default stream will be played
 
 
