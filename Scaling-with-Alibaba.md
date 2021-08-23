@@ -42,7 +42,7 @@ Search for “Ubuntu” and Select “Ubuntu 18.04” and Click Next button
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/5_alibaba_cloud_create_instance_step2.png)
 
-You need to have VPC and security groups for creating MongoDB instance. If you already have VPC and security group options, you can skip these parts.
+You need to have VPC and security groups for creating MongoDB instance. If you already have VPC and security group options, you can skip `Create VPC` and `Create Security Group` parts.
 
 ### Create VPC
 
@@ -72,15 +72,15 @@ You need to have VPC and security groups for creating MongoDB instance. If you a
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/12_alibaba_cloud_create_instance_mongodb_system_configuration_step3.png)
 
-* Create an SSH key
+* You need to create an SSH key. If you already created SSH key, you can skip SSH key step.
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/13_alibaba_cloud_create_instance_create_ssh_step3.png)
 
-* After creating SSH key, just click "Create Instance" button
+* After creating the SSH key, just click "Create Instance" button
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/15_alibaba_cloud_create_instance_step5.png)
 
-* Login your Instance according to Instance public IP address with generated SSH key.
+* Login your Instance according to Instance public IP address with a created SSH key.
 
 * Right now, you should connect to your instance. To Connect your instance, open a terminal and run a command something like. Please change {YOUR_KEY_FILE} and {INSTANCE_PUBLIC_IP} with your own credentials.
 
@@ -101,7 +101,7 @@ sudo apt-get install -y mongodb-org
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/16_alibaba_cloud_mongodb_installation_configurations.png)
 
-Press “Ctrl + X” to save the file.
+Press `Ctrl + X` to save the file.
 
 Restart mongod and enable service.
 ```
@@ -109,4 +109,64 @@ sudo systemctl restart mongod
 sudo systemctl enable mongod.service
 ```
 MongoDB installation is complete, just save your MongoDB instance’s local address somewhere. We will use it in later.
+
+Step 2: Install Scalable Origin Group
+
+* Click "Deployment & Elasticity > Auto Scaling" and Click "Create" button.
+
+![](https://antmedia.io/wp-content/uploads/2021/08/1_alibaba_cloud_create_origin_scaling_group_step1.png)
+
+You need to have a Launch template for creating Instances. If you already have the Launch template, you can skip `Create a Launch Template` parts.
+
+### Create a Launch Template
+
+* Click "Deployment & Elasticity > Launch Template" and Click "Create Template" button.
+
+![](https://antmedia.io/wp-content/uploads/2021/08/2_alibaba_cloud_create_launch_template_step1.png)
+
+* Select `Ant Media Marketplace image`, `VPC network` and click `Assign Public IPv4 Address` as follows.
+
+![](https://antmedia.io/wp-content/uploads/2021/08/3_alibaba_cloud_create_launch_template_configurations_step1.png)
+
+* Select `Ant Media Server Enterprise Edition` as follows.
+
+![](https://antmedia.io/wp-content/uploads/2021/08/4_alibaba_cloud_create_launch_template_select_marketplace_step1.png)
+
+* Select/create Security Group as follows
+
+![](https://antmedia.io/wp-content/uploads/2021/08/5_alibaba_cloud_create_launch_template_security_group_step1.png)
+
+* Select VPC Network and click `Next Advanced Configurations`
+
+![](https://antmedia.io/wp-content/uploads/2021/08/6_alibaba_cloud_create_launch_template_configurations_step1.png)
+
+* Add SSH key pair, Instance name and User Data details as follows. Right now, copy the text below, change the "{MongoIP}" field with the MongoDB IP Address in the script and paste it to the "User data".
+
+```
+#!/bin/bash
+cd /usr/local/antmedia
+./change_server_mode.sh cluster {MongoIP}
+```
+
+After that Click "Confirm Complete Configuration"
+
+![](https://antmedia.io/wp-content/uploads/2021/08/7_alibaba_cloud_create_launch_template_configurations_step2.png)
+
+* Take a look at Launch Template and click Confirm Template Configuration
+
+![](https://antmedia.io/wp-content/uploads/2021/08/8_alibaba_cloud_create_launch_template_configurations_step3.png)
+
+* Go back to Create Scaling Group steps and use created Launch Template.
+
+![](https://antmedia.io/wp-content/uploads/2021/08/9_alibaba_cloud_create_origin_scaling_group_step1.png)
+
+
+
+
+
+
+
+
+
+
 
