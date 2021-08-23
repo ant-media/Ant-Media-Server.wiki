@@ -188,7 +188,15 @@ After that Click "Confirm Complete Configuration"
 
 Installing scalable edge group almost same as scalable origin group.  Please go to Step 2: Install Scalable Origin Group and do the same things one more time. Just don’t forget to change some namings(for instance give group name as Edge Group) and configure scaling policy and instance type according to your needs. If you have any question or problem with this, please let us know through contact@antmedia.io
 
+## Step 4: Install Load Balancer
 
+* Click the "Server Load Balancer > ALB > Instances"  on Alibaba Products and Services and Click the "Create ALB Instance" button as follows
+
+![](https://antmedia.io/wp-content/uploads/2021/08/16_alibaba_cloud_create_load_balancer.png)
+
+* Select fields as follows
+
+![](https://antmedia.io/wp-content/uploads/2021/08/17_alibaba_cloud_create_load_balancer.png)
 
 
 
