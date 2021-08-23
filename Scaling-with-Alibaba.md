@@ -110,7 +110,7 @@ sudo systemctl enable mongod.service
 ```
 MongoDB installation is complete, just save your MongoDB instance’s local address somewhere. We will use it in later.
 
-Step 2: Install Scalable Origin Group
+## Step 2: Install Scalable Origin Group
 
 * Click "Deployment & Elasticity > Auto Scaling" and Click "Create" button.
 
@@ -168,8 +168,25 @@ After that Click "Confirm Complete Configuration"
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/11_alibaba_cloud_create_origin_scaling_group_step1.png)
 
-* 
+* Set `Server Group Name` and `VPC` fields as follows
 
+![](https://antmedia.io/wp-content/uploads/2021/08/12_alibaba_cloud_create_origin_scaling_group_step1.png)
+
+* Go back to `Create Scaling Group` steps and select created Server Group as follows
+
+![](https://antmedia.io/wp-content/uploads/2021/08/13_alibaba_cloud_create_origin_scaling_group_step1.png)
+
+* Click `Enable the scaling group` text as follows
+
+![](https://antmedia.io/wp-content/uploads/2021/08/14_alibaba_cloud_create_origin_scaling_group_step1.png)
+
+* Enable Autoscaling as follows
+
+![](https://antmedia.io/wp-content/uploads/2021/08/15_alibaba_cloud_create_origin_scaling_group.png)
+
+## Step 3: Install Scalable Edge Group
+
+Installing scalable edge group almost same as scalable origin group.  Please go to Step 2: Install Scalable Origin Group and do the same things one more time. Just don’t forget to change some namings(for instance give group name as Edge Group) and configure scaling policy and instance type according to your needs. If you have any question or problem with this, please let us know through contact@antmedia.io
 
 
 
