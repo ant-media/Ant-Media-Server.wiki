@@ -34,11 +34,38 @@ The procedure below shows how to start an instance in Alibaba Elastic Compute Se
 * Choose Instance Type like Enhanced General Purpose Type g6e series.
   * You may optionally choose a bigger instance according to your streaming load.
 
-Search for “Ubuntu” and Select “Ubuntu 18.04” and Click 
+Search for “Ubuntu” and Select “Ubuntu 18.04” and Click Next button
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/4_alibaba_cloud_create_instance_step1.png)
 
 * Create a VPC and security group for your structure 
+
+![](https://antmedia.io/wp-content/uploads/2021/08/5_alibaba_cloud_create_instance_step2.png)
+
+You need to have VPC and security groups for creating MongoDB instance. If you already have VPC and security group options, you can skip these parts.
+
+### Create VPC
+
+- Go to Elastic Compute Service / Network & Security / Virtual Private Cloud section and click Create VPC button.
+
+![](https://antmedia.io/wp-content/uploads/2021/08/6_alibaba_cloud_create_instance_vpc_create_step2.png)
+
+- Fill `Name` and `IPv4 CIDR Block` parameters according to your use case. 
+
+![](https://antmedia.io/wp-content/uploads/2021/08/7_alibaba_cloud_create_instance_vpc_create_step2.png)
+
+- You need to have 2 vSwitch for autoscaling mechanism. Fill vSwitch `Name`, `Zone` and `IPv4 CIDR Block` parameters.
+
+![](https://antmedia.io/wp-content/uploads/2021/08/8_alibaba_cloud_create_instance_vpc_create_step2.png)
+
+### Create Security Group
+
+- Go to Elastic Compute Service / Network & Security / Security Groups section and click Create Security Group button.
+
+![](https://antmedia.io/wp-content/uploads/2021/08/10_alibaba_cloud_create_instance_mongodb_security_group_step2.png)
+
+
+
 
 ![](https://antmedia.io/wp-content/uploads/2021/08/12_alibaba_cloud_create_instance_mongodb_system_configuration_step3.png)
 
