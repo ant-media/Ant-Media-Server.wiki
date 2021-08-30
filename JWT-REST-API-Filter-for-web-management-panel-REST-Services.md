@@ -46,4 +46,7 @@ Change the lines as
 server.jwtServerControlEnabled=true
 server.jwtServerSecretKey= your-secret-key-at-least-32-character
 ```
+
+
+Then, you can use all management panel REST commands using a header same as the normal REST API commands as in the link below.
 More information about JWT Filter can be found here https://github.com/ant-media/Ant-Media-Server/wiki/JWT-REST-API-Filter
