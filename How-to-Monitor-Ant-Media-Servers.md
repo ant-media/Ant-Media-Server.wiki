@@ -1,9 +1,23 @@
 In this document, you'll learn how to monitor Ant Media Servers with Apache Kafka, Elastic Search and Grafana. So we need to install these components. Here is a step by step guide to install your monitoring system from scratch
 
+* [Use Automatic Installation Script](#Automatic-Installation-Script)
 * [Install Apache Kafka](#Install-Apache-Kafka)
 * [Install Elasticsearch and Logstash](#Install-Elasticsearch-and-Logstash)
 * [Install Grafana](#Install-Grafana)
-* [Use Automatic Installation Script](#Automatic-Installation-Script)
+
+# Automatic Installation Script
+
+If you would like automatic installation instead of dealing with the steps above, you can use the script below.
+
+[https://raw.githubusercontent.com/ant-media/Scripts/master/install-monitoring-tools.sh](https://raw.githubusercontent.com/ant-media/Scripts/master/install-monitoring-tools.sh)
+
+**Usage:**
+```
+wget https://raw.githubusercontent.com/ant-media/Scripts/master/install-monitoring-tools.sh && chmod +x install-monitoring-tools.sh
+
+sudo ./install-monitoring-tools.sh
+```
+After the installation is completed successfully, login to Web panel `http://your_ip_address:3000/` through your web browser. The default username and password is `admin/admin`
 
 # Install Apache Kafka
 
@@ -476,19 +490,6 @@ Finally, restart logstash and kafka service.
 
 `systemctl restart logstash && systemctl restart kafka`
 
-# Automatic Installation Script
-
-If you would like automatic installation instead of dealing with the steps above, you can use the script below.
-
-[https://raw.githubusercontent.com/ant-media/Scripts/master/install-monitoring-tools.sh](https://raw.githubusercontent.com/ant-media/Scripts/master/install-monitoring-tools.sh)
-
-**Usage:**
-```
-wget https://raw.githubusercontent.com/ant-media/Scripts/master/install-monitoring-tools.sh && chmod +x install-monitoring-tools.sh
-
-sudo ./install-monitoring-tools.sh
-```
-After the installation is completed successfully, login to Web panel `http://your_ip_address:3000/` through your web browser. The default username and password is `admin/admin`
 
 This is the whole setup of monitoring Ant Media Servers. 
 If you have any questions, please just drop a line to contact (at) antmedia.io
