@@ -79,9 +79,9 @@ Go to the codes of index.html, play.html or player.html and change the pc_config
 
 	var pc_config = {
 			'iceServers' : [ {
-				'urls' : 'turn:<turn_server_address>:<port_number>'
-                                 'username': "username"
-                                 'credential': "password"
+				'urls' : 'turn:<turn_server_address>:<port_number>',
+                                 'username': "username",
+                                 'credential': "password",
 			} ]
 		};
 
