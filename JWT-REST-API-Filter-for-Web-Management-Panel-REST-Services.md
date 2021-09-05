@@ -1,4 +1,6 @@
-To enable Jwt Filter for  web management panel REST commands, first change the file at 
+Some REST commands which are not Application-specific, such as creating and deleting an app, creating a new user, etc, require an Authentication Filter by logging in to the Web Management Panel. This creates some limitations for people who don't want to use the web panel every time and want access to all of the REST commands. We have created a new JWT filter for those commands which will make you have access to all REST commands without logging on to the management panel.
+
+To enable Jwt Filter for  web management panel REST commands, first, change the file at 
 
 ant-media-server-directory/webapps/root/WEB-INF/web.xml
 
@@ -29,7 +31,7 @@ with the lines below
   	</filter-mapping>
 ```
 
-Be aware that this disables Authentication filter and management web panel will not be accessible from the browser.
+Be aware that this disables Authentication filter and the management web panel will not be accessible from the browser.
 
 Second, find and change the file
 
