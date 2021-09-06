@@ -54,7 +54,8 @@ Here we have a cluster structure as SUT which contains one origin and N edge ser
 ***
 
 # Ant Media WebRTC Test Tool
-You can download test tool from [here](https://drive.google.com/file/d/16YLb5zAbSJ8rgzmoP6P01SmOl-C0WmVe/view?usp=sharing).
+You can download `WebRTC Load Test Tool` from your account at [antmedia.io](https://antmedia.io).
+`WebRTC Load Test Tool` is listed with Enterprise Edition under Download section of your Subscription.
 
 Ant Media WebRTC Test Tool is a java project for testing Ant Media Server WebRTC capabilities.
 
