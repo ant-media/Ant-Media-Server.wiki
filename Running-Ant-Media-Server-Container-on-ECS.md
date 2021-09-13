@@ -32,6 +32,10 @@ In this document we will tell how you can run Ant Media Server Enterprise editio
 - Click *Create New Task Definition*
 - Select EC2 then click next
 - Write *ams-task-definiton* as Task Definition Name
+- Create a role with name of *ecsTaskExecutionRole* and attach *AmazonECSTaskExecutionRolePolicy*, *AWSMarketplaceMeteringRegisterUsage* policies
+
+  ![](images/ecs-task-execution-role.png)
+
 - Select ecsTaskExecutionRole as Task Role
 - Select Host as Network Mode
 - ISet Task Memory 4096 and Task CPU 4096

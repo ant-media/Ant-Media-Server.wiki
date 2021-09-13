@@ -19,6 +19,10 @@ Please consider there will be two different _"Cluster"_ word usage in this docum
 - Click *Create New Task Definition*
 - Select Fargate then click next
 - Write *mongo-task-definiton* as Task Definition Name
+- Create a role with name of *ecsTaskExecutionRole* and attach *AmazonECSTaskExecutionRolePolicy*, *AWSMarketplaceMeteringRegisterUsage* policies
+
+  ![](images/ecs-task-execution-role.png)
+
 - Select ecsTaskExecutionRole as Task Role
   
   ![](images/ecs-fargate-mongo-taskdef.png)
