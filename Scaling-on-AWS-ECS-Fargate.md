@@ -76,7 +76,7 @@ Please consider there will be two different _"Cluster"_ word usage in this docum
 - Click *Add Container*
 - Write 
   - ams-container into Container Name, 
-  - 709825985650.dkr.ecr.us-east-1.amazonaws.com/ant-media/ant-media-server-ee:2.3.3.1 into Image 
+  - 709825985650.dkr.ecr.us-east-1.amazonaws.com/ant-media/ant-media-server-ee:2.4.0.2 into Image 
   - add 5080 TCP into Port Mapping
 
   ![](images/ecs-fargate-ams-container-def.png)
