@@ -45,7 +45,7 @@ In this document we will tell how you can run Ant Media Server Enterprise editio
 - Click *Add Container*
  Write 
   - ams-container into Container Name, 
-  - 709825985650.dkr.ecr.us-east-1.amazonaws.com/ant-media/ant-media-server-ee:2.3.3.1 into Image 
+  - 709825985650.dkr.ecr.us-east-1.amazonaws.com/ant-media/ant-media-server-ee:2.4.0.2 into Image 
 - In Task Definition Page click *Create*
 
 ### Step 3. Run AMS task definition
