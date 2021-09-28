@@ -73,13 +73,13 @@ chmod 755 install_ant-media-server.sh
   ##### 4.1 Update over Older Version 
   You need to add "true" to the end of the command line if you want to keep your settings from previous installation.
   ```
-  sudo ./install_ant-media-server.sh [ANT_MEDIA_SERVER_INSTALLATION_FILE] true
+  sudo ./install_ant-media-server.sh -i [ANT_MEDIA_SERVER_INSTALLATION_FILE] -r true
   ```
 
   ##### 4.2. Fresh Installation
   For a clean new installation:
   ```
-  sudo ./install_ant-media-server.sh [ANT_MEDIA_SERVER_INSTALLATION_FILE] 
+  sudo ./install_ant-media-server.sh -i [ANT_MEDIA_SERVER_INSTALLATION_FILE] 
   ```
 
 #### 5. Control the Service
