@@ -77,7 +77,7 @@ sudo ./change_server_mode.sh cluster <MONGODB_SERVER_IP> <MONGODB_USERNAME> <MON
 For **MongoDB Atlas** connections, you can give the direct `mongodb+srv` URL as follows
 
 ````
-sudo ./change_server_mode.sh cluster 'mongodb+srv://<username>:<password>@<url>/<name>?<params>'
+sudo ./change_server_mode.sh cluster mongodb+srv://<username>:<password>@<url>/<name>?<params>
 ````
 
 You can monitor all nodes in the cluster by visiting the web page below in any node.
