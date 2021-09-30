@@ -74,10 +74,18 @@ sudo ./change_server_mode.sh cluster <MONGODB_SERVER_IP>
 sudo ./change_server_mode.sh cluster <MONGODB_SERVER_IP> <MONGODB_USERNAME> <MONGODB_PASSWORD>
 ````
 
+For **MongoDB Atlas** connections, you can give the direct `mongodb+srv` URL as follows
+
+````
+sudo ./change_server_mode.sh cluster 'mongodb+srv://<username>:<password>@cluster0.example.com/testdb?retryWrites=true&w=majority'
+````
+
 You can monitor all nodes in the cluster by visiting the web page below in any node.
 ````
 http://<ANT_MEDIA_SERVER_NODE_IP>:5080/#/cluster
 ````
+
+
 
 
 #### Basics of Clustering
