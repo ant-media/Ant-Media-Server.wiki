@@ -52,6 +52,7 @@ If everything is OK, your image is available in your environment. If you're goin
   ```
   wget https://raw.githubusercontent.com/ant-media/Scripts/master/kubernetes/ams-k8s-deployment.yaml -O ams-k8s-deployment.yaml
   ```
+
 * Change the deployment file according to your needs. In order to do that, let us give some more information about the `ams-k8s-deployment.yaml`  The content of the file is like this
   ```yml
   apiVersion: apps/v1
@@ -93,6 +94,10 @@ If everything is OK, your image is available in your environment. If you're goin
 
   So you can now change the `ams-k8s-deployment.yaml` file according to your environment. 
 
+> **Please pay attention the two things below**
+>   1. Ant Media Server needs to use host network as described above because of the nature of the WebRTC. In other words, it means that single Ant Media Server pod can run in a node. Don't try to run multiple Ant Media Server pods in a single node.
+>   2. The default configuration above assumes that each node has public IP address in order to directly stream from nodes instead of through load balancer. If your pods don't have public IP addresses, please make the `-g` parameter to `false` above.
+  
 * Run the `ams-k8s-deployment.yaml` with following command. 
   ```
   sudo kubectl create -f ams-k8s-deployment.yaml
