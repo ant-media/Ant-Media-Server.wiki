@@ -8,6 +8,21 @@ Btw, the scope of this document is giving you the basics about how to run Ant Me
 
 After these notes, just before proceeding we assume that you've installed kubernetes in your test environment or in a cloud service like AWS. The scenario below is generally running the Kubernetes with Minikube. It's also tested in AWS EKS as well. If you use minikube, we start the it with `sudo minikube start --driver=none` in VPS and need to use `sudo` command in `docker` and `kubectl`. On the other hand, you don't need to use `sudo` in `kubectl` commands if you're running in AWS. 
 
+## Prepare MongoDB
+Mongo DB is essential to create an Ant Media Server cluster. So, before running Ant Media Server nodes, you should prepare it first.
+You can run it any where that can be accessible from the Ant Media Server nodes with the one of the following ways.
+
+- You can install and run it directly on a computer you can check this.
+https://github.com/ant-media/Ant-Media-Server/wiki/Scaling-and-Load-Balancing#1-installing-databasemongodb
+
+- You can also use Mongo Atlas as a cloud based data store.
+https://www.mongodb.com/cloud/atlas
+
+- You can deploy it in your kubernetes with the following command.
+kubectl create -f https://raw.githubusercontent.com/muratugureminoglu/kubernetes/master/mongodb.yaml
+
+Whichever way you deploy Mongo DB, you should note the IP, User Namme and Password if exists. We will use them soon.
+
 ## 1. Create Image for Container
 First things first. We need to create a docker image to run our pods in kubernetes.
 
@@ -115,4 +130,22 @@ Running Ant Media Server K8s Service is the easiest part in pipeline.
 
   If you're running with minikube, you can directly connect to your platform with your host ip address in the browser and the port name above. Let's assume your host IP address is `xxx.yy.yy.zz`, then you can connect to Ant Media Server web panel via `http://xxx.yy.yy.zz:30240`. If you're running this service in AWS or any other place, please read their documentation about Load Balancer in Kubernetes. 
 
- 
+  ## Origin - Edge Configurations
+  We strongly recommend separate origin and edge instances in Ant Media Cluster. In Kubernetes you can seperate them by creating 2 copies of deployment and service yaml files and renaming them. 
+
+  As an example you will have such files:
+  - ams-k8s-deployment-for-edges.yaml
+  - ams-k8s-deployment-for-origins.yaml
+  - ams-k8s-service-for-edges.yaml
+  - ams-k8s-service-for-origins.yaml
+
+  Make the following changes in these files:
+  - In `ams-k8s-deployment-for-edges.yaml` and `ams-k8s-service-for-edges.yaml` files, add `-edge` suffix to all `ant-media-server` values.
+  - In `ams-k8s-deployment-for-origins.yaml` and `ams-k8s-service-for-origins.yaml` file, similarly add `-origin` suffix to all `ant-media-server` values.
+
+  Deploy the yaml files.
+
+  After deploying two services you will have two load balancers as well. 
+  
+  While publishing a stream, you should use the URL of the load balancer of origins. Similarly, you should use the URL of the load balancer of edges in playing.
+
