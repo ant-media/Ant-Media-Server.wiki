@@ -152,5 +152,9 @@ Running Ant Media Server K8s Service is the easiest part in pipeline.
 
   After deploying two services you will have two load balancers as well. 
   
-  While publishing a stream, you should use the URL of the load balancer of origins. Similarly, you should use the URL of the load balancer of edges in playing.
+  While publishing a stream, you should use the URL of the load balancer of origins. 
+  `ORIGIN_LOAD_BALANCER_URL/WebRTCAppEE`
+  
+  Similarly, you should use the URL of the load balancer of edges in playing.
+  `EDGE_LOAD_BALANCER_URL/WebRTCAppEE/player.html`
 
