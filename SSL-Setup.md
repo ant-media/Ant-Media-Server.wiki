@@ -23,15 +23,16 @@ _If there is a service that uses 80 port, you need to disable it. If your system
 ```
 sudo service apache2 stop
 ```
+There are several options to get the SSL certificate. Please choose the one appropriate for you. 
 
-## Create Let's Encrypt Certificate with HTTP-01 Challenge
+## Option 1: Create Let's Encrypt Certificate with HTTP-01 Challenge
 Call the enable_ssl.sh with your domain name. 
 
   ```
   sudo ./enable_ssl.sh -d example.com
   ```
 
-## Import Your Custom Certificate
+## Option 2: Import Your Custom Certificate
 
   `enable_ssl.sh` script supports external fullchain.pem, chain.pem and privkey.pem files as in the following format
   ```
@@ -43,7 +44,7 @@ Call the enable_ssl.sh with your domain name.
   sudo ./enable_ssl.sh -f yourdomain.pem -p yourdomain.key -c yourdomainchain.pem -d yourdomain.com
   ```
 
-## Create Let's Encrypt Certificate with DNS-01 Challenge
+## Option 3: Create Let's Encrypt Certificate with DNS-01 Challenge
   In this method, there will be no HTTP request back to your server. This method is useful to create SSL certificate in restricted environments. _This feature is available in version later than 2.4.0.2._ 
 
 - Run `enable_ssl.sh` with `-v custom` as follows
@@ -66,7 +67,7 @@ Call the enable_ssl.sh with your domain name.
 
 The process should be completed successfully if you set everything correctly. 
 
-## Create Let's Encrypt Certificate with DNS-01 Challenge through Route 53
+### Create Let's Encrypt Certificate with DNS-01 Challenge through Route 53
 Let's Encrypt have some plugins to simplify the authorization. Route 53 plugin creates TXT records and deletes them after authorization for useful. It's very useful while creating instances in AWS Wavelength Zones. Because HTTP-01 challenge does not work in AWS Wavelength Zone due to its nature. 
 
   - Go to IAM User in your AWS Console and Create a Programmatic Access by having following policy. IAM user needs `route53:ListHostedZones`, `route53:GetChange`, `route53:ChangeResourceRecordSets` permission. If you import the following policy file while creating the user,  the permissions will be granted easily. [Check this doc to create IAM users in AWS](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console)
