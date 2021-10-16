@@ -68,9 +68,9 @@ Call the enable_ssl.sh with your domain name.
 The process should be completed successfully if you set everything correctly. 
 
 ### Create Let's Encrypt Certificate with DNS-01 Challenge through Route 53
-Let's Encrypt have some plugins to simplify the authorization. Route 53 plugin creates TXT records and deletes them after authorization for useful. It's very useful while creating instances in AWS Wavelength Zones. Because HTTP-01 challenge does not work in AWS Wavelength Zone due to its nature. 
+Let's Encrypt have some plugins to simplify the authorization. Route 53 plugin creates TXT records and deletes them after authorization is done. It's very useful while creating instances in AWS Wavelength Zones. Because HTTP-01 challenge does not work in AWS Wavelength Zone due to its nature. 
 
-  - Go to IAM User in your AWS Console and Create a Programmatic Access by having following policy. IAM user needs `route53:ListHostedZones`, `route53:GetChange`, `route53:ChangeResourceRecordSets` permission. If you import the following policy file while creating the user,  the permissions will be granted easily. [Check this doc to create IAM users in AWS](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console)
+  - Go to IAM User in your AWS Console and Create an user with Programmatic Access. IAM user needs `route53:ListHostedZones`, `route53:GetChange`, `route53:ChangeResourceRecordSets` permission. If you import the following policy file while creating the user,  the permissions will be granted easily. [Check this doc to create IAM users in AWS](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console)
   ```
   {
     "Version": "2012-10-17",
@@ -98,7 +98,7 @@ Let's Encrypt have some plugins to simplify the authorization. Route 53 plugin c
     ]
   }
   ```
-  - After you create IAM user, AWS will provide AWS_ACCESS_KEY and AWS_SECRET_ACCESS_KEY. Please create the `~/.aws/config` with your keys as follows
+  - After you create IAM user, AWS will provide `AWS_ACCESS_KEY` and `AWS_SECRET_ACCESS_KEY`. Please create the `~/.aws/config` with your keys as follows
   ```
   [default]
   aws_access_key_id=WRITE_YOUR_ACCESS_KEY
@@ -109,7 +109,7 @@ Let's Encrypt have some plugins to simplify the authorization. Route 53 plugin c
   ```
   sudo ./enable_ssl.sh -d {DOMAIN_NAME}  -v route53
   ``` 
-  - If everything is set properly, your certificate will be ready to use directly in your instance.  
+  - If everything is set properly, you can access to the server via `http://{DOMAIN_NAME}:5443`  
 
 
 ## Conclusion
