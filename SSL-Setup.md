@@ -44,7 +44,7 @@ Call the enable_ssl.sh with your domain name.
   ```
 
 ### Create Let's Encrypt Certificate with DNS-01 Challenge
-  In this method, there will be no HTTP request back to your server. It's good to create SSL certificate in restricted environments. _This feature is available in version later than 2.4.0.2._ 
+  In this method, there will be no HTTP request back to your server. This method is useful to create SSL certificate in restricted environments. _This feature is available in version later than 2.4.0.2._ 
 
 - Run `enable_ssl.sh` with `-v custom` as follows
   ```
@@ -64,7 +64,7 @@ Call the enable_ssl.sh with your domain name.
 - Create a TXT record in your DNS records as instructed above. For the sample above, we've create a TXT record `_acme-challenge.subdomain.yourdomain.com` having a value `ziB3UjMMSSO-La7jgqPXXXXeK-r2Ja80HluNJVvkg`
 - After your create the TXT record, please Enter to Continue
 
-The process should be completed successfully if you set the everything correctly. 
+The process should be completed successfully if you set everything correctly. 
 
 ### Create Let's Encrypt Certificate with DNS-01 Challenge through Route 53
 Let's Encrypt have some plugins to simplify the authorization. Route 53 plugin creates TXT records and deletes them after authorization for useful. It's very useful while creating instances in AWS Wavelength Zones. Because HTTP-01 challenge does not work in AWS Wavelength Zone due to its nature. 
