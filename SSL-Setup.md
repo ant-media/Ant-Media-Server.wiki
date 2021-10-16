@@ -11,7 +11,7 @@ It's not mandatory for all cases. It's mandatory when requesting access to mic a
 In addition, developers want to serve their content with a secure connection as well. 
 The script in this document install Let's Encrypt SSL certificate.
 
-## Enabling SSL in Linux(Ubuntu)
+# Enabling SSL in Linux(Ubuntu)
 - Create `A` Record for your domain name in your DNS records. So your domain name is resolved to your server's Public IP address.
 - Go to the folder where Ant-Media-Server is installed. Default directory is `/usr/local/antmedia`
 
@@ -24,14 +24,14 @@ _If there is a service that uses 80 port, you need to disable it. If your system
 sudo service apache2 stop
 ```
 
-### Create Let's Encrypt Certificate with HTTP-01 Challenge
+## Create Let's Encrypt Certificate with HTTP-01 Challenge
 Call the enable_ssl.sh with your domain name. 
 
   ```
   sudo ./enable_ssl.sh -d example.com
   ```
 
-### Import Your Custom Certificate
+## Import Your Custom Certificate
 
   `enable_ssl.sh` script supports external fullchain.pem, chain.pem and privkey.pem files as in the following format
   ```
@@ -43,7 +43,7 @@ Call the enable_ssl.sh with your domain name.
   sudo ./enable_ssl.sh -f yourdomain.pem -p yourdomain.key -c yourdomainchain.pem -d yourdomain.com
   ```
 
-### Create Let's Encrypt Certificate with DNS-01 Challenge
+## Create Let's Encrypt Certificate with DNS-01 Challenge
   In this method, there will be no HTTP request back to your server. This method is useful to create SSL certificate in restricted environments. _This feature is available in version later than 2.4.0.2._ 
 
 - Run `enable_ssl.sh` with `-v custom` as follows
@@ -66,7 +66,7 @@ Call the enable_ssl.sh with your domain name.
 
 The process should be completed successfully if you set everything correctly. 
 
-### Create Let's Encrypt Certificate with DNS-01 Challenge through Route 53
+## Create Let's Encrypt Certificate with DNS-01 Challenge through Route 53
 Let's Encrypt have some plugins to simplify the authorization. Route 53 plugin creates TXT records and deletes them after authorization for useful. It's very useful while creating instances in AWS Wavelength Zones. Because HTTP-01 challenge does not work in AWS Wavelength Zone due to its nature. 
 
   - Go to IAM User in your AWS Console and Create a Programmatic Access by having following policy. IAM user needs `route53:ListHostedZones`, `route53:GetChange`, `route53:ChangeResourceRecordSets` permission. If you import the following policy file while creating the user,  the permissions will be granted easily. [Check this doc to create IAM users in AWS](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console)
