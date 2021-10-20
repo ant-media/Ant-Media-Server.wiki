@@ -33,7 +33,7 @@ Assume that HLS Muxing is enabled and there is a stream publishing to Ant Media 
 
 * HLS URL is in this format: `http://<SERVER_NAME>:5080/LiveApp/streams/<STREAM_ID>.m3u8` 
 
-* If there are an adaptive streams enabled in Enterprise Edition, HLS Master URL is in this format: `http://<SERVER_NAME>:5080/LiveApp/streams/<STREAM_ID>_adaptive.m3u8`
+* If there are adaptive streams enabled in Enterprise Edition, HLS Master URL is in this format: `http://<SERVER_NAME>:5080/LiveApp/streams/<STREAM_ID>_adaptive.m3u8`
 
 ### Save HLS Records
 
