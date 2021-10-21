@@ -136,7 +136,7 @@ Running Ant Media Server K8s Service is the easiest part in pipeline.
   If you're running with minikube, you can directly connect to your platform with your host ip address in the browser and the port name above. Let's assume your host IP address is `xxx.yy.yy.zz`, then you can connect to Ant Media Server web panel via `http://xxx.yy.yy.zz:30240`. If you're running this service in AWS or any other place, please read their documentation about Load Balancer in Kubernetes. 
 
   ## Origin - Edge Configurations
-  We strongly recommend separate origin and edge instances in Ant Media Cluster. In Kubernetes you can seperate them by creating 2 copies of deployment and service yaml files and renaming them. 
+  We strongly recommend separate origin and edge instances in Ant Media Cluster. In Kubernetes you can separate them by creating 2 copies of deployment and service yaml files and renaming them. 
 
   As an example you will have such files:
   - ams-k8s-deployment-for-edges.yaml
