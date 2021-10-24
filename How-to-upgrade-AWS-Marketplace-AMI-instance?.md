@@ -14,5 +14,7 @@ If you made a new fresh installation, you need to copy configuration and propert
 * Properties file
     1. /usr/local/antmedia/webapps/WebRTCAppEE/WEB-INF/red5-web.properties
     2. /usr/local/antmedia/webapps/LiveApp/WEB-INF/red5-web.properties
+* For VOD files
+    1. /usr/local/antmedia-backup/webapps/application/streams folder to /usr/local/antmedia/webapps/application/ 
 
 The last but not least, when you make a fresh installation or update over older version, previous installation will be backup in /usr/local directory with a timestamp value like antmedia-20200822.
