@@ -7,3 +7,12 @@ Installation On Running AWS Instance:
 * Connect your server with ssh  
 * Download the new version of Ant Media Server to your instance  
 * Install new version as explained in [this document](https://github.com/ant-media/Ant-Media-Server/wiki/Installation)  
+
+If you made a new fresh installation, you need to copy configuration and properties file below from old installation to the new installation.
+
+* Files with db extension under /usr/local/antmedia
+* Properties file
+    1. /usr/local/antmedia/webapps/WebRTCAppEE/WEB-INF/red5-web.properties
+    2. /usr/local/antmedia/webapps/LiveApp/WEB-INF/red5-web.properties
+
+The last but not least, when you make a fresh installation or update over older version, previous installation will be backup in /usr/local directory with a timestamp value like antmedia-20200822.
