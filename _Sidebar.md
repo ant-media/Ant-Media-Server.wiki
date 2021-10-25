@@ -2,7 +2,6 @@
 * [Introduction](Introduction)
 * [Quick Start](Quick-Start)
   * [Samples List](Sample-List)
-    * [Publish video with WebRTC](Publish video with WebRTC)
 * [Installation](Installation)
 * [Publishing Live Streams](Publishing-Live-Streams)
   * [WebRTC Publishing](WebRTC-Publishing)
