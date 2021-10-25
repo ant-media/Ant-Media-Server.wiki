@@ -16,7 +16,7 @@ Default applications in Enterprise Edition are `LiveApp` and `WebRTCAppEE`.  Def
 12. [WebRTC Test Tool](#12-webrtc-test-tool)
 13. [Webrtc Publish With Timestamp](#13-webrtc-publish-with-timestamp)
 14. [Webrtc Player With Timestamp](#14-webrtc-player-with-timestamp)
-15. [Webrtc Stream Merger](15-webrtc-stream-merger)
+15. [Webrtc Stream Merger](#15-webrtc-stream-merger)
 
 ### 1. WebRTC Video Publishing
 
