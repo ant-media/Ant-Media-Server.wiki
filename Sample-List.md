@@ -10,12 +10,12 @@ Default applications in Enterprise Edition are `LiveApp` and `WebRTCAppEE`.  Def
 6. [WebRTC Peer to Peer](#6-webrtc-peer-to-peer)
 7. [WebRTC Multitrack Player](#7-webrtc-multitrack-player)
 8. [WebRTC Multipeer Player](#8-webrtc-multipeer-player)
-9. [WebRTC Publish With Whiteboard](9-webrtc-publish-with-whiteboard)
-10. [WebRTC Play With Whiteboard](10-webrtc-play-with-whiteboard)
-11. [WebRTC Datachannel](11-webrtc-datachannel)
-12. [WebRTC Test Tool](12-webrtc-test-tool)
-13. [Webrtc Publish With Timestamp](13-webrtc-publish-with-timestamp)
-14. [Webrtc Player With Timestamp](14-webrtc-player-with-timestamp)
+9. [WebRTC Publish With Whiteboard](#9-webrtc-publish-with-whiteboard)
+10. [WebRTC Play With Whiteboard](#10-webrtc-play-with-whiteboard)
+11. [WebRTC Datachannel](#11-webrtc-datachannel)
+12. [WebRTC Test Tool](#12-webrtc-test-tool)
+13. [Webrtc Publish With Timestamp](#13-webrtc-publish-with-timestamp)
+14. [Webrtc Player With Timestamp](#14-webrtc-player-with-timestamp)
 15. [Webrtc Stream Merger](15-webrtc-stream-merger)
 
 ### 1. WebRTC Video Publishing
