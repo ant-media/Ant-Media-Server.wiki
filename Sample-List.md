@@ -180,7 +180,7 @@ File is located at `/usr/local/antmedia/webapps/LiveApp/publish_with_timestamp.h
 ### 14. WebRTC Player With Timestamp
 
 You can broadcast WebRTC camera stream by drawing current timestamp of the frame. It's used for measuring the E2E(End to End) latency. It has a built in function to send the frames to either Amazon Recognition or Google Vision API to get the latency measurement.
-For technical information [e2e latency measurement documentation](https://github.com/ant-media/Ant-Media-Server/wiki/How-to-Measure-E2E-Latency). 
+For technical details, please read [e2e latency measurement documentation](https://github.com/ant-media/Ant-Media-Server/wiki/How-to-Measure-E2E-Latency). 
 WebRTC Player with Timestamp is available **in Enterprise Edition**
 
 ````
@@ -192,7 +192,7 @@ File is located at `/usr/local/antmedia/webapps/LiveApp/player_with_timestamp.ht
 
 ### 15. WebRTC Stream Merger
 
-You can connect a WebRTC Conference Room, get all streams & merge them into a canvas & republish to Ant Media Server. This solution is useful if you want to publish conference room to large number of audience in a single stream. Please check this for details [blogpost for more information](https://antmedia.io/merge-webrtc-conferences-as-a-single-video-stream/).
+You can connect a WebRTC Conference Room, get all streams & merge them into a canvas & republish to Ant Media Server. This solution is useful if you want to publish conference room to large number of audience in a single stream. Please check this  [blogpost for more information](https://antmedia.io/merge-webrtc-conferences-as-a-single-video-stream/) for details.
 WebRTC Stream Merger is available **in Enterprise Edition**
 
 ````
