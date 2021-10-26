@@ -97,7 +97,7 @@ WebRTC Peer to Peer is available **in Enterprise Edition**
 ````
 https://domain-name.com:5443/LiveApp/peer.html
 ````
-File is located at `/usr/local/antmedia/webapps/LiveApp/conference.html`
+File is located at `/usr/local/antmedia/webapps/LiveApp/peer.html`
 
 You can analyze the WebRTC Video/Audio publish example. For technical details, please follow the [link](WebRTC-Peer-to-Peer-Communication).
 
