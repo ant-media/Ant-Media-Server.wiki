@@ -18,7 +18,7 @@ Default applications in Enterprise Edition are `LiveApp` and `WebRTCAppEE` and i
 14. [WebRTC Player With Timestamp](#14-webrtc-player-with-timestamp)
 15. [WebRTC Stream Merger](#15-webrtc-stream-merger)
 
-### 1. WebRTC Video Publishing
+# 1. WebRTC Video Publishing
 
 Ant Media Server can ingest WebRTC video of users from web browsers.
 
@@ -38,7 +38,7 @@ If you are running the Server on the localhost, there won't be a problem. Howeve
 
 
 
-### 2. WebRTC Video Playing
+# 2. WebRTC Video Playing
 You can play the streams that is being published to the server with WebRTC video player.
 WebRTC Video Playing is available **in Enterprise Edition**
 ````
@@ -50,7 +50,7 @@ File is located at `/usr/local/antmedia/webapps/LiveApp/player.html`
 
 
 
-### 3. WebRTC Audio Publishing
+# 3. WebRTC Audio Publishing
 
 WebRTC Audio publishing is available **in Enterprise Edition**
 ````
@@ -62,7 +62,7 @@ File is located at `/usr/local/antmedia/webapps/LiveApp/audio_publish.html`
 
 
 
-### 4. WebRTC Audio Playing
+# 4. WebRTC Audio Playing
 
 WebRTC Audio playing is available **in Enterprise Edition**
 ````
@@ -75,7 +75,7 @@ File is located at `/usr/local/antmedia/webapps/LiveApp/audio_player.html`
 
 
 
-### 5. WebRTC Conference 
+# 5. WebRTC Conference 
 
 WebRTC Conference is available **in Enterprise Edition**. Latency in the conference will be around 0.5 seconds.
 
@@ -90,7 +90,7 @@ For technical detailed information, please follow the [link](WebRTC-Conference-C
 
 
 
-### 6. WebRTC Peer to Peer
+# 6. WebRTC Peer to Peer
 
 WebRTC Peer to Peer is available **in Enterprise Edition**
 
@@ -102,7 +102,7 @@ File is located at `/usr/local/antmedia/webapps/LiveApp/peer.html`
 You can analyze the WebRTC Video/Audio publish example. For technical details, please follow the [link](WebRTC-Peer-to-Peer-Communication).
 
 
-### 7. WebRTC Multitrack Player
+# 7. WebRTC Multitrack Player
 
 WebRTC Multitrack Player is available **in Enterprise Edition**
 
@@ -112,7 +112,7 @@ https://domain-name.com:5443/LiveApp/multitrackplayer.html
 File is located at `/usr/local/antmedia/webapps/LiveApp/multitrackplayer.html`
 
 
-### 8. WebRTC Multipeer Player
+# 8. WebRTC Multipeer Player
 
 WebRTC Multitrack Player is available **in Enterprise Edition**
 
@@ -123,7 +123,7 @@ File is located at `/usr/local/antmedia/webapps/LiveApp/multipeerplay.html`
 
 
 
-### 9. WebRTC Publish with Whiteboard
+# 9. WebRTC Publish with Whiteboard
 
 You can broadcast WebRTC stream to Ant Media Server with synchronized Whiteboard. Whiteboard is synchronized with all players. Please make sure that data channel is enabled on the server side as it's disabled by default.
 WebRTC Whiteboard Publisher is available **in Enterprise Edition**
@@ -136,7 +136,7 @@ File is located at `/usr/local/antmedia/webapps/LiveApp/canvas-publish.html`
 ![Screenshot from 2021-10-25 16-27-47](https://user-images.githubusercontent.com/32591015/138704308-6dccbd55-1bff-40e3-9c67-44fc23fc2b50.png)
 
 
-### 10. WebRTC Play with Whiteboard
+# 10. WebRTC Play with Whiteboard
 
 You can play WebRTC stream with synchronized Whiteboard. Please make sure that data channel is enabled on the server side as it's disabled by default. WebRTC Whiteboard Player is available **in Enterprise Edition**
 
@@ -146,7 +146,7 @@ https://domain-name.com:5443/LiveApp/canvas-play.html
 File is located at `/usr/local/antmedia/webapps/LiveApp/canvas-play.html`
 
 
-### 11. WebRTC DataChannel
+# 11. WebRTC DataChannel
 
 You can send only data through WebRTC via Ant Media Server without video or audio. It works the same way with WebRTC Publish and Play which means all data is delivered to subscribers. WebRTC DataChannel is available **in Enterprise Edition**
 ````
@@ -157,7 +157,7 @@ File is located at `/usr/local/antmedia/webapps/LiveApp/datachannel.html
 ![Screenshot from 2021-10-25 16-36-43](https://user-images.githubusercontent.com/32591015/138705765-b0a913c8-25c2-4ce7-89d5-68a664694532.png)`
 
 
-### 12. WebRTC Test Tool
+# 12. WebRTC Test Tool
 
 You can measure E2E(End to end) bitrate, RTT, packet lost and other connection parameters that may affect the quality of the stream with test tool automatically. WebRTC Test Tool is available **in Enterprise Edition**
 
@@ -168,7 +168,7 @@ File is located at `/usr/local/antmedia/webapps/LiveApp/webrtc-test-tool.html
 
 ![Screenshot from 2021-10-25 16-44-18](https://user-images.githubusercontent.com/32591015/138707266-883326ee-a3b6-4e58-a265-3e2844c97ef0.png)
 
-### 13. WebRTC Publish With Timestamp
+# 13. WebRTC Publish With Timestamp
 
 You can broadcast WebRTC camera stream by drawing current timestamp of the frame. It's used for measuring the E2E(End to End) latency. WebRTC Publisher with Timestamp is available **in Enterprise Edition**
 
@@ -177,7 +177,7 @@ https://domain-name.com:5443/LiveApp/publish_with_timestamp.html
 ````
 File is located at `/usr/local/antmedia/webapps/LiveApp/publish_with_timestamp.html
 
-### 14. WebRTC Player With Timestamp
+# 14. WebRTC Player With Timestamp
 
 You can broadcast WebRTC camera stream by drawing current timestamp of the frame. It's used for measuring the E2E(End to End) latency. It has a built in function to send the frames to either Amazon Recognition or Google Vision API to get the latency measurement.
 For technical details, please read [e2e latency measurement documentation](https://github.com/ant-media/Ant-Media-Server/wiki/How-to-Measure-E2E-Latency). 
@@ -190,7 +190,7 @@ File is located at `/usr/local/antmedia/webapps/LiveApp/player_with_timestamp.ht
 
 ![Screenshot from 2021-10-25 16-56-29](https://user-images.githubusercontent.com/32591015/138709249-aa18beda-a575-42d0-981a-b62758b8df10.png)
 
-### 15. WebRTC Stream Merger
+# 15. WebRTC Stream Merger
 
 You can connect a WebRTC Conference Room, get all streams & merge them into a canvas & republish to Ant Media Server. This solution is useful if you want to publish conference room to large number of audience in a single stream. Please check this  [blogpost for more information](https://antmedia.io/merge-webrtc-conferences-as-a-single-video-stream/) for details.
 WebRTC Stream Merger is available **in Enterprise Edition**
