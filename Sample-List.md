@@ -1,22 +1,6 @@
 Ant Media Server comes with some sample applications to demonstrate different use-cases for ease of use. You can review and also execute these these samples to see Ant Media Server in action.
 
 Default applications in Enterprise Edition are `LiveApp` and `WebRTCAppEE` and in Community Edition are `LiveApp` and `WebRTCApp`. 
- 
-1. [WebRTC Video Publishing](#1-webrtc-video-publishing) 
-2. [WebRTC Video Playing](#2-webrtc-video-playing)
-3. [WebRTC Audio Publishing](#3-webrtc-audio-publishing)
-4. [WebRTC Audio Playing](#4-webrtc-audio-playing)
-5. [WebRTC Conference](#5-webrtc-conference)
-6. [WebRTC Peer to Peer](#6-webrtc-peer-to-peer)
-7. [WebRTC Multitrack Player](#7-webrtc-multitrack-player)
-8. [WebRTC Multipeer Player](#8-webrtc-multipeer-player)
-9. [WebRTC Publish With Whiteboard](#9-webrtc-publish-with-whiteboard)
-10. [WebRTC Play With Whiteboard](#10-webrtc-play-with-whiteboard)
-11. [WebRTC Datachannel](#11-webrtc-datachannel)
-12. [WebRTC Test Tool](#12-webrtc-test-tool)
-13. [WebRTC Publish With Timestamp](#13-webrtc-publish-with-timestamp)
-14. [WebRTC Player With Timestamp](#14-webrtc-player-with-timestamp)
-15. [WebRTC Stream Merger](#15-webrtc-stream-merger)
 
 # 1. WebRTC Video Publishing
 
