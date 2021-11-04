@@ -36,6 +36,13 @@ A couple of commons repos should be cloned and build with maven.
   $ ./redeploy.sh
   ```
 
+* Build the Filter Plugin
+  ```
+  $ git clone https://github.com/ant-media/Plugins.git
+  $ cd Plugins/FilterPlugin
+  $ mvn install -Dmaven.test.skip=true -Dgpg.skip=true
+  ```
+
 * Package Enterprise Edition
   ```
   $ cd Ant-Media-Server
