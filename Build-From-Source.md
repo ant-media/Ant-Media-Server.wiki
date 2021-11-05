@@ -13,6 +13,23 @@ A couple of commons repos should be cloned and build with maven.
 
 ### Building Community Edition
 
+* Build the Web Panel
+  - Install Node
+  ```
+  $ wget https://nodejs.org/download/release/v14.8.0/node-v14.8.0-linux-x64.tar.gz
+  $ tar -zxf node-v14.8.0-linux-x64.tar.gz
+  $ export PATH=$PATH:`pwd`/node-v14.8.0-linux-x64/bin
+  $ npm install -g @angular/cli@10.0.5 
+  ```
+
+  - Build
+  ```
+  $ git clone --depth=1 https://github.com/ant-media/ManagementConsole_AngularApp.git;
+  $ cd ManagementConsole_AngularApp
+  $ npm install
+  $ ng build --prod
+  $ cp -a ./dist/. ../Ant-Media-Server/src/main/server/webapps/root/
+  ```
 * Clone, build and package Ant-Media-Server
   ```
   $ git clone https://github.com/ant-media/Ant-Media-Server.git
@@ -42,6 +59,25 @@ A couple of commons repos should be cloned and build with maven.
   $ cd Plugins/FilterPlugin
   $ mvn install -Dmaven.test.skip=true -Dgpg.skip=true
   ```
+
+* Build the Web Panel
+  - Install Node
+  ```
+  $ wget https://nodejs.org/download/release/v14.8.0/node-v14.8.0-linux-x64.tar.gz
+  $ tar -zxf node-v14.8.0-linux-x64.tar.gz
+  $ export PATH=$PATH:`pwd`/node-v14.8.0-linux-x64/bin
+  $ npm install -g @angular/cli@10.0.5 
+  ```
+
+  - Build
+  ```
+  $ git clone --depth=1 https://github.com/ant-media/ManagementConsole_AngularApp.git;
+  $ cd ManagementConsole_AngularApp
+  $ npm install
+  $ ng build --prod
+  $ cp -a ./dist/. ../Ant-Media-Server/src/main/server/webapps/root/
+  ```
+
 
 * Package Enterprise Edition
   ```
