@@ -1,8 +1,20 @@
 # Ant Media Server
 ## How to fix Pixelating?
-?
+Pixelating generally occurs if the bitrate value is not as much as the video resolution or video content requires.
+For example if the scene has rapid motions and the bitrate is low, then you can meet pixelating. Similarly, if you try to play high resolution video with low bitrate, again you will meet pixelating.
+
+So if you meet such a pixelating issue on your stream;
+- First check bitarate values. You may increase bitrate on publisher side (AMS built-in WebRTC Publish page, OBS or other 3rd party RTMP encoders). But don't forget that higher bitrate value requires higher bandwidth. So if your network bandwidth is not enough to handle the desired bitrate, you may consider to decrease resolution.
+- If you are using Adaptive BitRate (ABR) in AMS, check the bitrate values of ABR settings. Normally default values are set to enough values for each resolution to prevent pixelating.
+ 
 ## How to fix Choppy Stream?
-?
+Choppy streams are caused by different reasons like internet connection quality, video encoding.
+
+If you meet Choppy Streams,
+- Check if your connection quality is enough. To do that AMS has a built-in test page. You can access it and start testing from
+`https://{YOUR_DOMAIN_NAME}:5443/WebRTCAppEE/webrtc-test-tool.html` 
+- If your use case is RTMP to WebRTC streaming, check if your stream has B-Frames. WebRTC doesn't accept B-Frames and if your video has them the stream will be choppy. To avoid B-Frames h264 baseline should be main.
+
 ## I see High CPU Usage.
 Please get Thread Dump by using the following REST methods:
 `GET http://AMS_URL:5080/rest/threads-info`
