@@ -23,9 +23,9 @@ Link: **Link here**
 
 **5.** 
 
-**Stack Name:** it will describe your stacks, it will be like a skeleton
-**AllocationID:** Allocation ID of ElasticIP
-**AntMediaEdgeCapacity:** How many Edge servers will be created.
+- **Stack Name:** it will describe your stacks, it will be like a skeleton
+- **AllocationID:** Allocation ID of ElasticIP
+- **AntMediaEdgeCapacity:** How many Edge servers will be created.
 **AntMediaEdgeCapacityMax:** Edge Server where Auto Scale will reach maximum
 **AntMediaOriginCapacity:** How many Origin servers will be created.
 **AntMediaOriginCapacityMax:** Origin Server where Auto Scale will reach maximum
