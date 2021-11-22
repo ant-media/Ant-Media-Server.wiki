@@ -52,8 +52,6 @@ Link: **Link here**
 **9.** If the template has been installed successfully, it says "Create Complete" in the red rectangle.
 [![Image](images/wavelength/wavelength-cf6.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf6.png)
 
-**10.**
+**10.** When the installation is finished, the instances will be like this.
 [![Image](images/wavelength/wavelength-cf7.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf7.png)
 
-**11.**
-[![Image](images/wavelength/wavelength-cf1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf1.png)
