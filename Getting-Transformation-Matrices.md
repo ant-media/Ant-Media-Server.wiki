@@ -60,3 +60,5 @@ Result: You are going to get the transformation matrices for each camera in a si
 `5.out`
 
 Once the Transformation matrices of all cameras have been calculated, move these values into binaries/spaceport/TransDir.
+
+Next Step: [Volumetric Capture](https://github.com/ant-media/Ant-Media-Server/wiki/Spaceport-Volumetric-Capture)
