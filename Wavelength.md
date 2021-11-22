@@ -2,7 +2,9 @@ In this documentation, we would like to demonstrate how to set up an Ant Media S
 
 Before we start with the installation, let’s take a look at what exactly the template does. The template generates the VPC, Carrier IP and Internet Gateway configuration automatically. The VPC network it uses has the 10.0.0.0/16, 10.0.10.0/24, 10.0.11.0/24 subnets in use. It also configures 2 Nginx Instances for load balancing and these operate as Active/Passive. These instances are also assigned the addresses 10.0.10.201 and 10.0.11.201.
 
-**1.** As Cloudformation doesn’t support Elastic IP in the Wavelength Zone yet, let’s create an Elastic IP as shown below. You should also create a DNS record for this elastic IP address. Click on EC2 > Elastic IPs under Services and then click on Allocate Elastic IP address.
+**1.** As Cloudformation doesn’t support Elastic IP in the Wavelength Zone yet, let’s create an Elastic IP as shown below. You should also create a DNS record for this elastic IP address. 
+
+Click on EC2 > Elastic IPs under Services and then click on Allocate Elastic IP address.
 
 [![Image](images/wavelength/wavelength-eip1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-eip1.png)
 
