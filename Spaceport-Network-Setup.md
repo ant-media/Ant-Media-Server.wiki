@@ -49,3 +49,5 @@ In the terminal, you should see similar lines below:
 Step 4: Then please try to ping between all machines
 
 Now, you are ready. After completing this tutorial you should be able to configure your devices to work together and exchange data with each other.
+
+Next Step: [Getting Transformation Matrices](https://github.com/ant-media/Ant-Media-Server/wiki/Getting-Transformation-Matrices)
