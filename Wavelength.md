@@ -41,10 +41,12 @@ Link: **Link here**
 - **StunServerAddress:** Stun Server URL or IP address
 - **WavelengthZones:** Available Wavelength Zones
 
-**6.** Please proceed by clicking “Next” button
 [![Image](images/wavelength/wavelength-cf3.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf3.png)
-**7.** In this section, you can view and check the summary of the parameters you have entered and you can edit it here as below.
+
+**6.** Please proceed by clicking “Next” button
 [![Image](images/wavelength/wavelength-cf4.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf4.png)
+**7.** In this section, you can view and check the summary of the parameters you have entered and you can edit it here as below.
+
 **8.**
 [![Image](images/wavelength/wavelength-cf5-1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf5-1.png)
 **9.**
