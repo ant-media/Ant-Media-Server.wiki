@@ -2,6 +2,9 @@ HLS Playing is available in both Community and Enterprise Editions. Before playi
 
 > Quick Link: [Learn How to Publish Live Streams](Publishing-Live-Streams)
 
+## Announcement for v2.4.1:
+After version **2.4.1 ** filename structure has added also bitrate on the name. So for previous versions, the filename was "stream1_240p0001.ts", now it is "stream1_240p_300kbps0001.ts"
+
 1. You can use play.html under the Application. Visit `https://your_domain_name:5443/WebRTCAppEE/play.html`. If you're running Ant Media Server on your local computer, you can also visit `http://localhost:5080/WebRTCAppEE/play.html`
 
     You will encounter Stream ID doesn't exist popup error.
