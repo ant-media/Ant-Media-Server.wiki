@@ -22,7 +22,25 @@ Link: **Link here**
 [![Image](images/wavelength/wavelength-cf1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf1.png)
 
 **5.** 
+
+**Stack Name:** it will describe your stacks, it will be like a skeleton
+**AllocationID:** Allocation ID of ElasticIP
+**AntMediaEdgeCapacity:** How many Edge servers will be created.
+**AntMediaEdgeCapacityMax:** Edge Server where Auto Scale will reach maximum
+**AntMediaOriginCapacity:** How many Origin servers will be created.
+**AntMediaOriginCapacityMax:** Origin Server where Auto Scale will reach maximum
+
 [![Image](images/wavelength/wavelength-cf2.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf2.png)
+
+**CPUPolicyTargetValue:** Average CPU utilization of the Auto Scaling group. When the server reaches %40 CPU utilization average, new servers will be added
+**EdgeInstanceType:** Edge Instance Type
+**KeyName:** An Amazon EC2 key pair name.If there is no value here, you must create an ssh key (EC2 > Key Pairs).
+**MongoDBInstanceType:** MongoDB Instance Type
+**NginxInstaceType:** Nginx Instance Type
+**OriginInstanceType:** Origin Server Instance Type
+**StunServerAddress:** Stun Server URL or IP address
+**WavelengthZones:** Available Wavelength Zones
+
 [![Image](images/wavelength/wavelength-cf3.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf3.png)
 [![Image](images/wavelength/wavelength-cf4.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf4.png)
 [![Image](images/wavelength/wavelength-cf5-1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf5-1.png)
