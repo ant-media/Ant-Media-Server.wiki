@@ -26,25 +26,31 @@ Link: **Link here**
 - **Stack Name:** it will describe your stacks, it will be like a skeleton
 - **AllocationID:** Allocation ID of ElasticIP
 - **AntMediaEdgeCapacity:** How many Edge servers will be created.
-**AntMediaEdgeCapacityMax:** Edge Server where Auto Scale will reach maximum
-**AntMediaOriginCapacity:** How many Origin servers will be created.
-**AntMediaOriginCapacityMax:** Origin Server where Auto Scale will reach maximum
+- **AntMediaEdgeCapacityMax:** Edge Server where Auto Scale will reach maximum
+- **AntMediaOriginCapacity:** How many Origin servers will be created.
+- **AntMediaOriginCapacityMax:** Origin Server where Auto Scale will reach maximum
 
 [![Image](images/wavelength/wavelength-cf2.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf2.png)
 
-**CPUPolicyTargetValue:** Average CPU utilization of the Auto Scaling group. When the server reaches %40 CPU utilization average, new servers will be added
-**EdgeInstanceType:** Edge Instance Type
-**KeyName:** An Amazon EC2 key pair name.If there is no value here, you must create an ssh key (EC2 > Key Pairs).
-**MongoDBInstanceType:** MongoDB Instance Type
-**NginxInstaceType:** Nginx Instance Type
-**OriginInstanceType:** Origin Server Instance Type
-**StunServerAddress:** Stun Server URL or IP address
-**WavelengthZones:** Available Wavelength Zones
+- **CPUPolicyTargetValue:** Average CPU utilization of the Auto Scaling group. When the server reaches %40 CPU utilization average, new servers will be added
+- **EdgeInstanceType:** Edge Instance Type
+- **KeyName:** An Amazon EC2 key pair name. If there is no value here, you must create an ssh key (EC2 > Key Pairs).
+- **MongoDBInstanceType:** MongoDB Instance Type
+- **NginxInstaceType:** Nginx Instance Type
+- **OriginInstanceType:** Origin Server Instance Type
+- **StunServerAddress:** Stun Server URL or IP address
+- **WavelengthZones:** Available Wavelength Zones
 
+**6.** Please proceed by clicking “Next” button
 [![Image](images/wavelength/wavelength-cf3.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf3.png)
+**7.** In this section, you can view and check the summary of the parameters you have entered and you can edit it here as below.
 [![Image](images/wavelength/wavelength-cf4.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf4.png)
+**8.**
 [![Image](images/wavelength/wavelength-cf5-1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf5-1.png)
+**9.**
 [![Image](images/wavelength/wavelength-cf5-2.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf5-2.png)
+**10.**
 [![Image](images/wavelength/wavelength-cf6.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf6.png)
+**11.**
 [![Image](images/wavelength/wavelength-cf7.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf7.png)
 [![Image](images/wavelength/wavelength-cf1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf1.png)
