@@ -82,5 +82,5 @@ Your terminal must be stuck here, therefore, you can not execute anything else w
 
 
 
-
+# Next Step: [Network Setup](https://github.com/ant-media/Ant-Media-Server/wiki/Spaceport-Network-Setup)
 
