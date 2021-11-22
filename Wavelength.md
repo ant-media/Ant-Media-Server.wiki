@@ -46,13 +46,14 @@ Link: **Link here**
 **6.** Please proceed by clicking “Next” button
 [![Image](images/wavelength/wavelength-cf4.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf4.png)
 **7.** In this section, you can view and check the summary of the parameters you have entered and you can edit it here as below.
-
-**8.**
 [![Image](images/wavelength/wavelength-cf5-1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf5-1.png)
-**9.**
+**8.** We are using AWS Lambda, so IAM permissions are needed to get our latest image.
 [![Image](images/wavelength/wavelength-cf5-2.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf5-2.png)
-**10.**
+**9.** If the template has been installed successfully, it says "Create Complete" in the red rectangle.
 [![Image](images/wavelength/wavelength-cf6.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf6.png)
-**11.**
+
+**10.**
 [![Image](images/wavelength/wavelength-cf7.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf7.png)
+
+**11.**
 [![Image](images/wavelength/wavelength-cf1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf1.png)
