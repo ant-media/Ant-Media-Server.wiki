@@ -16,7 +16,7 @@ The template generates the VPC, Carrier IP, and Internet Gateway configuration a
 - **KeyName:** Name of an existing EC2 KeyPair to enable SSH access to the instances. If there is no value here, you must create an ssh key (EC2 > Key Pairs).
 - **PolicyName:** Fill in this field if you selected EnableSSL true. Policy name with Route53 access granted.
 - **Route53HostedZoneId:** Fill in this field if you selected EnableSSL true. HostedZoneId of Domain Name on Route53
-- **STUNServerAddress:** STUN Server Address. You can use your own Stun Server or ours.
+- **STUNServerAddress:** STUN Server Address. You can use [your own Stun Server](https://raw.githubusercontent.com/ant-media/Scripts/master/cloudformation/wavelength/stunserver.yaml) or ours.
 - **WavelengthZones:** Available Wavelength Zones
 [![Image](images/wavelength/wavelength-standalone-2.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-2.png)
 3. Please proceed by clicking “Next” button
