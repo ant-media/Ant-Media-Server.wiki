@@ -21,11 +21,12 @@ The template generates the VPC, Carrier IP, and Internet Gateway configuration a
 3. Please proceed by clicking “Next” button
 [![Image](images/wavelength/wavelength-standalone-3.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-3.png)
 4. In this section, you can view and check the summary of the parameters you have entered and you can edit it here as below.
-[![Image](images/wavelength/wavelength-standalone-4.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-4-1.png)
+[![Image](images/wavelength/wavelength-standalone-4-1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-4-1.png)
 5. We are using AWS Lambda, so IAM permissions are needed to get our latest image.
 [![Image](images/wavelength/wavelength-standalone-4-2.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-4-2.png)
 6. If the template has been installed successfully, it says "Create Complete" in the red rectangle.
 [![Image](images/wavelength/wavelength-standalone-5.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-5.png)
-7. Let's create an username and password then login.
+7. Let's create a username and password then log in.
+[![Image](images/wavelength/wavelength-standalone-6.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-6.png)
 
 
