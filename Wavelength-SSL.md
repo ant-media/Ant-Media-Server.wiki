@@ -8,15 +8,15 @@ The template generates the VPC, Carrier IP, and Internet Gateway configuration a
 [![Image](images/wavelength/wavelength-standalone-1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-1.png)
 
 2. 
-- StackName: it will describe your stacks, it will be like a skeleton
-- AntMediaServerInstanceType: Ant Media Server Instance Type
-- DomainName: Fill in this field if you selected EnableSSL true. The domain name that you will use in Ant Media Server.
-- EnableSSL: If you want to enable SSL for Ant Media Server, select True and fill in the "DomainName, Route53HostedZoneId" and "PolicyName" fields.
-- KeyName: Name of an existing EC2 KeyPair to enable SSH access to the instances. If there is no value here, you must create an ssh key (EC2 > Key Pairs).
-- PolicyName: Fill in this field if you selected EnableSSL true. Policy name with Route53 access granted.
-- Route53HostedZoneId: Fill in this field if you selected EnableSSL true. HostedZoneId of Domain Name on Route53
-- STUNServerAddress: STUN Server Address
-- WavelengthZones: Available Wavelength Zones
+- **StackName:** it will describe your stacks, it will be like a skeleton
+- **AntMediaServerInstanceType:** Ant Media Server Instance Type
+- **DomainName:** Fill in this field if you selected EnableSSL true. The domain name that you will use in Ant Media Server.
+- **EnableSSL:** If you want to enable SSL for Ant Media Server, select True and fill in the "DomainName, Route53HostedZoneId" and "PolicyName" fields.
+- **KeyName:** Name of an existing EC2 KeyPair to enable SSH access to the instances. If there is no value here, you must create an ssh key (EC2 > Key Pairs).
+- **PolicyName:** Fill in this field if you selected EnableSSL true. Policy name with Route53 access granted.
+- **Route53HostedZoneId:** Fill in this field if you selected EnableSSL true. HostedZoneId of Domain Name on Route53
+- **STUNServerAddress:** STUN Server Address
+- **WavelengthZones:** Available Wavelength Zones
 [![Image](images/wavelength/wavelength-standalone-2.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-2.png)
 3. Please proceed by clicking “Next” button
 [![Image](images/wavelength/wavelength-standalone-3.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-3.png)
@@ -29,4 +29,4 @@ The template generates the VPC, Carrier IP, and Internet Gateway configuration a
 7. Let's create a username and password then log in.
 [![Image](images/wavelength/wavelength-standalone-6.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-6.png)
 
-
+https://github.com/ant-media/Ant-Media-Server/wiki/SSL-Setup#create-lets-encrypt-certificate-with-dns-01-challenge-through-route-53
