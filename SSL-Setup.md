@@ -70,7 +70,7 @@ The process should be completed successfully if you set everything correctly.
 ## Option 4: Create Let's Encrypt Certificate with DNS-01 Challenge through Route 53
 Let's Encrypt have some plugins to simplify the authorization. Route 53 plugin creates TXT records and deletes them after authorization is done. It's very useful while creating instances in AWS Wavelength Zones. Because HTTP-01 challenge does not work in AWS Wavelength Zone due to its nature. 
 
-  - Go to IAM User in your AWS Console and Create an user with Programmatic Access. IAM user needs `route53:ListHostedZones`, `route53:GetChange`, `route53:ChangeResourceRecordSets` permission. If you import the following policy file while creating the user,  the permissions will be granted easily. [Check this doc to create IAM users in AWS](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console)
+  - Create a Policy in IAM service with the following content. [Check this out if you don't know how to create a Policy](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-create-and-attach-iam-policy.html) 
   ```
   {
     "Version": "2012-10-17",
