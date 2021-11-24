@@ -30,15 +30,15 @@ If you do not configure SSL automatically, you should leave these fields (**Doma
 
 [![Image](images/wavelength/wavelength-standalone-4-1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-4-1.png)
 
-5. Allow IAM permission to get the Latest Ant Media Server AMI from AWS Marketplace
+### 5. Allow IAM permission to get the Latest Ant Media Server AMI from AWS Marketplace
 
 [![Image](images/wavelength/wavelength-standalone-4-2.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-4-2.png)
 
-6. If the template has been installed successfully, it says "Create Complete" in the red rectangle.
+### 6. Wait to see "Create Complete" message for the cloudformation deployment
 
 [![Image](images/wavelength/wavelength-standalone-5.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-5.png)
 
-7. Let's create a username and password then log in.
+### 7. Visit the Web panel, create and login to your account
 
 [![Image](images/wavelength/wavelength-standalone-6.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-6.png)
 
