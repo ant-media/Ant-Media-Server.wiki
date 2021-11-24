@@ -1,8 +1,8 @@
 There are some limitations in AWS Wavelength zones about getting ICE candidates. In order to resolve this issue, Ant Media provides free to use STUN servers that is reachable in AWS Wavelength Zones. There are a couple of instances are running behind `stun.wavelength.antmedia.cloud` address. 
 
-## How to use custom STUN Servers in AWS WLZ   
+# How to use custom STUN Servers
 
-### Ant Media Server Side
+## Configure Ant Media Server
 1. Assume that you're using WebRTCAppEE, open the following file `/usr/local/antmedia/webapps/WebRTCAppEE/WEB-INF/red5-web.properties`
 2. Add the following property
   ```
@@ -13,7 +13,7 @@ There are some limitations in AWS Wavelength zones about getting ICE candidates.
   sudo service antmedia restart
   ```
 
-### For the Client Side
+## Configure the Client Side
 1. Open the html files under `/usr/local/antmedia/webapps/WebRTCAppEE`
 2. Find the lines below 
    ```
