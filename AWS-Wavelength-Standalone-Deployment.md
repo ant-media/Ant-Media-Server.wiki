@@ -8,7 +8,7 @@ The template creates the VPC, Carrier IP, and Internet Gateway configuration aut
 
 ## 2. Fill the Cloudformation Form 
   
-  ![Image](images/wavelength/wavelength-standalone-2.png)
+  [![Image](images/wavelength/wavelength-standalone-2.png)](images/wavelength/wavelength-standalone-2.png)
 If you do not configure SSL automatically, you should leave these fields (**DomainName, Route53HostedZoneId, PolicyName**) blank and set **`EnableSSL: False`** and you can use [this link](https://github.com/ant-media/Ant-Media-Server/wiki/SSL-Setup#create-lets-encrypt-certificate-with-dns-01-challenge-through-route-53) to install SSL later.
 
  Here are the information about fields. 
