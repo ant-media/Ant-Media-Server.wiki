@@ -67,10 +67,10 @@ Call the enable_ssl.sh with your domain name.
 
 The process should be completed successfully if you set everything correctly. 
 
-## Option 4: Create Let's Encrypt Certificate with DNS-01 Challenge through Route 53
+## Option 4: Create Let's Encrypt Certificate with DNS-01 Challenge w Route 53
 Let's Encrypt have some plugins to simplify the authorization. Route 53 plugin creates TXT records and deletes them after authorization is done. It's very useful while creating instances in AWS Wavelength Zones. Because HTTP-01 challenge does not work in AWS Wavelength Zone due to its nature. 
 
-  - Create a Policy in IAM service with the following content. [Check this out if you don't know how to create a Policy](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-create-and-attach-iam-policy.html) 
+  - Create a Policy(i.e. dns-challenge-policy) in IAM service with the following content. [Check this out if you don't know how to create a Policy](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-create-and-attach-iam-policy.html) 
   ```
   {
     "Version": "2012-10-17",
@@ -98,12 +98,8 @@ Let's Encrypt have some plugins to simplify the authorization. Route 53 plugin c
     ]
   }
   ```
-  - After you create IAM user, AWS will provide `AWS_ACCESS_KEY` and `AWS_SECRET_ACCESS_KEY`. Please create the `~/.aws/config` with your keys as follows
-  ```
-  [default]
-  aws_access_key_id=WRITE_YOUR_ACCESS_KEY
-  aws_secret_access_key=WRITE_YOUR_SECRET_ACCESS_KEY
-  ```
+  - Create a Role(i.e. dns-challenger) in IAM user for EC2 and attach the Policy above to that Role
+  - Assign this Role to the EC2 instance that you plan to install SSL
   - Create A record for your domain name in Route 53 that resolves to your IP address. 
   - Run the `enable_ssl.sh` as follows
   ```
