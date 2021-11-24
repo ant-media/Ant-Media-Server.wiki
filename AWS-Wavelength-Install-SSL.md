@@ -1,1 +1,1 @@
-Please Try Option 3 or [Option 4](https://github.com/ant-media/Ant-Media-Server/wiki/SSL-Setup#option-4-create-lets-encrypt-certificate-with-dns-01-challenge-w-route-53) to install SSL to a EC2 instance in AWS Wavelength 
+Please Try [Option 3](https://github.com/ant-media/Ant-Media-Server/wiki/SSL-Setup#option-3-create-lets-encrypt-certificate-with-dns-01-challenge) or [Option 4](https://github.com/ant-media/Ant-Media-Server/wiki/SSL-Setup#option-4-create-lets-encrypt-certificate-with-dns-01-challenge-w-route-53) to install SSL to a EC2 instance in AWS Wavelength 
