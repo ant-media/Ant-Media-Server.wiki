@@ -6,7 +6,7 @@ The template creates the VPC, Carrier IP, and Internet Gateway configuration aut
 
   ![Image](images/wavelength/wavelength-standalone-1.png)
 
-### 2. Fill the Cloudformation Form 
+## 2. Fill the Cloudformation Form 
   
   ![Image](images/wavelength/wavelength-standalone-2.png)
 If you do not configure SSL automatically, you should leave these fields (**DomainName, Route53HostedZoneId, PolicyName**) blank and set **`EnableSSL: False`** and you can use [this link](https://github.com/ant-media/Ant-Media-Server/wiki/SSL-Setup#create-lets-encrypt-certificate-with-dns-01-challenge-through-route-53) to install SSL later.
@@ -22,23 +22,23 @@ If you do not configure SSL automatically, you should leave these fields (**Doma
  - **STUNServerAddress:** STUN Server Address. You can use [your own Stun Server](https://raw.githubusercontent.com/ant-media/Scripts/master/cloudformation/wavelength/stunserver.yaml) or provided by Ant Media.
  - **WavelengthZones:** Available Wavelength Zones
 
-### 3. Click the “Next”
+## 3. Click the “Next”
 
 [![Image](images/wavelength/wavelength-standalone-3.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-3.png)
 
-### 4. Review the Deployment
+## 4. Review the Deployment
 
 [![Image](images/wavelength/wavelength-standalone-4-1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-4-1.png)
 
-### 5. Allow IAM permission to get the Latest Ant Media Server AMI from AWS Marketplace
+## 5. Allow IAM permission to get the Latest Ant Media Server AMI from AWS Marketplace
 
 [![Image](images/wavelength/wavelength-standalone-4-2.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-4-2.png)
 
-### 6. Wait to see "Create Complete" message for the cloudformation deployment
+## 6. Wait to see "Create Complete" message for the cloudformation deployment
 
 [![Image](images/wavelength/wavelength-standalone-5.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-5.png)
 
-### 7. Visit the Web panel, create and login to your account
+## 7. Visit the Web panel, create and login to your account
 
 [![Image](images/wavelength/wavelength-standalone-6.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-6.png)
 
