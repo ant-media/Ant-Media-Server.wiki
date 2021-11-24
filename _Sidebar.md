@@ -96,10 +96,10 @@
 * [WebRTC Viewers Info](WebRTC-Viewers-Info)
 * [Webhook Authentication for Publishing Streams](Webhook-Authentication-for-Publishing-Streams)
 * AWS Wavelength Deployment
-  - Install SSL (AWS-Wavelength-Install-SSL)
-  - Configure STUN Server (AWS-Wavelength-Configure-STUN-Server)
-  - Standalone Server Deployment with Cloudformation (AWS-Wavelength-Standalone-Deployment)
-  - Auto-Scalable Cluster Deployment with Cloudformation (AWS-Wavelength-Cluster-Deployment)
+  - [Install SSL](AWS-Wavelength-Install-SSL)
+  - [Configure STUN Server](AWS-Wavelength-Configure-STUN-Server)
+  - [Standalone Server Deployment with Cloudformation](AWS-Wavelength-Standalone-Deployment)
+  - [Auto-Scalable Cluster Deployment with Cloudformation](AWS-Wavelength-Cluster-Deployment)
   
 
 
