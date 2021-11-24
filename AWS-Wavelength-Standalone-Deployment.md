@@ -30,7 +30,7 @@ If you do not configure SSL automatically, you should leave these fields (**Doma
 
 [![Image](images/wavelength/wavelength-standalone-4-1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-4-1.png)
 
-5. We are using AWS Lambda, so IAM permissions are needed to get our latest image.
+5. Allow IAM permission to get the Latest Ant Media Server AMI from AWS Marketplace
 
 [![Image](images/wavelength/wavelength-standalone-4-2.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-4-2.png)
 
