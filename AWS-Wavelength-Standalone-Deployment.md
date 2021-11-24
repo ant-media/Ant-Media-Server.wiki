@@ -2,11 +2,9 @@ In this documentation, we would like to demonstrate how to set up an Ant Media S
 
 The template creates the VPC, Carrier IP, and Internet Gateway configuration automatically. The VPC network has the 10.0.0.0/16, 10.0.1.0/24 subnets in use.
 
-1. Download the template from the link below and open the Cloudformation service to import the template.
+1. [Download the template from here](https://raw.githubusercontent.com/ant-media/Scripts/master/cloudformation/wavelength/ams-wavelength-standalone.yaml) and open the AWS Cloudformation service on your AWS Account to import the template.
 
-**Template Link:** [https://raw.githubusercontent.com/ant-media/Scripts/master/cloudformation/wavelength/ams-wavelength-standalone.yaml](https://raw.githubusercontent.com/ant-media/Scripts/master/cloudformation/wavelength/ams-wavelength-standalone.yaml)
-
-[![Image](images/wavelength/wavelength-standalone-1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-1.png)
+  [![Image](images/wavelength/wavelength-standalone-1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-1.png)
 
 2. If you do not automatically configure SSL installation, you should leave these fields (**DomainName, Route53HostedZoneId, PolicyName**) blank and set **`EnableSSL: False`** and you can use [this link](https://github.com/ant-media/Ant-Media-Server/wiki/SSL-Setup#create-lets-encrypt-certificate-with-dns-01-challenge-through-route-53) to install SSL later.
 - **StackName:** it will describe your stacks, it will be like a skeleton
