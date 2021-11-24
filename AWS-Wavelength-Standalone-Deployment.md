@@ -4,7 +4,7 @@ The template creates the VPC, Carrier IP, and Internet Gateway configuration aut
 
 ## 1. [Download the template](https://raw.githubusercontent.com/ant-media/Scripts/master/cloudformation/wavelength/ams-wavelength-standalone.yaml) and import to the AWS Cloudformation
 
-  ![Image](images/wavelength/wavelength-standalone-1.png)
+  [![Image](images/wavelength/wavelength-standalone-1.png)](images/wavelength/wavelength-standalone-1.png)
 
 ## 2. Fill the Cloudformation Form 
   
