@@ -6,7 +6,11 @@ The template creates the VPC, Carrier IP, and Internet Gateway configuration aut
 
   ![Image](images/wavelength/wavelength-standalone-1.png)
 
-2. If you do not automatically configure SSL installation, you should leave these fields (**DomainName, Route53HostedZoneId, PolicyName**) blank and set **`EnableSSL: False`** and you can use [this link](https://github.com/ant-media/Ant-Media-Server/wiki/SSL-Setup#create-lets-encrypt-certificate-with-dns-01-challenge-through-route-53) to install SSL later.
+### 2. Fill the Cloudformation Form as shown 
+    ![Image](images/wavelength/wavelength-standalone-2.png)
+
+
+If you do not configure SSL automatically, you should leave these fields (**DomainName, Route53HostedZoneId, PolicyName**) blank and set **`EnableSSL: False`** and you can use [this link](https://github.com/ant-media/Ant-Media-Server/wiki/SSL-Setup#create-lets-encrypt-certificate-with-dns-01-challenge-through-route-53) to install SSL later.
     - **StackName:** it will describe your stacks, it will be like a skeleton
     - **AntMediaServerInstanceType:** Ant Media Server Instance Type
     - **DomainName:** Fill in this field if you selected EnableSSL true. The domain name that you will use in Ant Media Server.
@@ -16,7 +20,7 @@ The template creates the VPC, Carrier IP, and Internet Gateway configuration aut
     - **Route53HostedZoneId:** Fill in this field if you selected EnableSSL true. HostedZoneId of Domain Name on Route53
     - **STUNServerAddress:** STUN Server Address. You can use [your own Stun Server](https://raw.githubusercontent.com/ant-media/Scripts/master/cloudformation/wavelength/stunserver.yaml) or ours.
     - **WavelengthZones:** Available Wavelength Zones
-  [![Image](images/wavelength/wavelength-standalone-2.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-2.png)
+
 3. Please proceed by clicking “Next” button
 [![Image](images/wavelength/wavelength-standalone-3.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-standalone-3.png)
 4. In this section, you can view and check the summary of the parameters you have entered and you can edit it here as below.
