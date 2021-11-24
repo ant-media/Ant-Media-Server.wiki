@@ -1,6 +1,6 @@
 In this documentation, we would like to demonstrate how to set up an Ant Media Server Standalone on the Wavelength zone. In this template, you can add SSL automatically if you want, or you can install it manually.
 
-The template generates the VPC, Carrier IP, and Internet Gateway configuration automatically. The VPC network it uses has the 10.0.0.0/16, 10.0.1.0/24 subnet in use.
+The template creates the VPC, Carrier IP, and Internet Gateway configuration automatically. The VPC network has the 10.0.0.0/16, 10.0.1.0/24 subnets in use.
 
 1. Download the template from the link below and open the Cloudformation service to import the template.
 
