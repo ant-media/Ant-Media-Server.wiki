@@ -75,3 +75,35 @@ When the installation is finished, the instances will look like this.
 
 [![Image](images/wavelength/wavelength-cf7.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf7.png)
 
+## 11. Import SSL Certificate
+In this configuration, Nginx uses a self-signed certificate. In order not to get a certificate error, you need to change it to your own certificate or a Let’s Encrypt certificate path in the nginx.conf file.
+
+You need to find the following lines and edit them according to the path of your own certificate.
+
+`vim /etc/nginx/nginx.conf`
+```
+ssl_certificate /etc/nginx/ams.crt;
+ssl_certificate_key /etc/nginx/ams.key;
+```
+### Creating a certificate with Let's Encrypt
+You need to generate certificates with the DNS-01 challenge due to the restrictions in the Wavelength zone.
+
+You can create a certificate by following the steps below, and don't forget to generate the certificate on all Nginx instances.
+
+**Let's install the required packages.**
+```
+apt-get install python3-certbot-dns-route53 certbot -y
+```
+**Option1:** If your domain name is on Route53, you can assign policies to Nginx instances and generate automatic certificates with the following command.
+```
+certbot certonly --dns-route53 --agree-tos --register-unsafely-without-email -d yourdomain.com
+```
+
+**Option2:** If you are using a DNS provider other than Route53, you can create a certificate with the following command. The thing you need to pay attention to here is that you should add the CNAME records given to you by the command in your DNS provider.
+```
+certbot --agree-tos --register-unsafely-without-email --manual --preferred-challenges dns --manual-public-ip-logging-ok --force-renewal certonly -d yourdomain.com
+```
+
+After your certificate is created, you can edit the `nginx.conf` file like the one below.
+
+Then restart the service using the `systemctl restart nginx` command.
