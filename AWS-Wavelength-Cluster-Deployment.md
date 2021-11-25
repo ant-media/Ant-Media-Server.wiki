@@ -12,12 +12,12 @@ Click on EC2 > Elastic IPs under Services and then click on Allocate Elastic IP 
 ## 2. Choose Your Wavelength Zone
 On the next page, pick the correct Wavelength Zone as the Network Border Group. The Wavelength Zones include WLZ.
 
-[![Image](images/wavelength/wavelength-eip1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-eip2.png)
+[![Image](images/wavelength/wavelength-eip2.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-eip2.png)
 
 ## 3. Allocate the Elastic Carrier IP 
 Click on allocate to allocate your new Elastic Carrier IP address. **Please note the Allocation ID of the Elastic Carrier IP before continuing with the Cloudformation part of the installation.**
 
-[![Image](images/wavelength/wavelength-eip1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-eip3.png)
+[![Image](images/wavelength/wavelength-eip3.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-eip3.png)
 
 
 ## 4. Import the Cloudformation Template
