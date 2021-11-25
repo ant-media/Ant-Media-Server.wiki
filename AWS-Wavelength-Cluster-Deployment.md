@@ -50,15 +50,26 @@ Here are field explanations in the form
 
 [![Image](images/wavelength/wavelength-cf3.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf3.png)
 
-**6.** Please proceed by clicking “Next” button
+## 6. Click "Next"
+Please proceed by clicking “Next” button
+
 [![Image](images/wavelength/wavelength-cf4.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf4.png)
-**7.** In this section, you can view and check the summary of the parameters you have entered and you can edit it here as below.
+
+## 7. Review the Deployment
+In this section, you can view and check the summary of the parameters you have entered and you can edit it here as below.
+
 [![Image](images/wavelength/wavelength-cf5-1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf5-1.png)
-**8.** We are using AWS Lambda, so IAM permissions are needed to get our latest image.
+
+## 8. Allow IAM permissions
+We are using AWS Lambda to get the Latest Ant Media Server image from AWS Marketplace, so IAM permissions are needed to get our latest image.
+
 [![Image](images/wavelength/wavelength-cf5-2.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf5-2.png)
-**9.** If the template has been installed successfully, it says "Create Complete" in the red rectangle.
+
+## 9. Wait the Deployment to be Completed
+
+If the template has been installed successfully, it says "Create Complete" in the red rectangle.
 [![Image](images/wavelength/wavelength-cf6.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf6.png)
 
-**10.** When the installation is finished, the instances will look like this.
+## 10.** When the installation is finished, the instances will look like this.
 [![Image](images/wavelength/wavelength-cf7.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf7.png)
 
