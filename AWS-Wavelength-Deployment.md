@@ -4,7 +4,7 @@ The first point is the SSL and STUN Server configurations both in standalone and
 
 Secondly, there is no Elastic Load Balancer in Wavelength Zones for the Auto-scalable Cluster deployments. This problem is also addressed by providing a special NGINX load balancer that listens the auto-scalable group and updates its configuration. It's installed automatically through CloudFormation template below.
 
-You can use Ant Media Server v2.4.1 and later for AWS Deployments. 
+You can use Ant Media Server v2.4.1 and later for AWS Wavelength Deployments. 
 
   - [Install SSL](AWS-Wavelength-Install-SSL)
   - [Configure STUN Server](AWS-Wavelength-Configure-STUN-Server)
