@@ -70,6 +70,11 @@
 * [TURN Servers](TURN-Servers)
   * [Simple TURN Server Installation](Turn-Server-Installation)
   * [TURN Server Cluster](Coturn-Cluster)
+* [AWS Wavelength Deployment](AWS-Wavelength-Deployment)
+  - [Install SSL](AWS-Wavelength-Install-SSL)
+  - [Configure STUN Server](AWS-Wavelength-Configure-STUN-Server)
+  - [Standalone Server Deployment with Cloudformation](AWS-Wavelength-Standalone-Deployment)
+  - [Auto-Scalable Cluster Deployment with Cloudformation](AWS-Wavelength-Cluster-Deployment)
 
 ## Reference
 * [REST API Reference](https://antmedia.io/rest)
@@ -95,11 +100,7 @@
   * [Spaceport Volumetric Capture](Spaceport-Volumetric-Capture)
 * [WebRTC Viewers Info](WebRTC-Viewers-Info)
 * [Webhook Authentication for Publishing Streams](Webhook-Authentication-for-Publishing-Streams)
-* [AWS Wavelength Deployment](AWS-Wavelength-Deployment)
-  - [Install SSL](AWS-Wavelength-Install-SSL)
-  - [Configure STUN Server](AWS-Wavelength-Configure-STUN-Server)
-  - [Standalone Server Deployment with Cloudformation](AWS-Wavelength-Standalone-Deployment)
-  - [Auto-Scalable Cluster Deployment with Cloudformation](AWS-Wavelength-Cluster-Deployment)
+
   
 
 
