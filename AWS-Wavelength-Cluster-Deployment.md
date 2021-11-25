@@ -105,5 +105,8 @@ certbot --agree-tos --register-unsafely-without-email --manual --preferred-chall
 ```
 
 After your certificate is created, you can edit the `nginx.conf` file like the one below.
-
+```
+ssl_certificate /etc/letsencrypt/live/{YOUR_DOMAIN}/fullchain.pem;
+ssl_certificate_key /etc/letsencrypt/live/{YOUR_DOMAIN}/privkey.pem;
+```
 Then restart the service using the `systemctl restart nginx` command.
