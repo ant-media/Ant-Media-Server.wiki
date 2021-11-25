@@ -2,24 +2,26 @@ In this documentation, we would like to demonstrate how to set up an Auto-Scalab
 
 Before we start with the installation, let’s take a look at what exactly the template does. The template generates the VPC, Carrier IP and Internet Gateway configuration automatically. The VPC network it uses has the 10.0.0.0/16, 10.0.10.0/24, 10.0.11.0/24 subnets in use. It also configures 2 NGINX Instances for load balancing and these operate as Active/Passive. These instances are also assigned the addresses 10.0.10.201 and 10.0.11.201.
 
-## 1. Create an Elastic IP for the Load Balancer 
+## 1. Create an Elastic IP for Your Load Balancer 
 As Cloudformation doesn’t support Elastic IP in the Wavelength Zone yet, let’s create an Elastic IP as shown below. You should also create a DNS record for this elastic IP address. 
 
 Click on EC2 > Elastic IPs under Services and then click on Allocate Elastic IP address.
 
 [![Image](images/wavelength/wavelength-eip1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-eip1.png)
 
-**2.** On the next page, pick the correct Wavelength Zone as the Network Border Group. The Wavelength Zones include WLZ.
+## 2. Choose Your Wavelength Zone
+On the next page, pick the correct Wavelength Zone as the Network Border Group. The Wavelength Zones include WLZ.
 
 [![Image](images/wavelength/wavelength-eip1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-eip2.png)
 
-**3.** Click on allocate to allocate your new Elastic Carrier IP address.
+## 3. Allocate the Elastic Carrier IP 
+Click on allocate to allocate your new Elastic Carrier IP address. **Please note the Allocation ID of the Elastic Carrier IP before continuing with the Cloudformation part of the installation.**
 
 [![Image](images/wavelength/wavelength-eip1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-eip3.png)
 
-Please note the Allocation ID of the Elastic Carrier IP before continuing with the Cloudformation part of the installation.
 
-**4.** Download the template from the link below and open the Cloudformation service to import the template.
+## 4. Import the Cloudformation Template
+ Download the template from the link below and open the Cloudformation service to import the template.
 Link: **Link here**
 
 [![Image](images/wavelength/wavelength-cf1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf1.png)
