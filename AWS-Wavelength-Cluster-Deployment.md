@@ -70,6 +70,8 @@ We are using AWS Lambda to get the Latest Ant Media Server image from AWS Market
 If the template has been installed successfully, it says "Create Complete" in the red rectangle.
 [![Image](images/wavelength/wavelength-cf6.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf6.png)
 
-## 10.** When the installation is finished, the instances will look like this.
+## 10. Review the Instances
+When the installation is finished, the instances will look like this.
+
 [![Image](images/wavelength/wavelength-cf7.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-cf7.png)
 
