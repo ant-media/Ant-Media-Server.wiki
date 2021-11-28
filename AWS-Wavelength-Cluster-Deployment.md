@@ -47,6 +47,7 @@ Here are field explanations in the form
 - **MongoDBInstanceType:** MongoDB Instance Type
 - **NginxInstaceType:** Nginx Instance Type
 - **OriginInstanceType:** Origin Server Instance Type
+- **PolicyName:** The policy name that has full access to EC2
 - **StunServerAddress:** Stun Server URL or IP address
 - **WavelengthZones:** Available Wavelength Zones
 
