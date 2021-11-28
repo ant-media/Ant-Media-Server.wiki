@@ -90,10 +90,6 @@ You need to generate certificates with the DNS-01 challenge due to the restricti
 
 You can create a certificate by following the steps below, and don't forget to generate the certificate on all Nginx instances.
 
-**Let's install the required packages.**
-```
-apt-get install python3-certbot-dns-route53 certbot -y
-```
 **Option1:** If your domain name is on Route53, you can assign policies to Nginx instances and generate automatic certificates with the following command.
 ```
 certbot certonly --dns-route53 --agree-tos --register-unsafely-without-email -d yourdomain.com
