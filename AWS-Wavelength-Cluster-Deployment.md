@@ -7,7 +7,7 @@ Before we start with the installation, let’s take a look at what exactly the t
 ## 1. Create an Elastic IP for Your Load Balancer 
 As Cloudformation doesn’t support Elastic IP in the Wavelength Zone yet, let’s create an Elastic IP as shown below. You should also create a DNS record for this elastic IP address. 
 
-Click on EC2 > Elastic IPs under Services and then click on Allocate Elastic IP address.
+Click on `EC2 > Elastic IPs` under Services and then click on `Allocate Elastic IP address`.
 
 [![Image](images/wavelength/wavelength-eip1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/wavelength/wavelength-eip1.png)
 
