@@ -1,6 +1,8 @@
 In this documentation, we would like to demonstrate how to set up an Ant Media Server Standalone on the Wavelength zone. In this template, you can add SSL automatically if you want, or you can install it manually.
 
-The template creates the VPC, Carrier IP, and Internet Gateway configuration automatically. The VPC network has the 10.0.0.0/16, 10.0.1.0/24 subnets in use.
+The template creates the VPC, Carrier IP, and Internet Gateway configuration automatically. The VPC network has the `10.0.0.0/16, 10.0.1.0/24` subnets in use.
+
+**If you aren't subscribed to the Ant Media Server yet, subscribe by clicking [the link](https://github.com/ant-media/Ant-Media-Server/wiki/CloudFormation-Installation-For-Scaling-Ant-Media-Server) and following 1-2-3 steps.**
 
 ## 1. [Download the template](https://raw.githubusercontent.com/ant-media/Scripts/master/cloudformation/wavelength/ams-wavelength-standalone.yaml) and import to the AWS Cloudformation
 
