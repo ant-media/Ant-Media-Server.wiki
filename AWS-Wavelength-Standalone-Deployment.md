@@ -3,7 +3,9 @@ In this documentation, we would like to demonstrate how to set up an Ant Media S
 The template creates the VPC, Carrier IP, and Internet Gateway configuration automatically. The VPC network has the `10.0.0.0/16, 10.0.1.0/24` subnets in use.
 
 ## Prerequisite
+
 - Subscribe the [Ant Media Server on AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-464ritgzkzod6). If you don't know how to do that [just follow the 3 steps here](https://github.com/ant-media/Ant-Media-Server/wiki/CloudFormation-Installation-For-Scaling-Ant-Media-Server)
+
 
 ## 1. [Download the template](https://raw.githubusercontent.com/ant-media/Scripts/master/cloudformation/wavelength/ams-wavelength-standalone.yaml) and import to the AWS Cloudformation
 
