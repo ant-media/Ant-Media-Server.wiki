@@ -45,7 +45,9 @@
   * [SSL Setup for Ant Media Server](SSL-Setup)
   * [REST API Security](REST-API-Security-Documentation)
     * [JWT REST API Filter](JWT-REST-API-Filter)
-  * [Web Panel IP Filtering](Web-Panel-IP-Filtering)
+  * Web Panel 
+    * [IP Filtering](Web-Panel-IP-Filtering)
+    * [JWT REST API for Web Panel](JWT-REST-API-Filter-for-Web-Management-Panel-REST-Services)
 * [Integration with your Project](Integration-with-your-Project)
   * [REST Guide](REST-Guide)
     * [cURL Samples](REST-API-cURL-Samples)
