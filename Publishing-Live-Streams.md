@@ -1,26 +1,28 @@
-Ant Media Server can ingest/accept WebRTC and RTMP streams and can re-stream RTMP, HLS, RTSP streams by pulling from stream source. It can also convert RTMP Publishing and Re-streaming(RTSP,RTMP) to WebRTC with providing ultra low latency streaming.
+Ant Media Server can ingest/accept WebRTC and RTMP streams. It can also re-stream RTMP, HLS, RTSP streams by pulling them from another stream source. Additionally, it can convert RTMP and RTSP stream sources to WebRTC and provide ultra-low latency streaming.
 
 
 ## WebRTC Publishing
 
 There are three ways for WebRTC Publishing:
 
-1. Publish with Web browser (Mobile and Desktop)
-2. Publish with Mobile App (Android and iOS)
-3. Publish with Embedded SDK
+1. Publishing with a Web Browser (Mobile and Desktop)
+2. Publishing with a Mobile App (Android and iOS)
+3. Publishing with the Embedded SDK
 
 
 ## RTMP Publishing
 
 There are three ways for RTMP Publishing:
 
-1. Publish with a Desktop Software (OBS, XSplit, Wirecast)
-2. Publish with a Hardware Encoder (Teradek, Tricaster, Gosolo)
-3. Publish with a Mobile App - (Android, iOS)
+1. Publishing with a Broadcasting App (OBS, XSplit, Wirecast)
+2. Publishing with a Hardware Encoder (Teradek, Tricaster, Gosolo)
+3. Publishing with a Mobile App (Android, iOS)
 
-## Re-streaming (RTMP/HLS/RTSP)
+## Re-Streaming (RTMP/HLS/RTSP)
 
-Re-streaming means that Ant Media Server can pull a RTSP/RTMP stream from a RTSP/RTMP Server(IP Camera, Linear Stream Source) and can broadcast to many with WebRTC (Ultra Low Latency: 0.5 seconds) or HLS(Low Latency: 6 - 12 Seconds). There are mainly two ways for Re-streaming.
+Ant Media Server can pull an RTSP/RTMP stream from any source such as an IP Camera or a Linear Stream Source and can broadcast this stream to many viewers with WebRTC (Ultra Low Latency: ~0.5 seconds) or HLS (Low Latency: 6 - 12 Seconds). This workflow is called Re-Streaming. 
+
+There are two ways for Re-Streaming:
 
 1. ONVIF IP Camera
 2. Stream Source
