@@ -10,7 +10,7 @@ Ant Media Server can ingest your streams with WebRTC to make sure that you deliv
 ![Open WebRTCAppEE](images/1_Open_WebRTCAppEE_and_Let_Browser_Access_Cam_and_Mic.jpg)
     
    
-2. Input your stream id (or keep it as the default: "stream1") and press the` Start Publishing` button. After you press the button, blinking text ("Publishing") should appear.
+2. Input your stream id (or keep it as the default: "stream1") and press the `Start Publishing` button. After you press the button, blinking text `Publishing` should appear.
 
     ![Press Start Publishing button](images/2_Press_Publish_Button.jpg)
 
