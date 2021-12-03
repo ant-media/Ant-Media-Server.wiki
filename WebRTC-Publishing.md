@@ -14,9 +14,9 @@ Ant Media Server can ingest your streams with WebRTC to make sure that you deliv
 
     ![Press Start Publishing button](images/2_Press_Publish_Button.jpg)
 
-Congratulations, you're now publishing to Ant Media Server with your Web Browser using WebRTC. Learn more about playing this stream with WebRTC to complete the loop and stream with ~0.5-Second Latency. Here is a guide:
+Congratulations, you're now publishing to Ant Media Server with your Web Browser using WebRTC!
 
-
+Learn more about playing this stream with WebRTC to complete the loop and stream with ~0.5-Second Latency.
 > Quick Link: [Learn How to Play with WebRTC](WebRTC-Playing)
 
 
