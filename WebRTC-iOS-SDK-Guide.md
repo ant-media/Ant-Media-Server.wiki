@@ -124,15 +124,15 @@ We highly recommend using the sample project to get started your application. Ne
 
   <img src="./images/disable_bitcode.png" width=720 />
 
-  * Copy `WebRTC.framework` and `WebRTCiOSSDK.framework` folders to your projects directory.
-    * `WebRTC.Framework`: is directly available under `WebRTCiOSReferenceProject`
-    * `WebRTCiOSSDK.Framework`: is created by running `./export_fat_framework.sh` in `WebRTCiOSReferenceProject` directory. After that, it will be ready under `Release-universal` directory. Alternatively, you can import source code of `WebRTCiOSSDK` to your project directly.
+  * Copy `WebRTC.xcframework` and `WebRTCiOSSDK.xcframework` folders to your projects directory.
+    * `WebRTC.xcFramework`: is directly available under `WebRTCiOSReferenceProject`
+    * `WebRTCiOSSDK.xcFramework`: is created by running `./export_xc_framework.sh` in `WebRTCiOSReferenceProject` directory. After that, it will be ready under `Release-universal` directory. Alternatively, you can import source code of `WebRTCiOSSDK` to your project directly.
   
-  * Embed `WebRTC.framework` and `WebRTCiOSSDK.framework` to your projects. 
+  * Embed `WebRTC.xcframework` and `WebRTCiOSSDK.xcframework` to your projects. 
 
   <img src="./images/click_add_items_to_embed.png" width=720 />
 
-  * Choose 'Add Others' in the coming windows at the bottom left and select `Add Files`. Then add `WebRTC.framework` and `WebRTCiOSSDK.framework`. After it's dones, it should be shown like below. 
+  * Choose 'Add Others' in the coming windows at the bottom left and select `Add Files`. Then add `WebRTC.xcframework` and `WebRTCiOSSDK.xcframework`. After it's done, it should be shown like below. 
 
    <img src="./images/frameworks_added.png" width=720 />
 
