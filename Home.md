@@ -20,7 +20,7 @@ Here are the fundamental features of Ant Media Server:
 * H.264, H.265 and VP8 
 * WebRTC Data Channels Support.
 
-#### _This doc includes information both for Community and Enterprise Editions. If somethings are not working according to this doc, you may be using Community Edition and you try to use a feature of Enterprise. Check the Community vs. Enterprise below_
+#### _This doc includes information both for Community and Enterprise Editions. If something is not working according to this doc, you may be using Community Edition and you try to use a feature of Enterprise. Check the Community vs. Enterprise below_
 
 ## Community Edition & Enterprise Edition
 Ant Media Server has two versions. One of them is the Community Edition(Free) and the other one is Enterprise Edition. Community Edition is available to [download on Github.](https://github.com/ant-media/Ant-Media-Server)
@@ -63,12 +63,12 @@ Ant Media Server has basically two types of licenses.
 2. Ant Media Server Enterprise Edition has a paid license per instance/server. Paid license options are hourly, monthly, annually, triannual and perpetual. You can get licenses from [antmedia.io](https://antmedia.io) or you can use hourly/monthly/yearly licenses from Marketplaces in [AWS Marketplace](https://aws.amazon.com/marketplace/search/results?x=0&y=0&searchTerms=Ant+Media+Server&page=1&ref_=nav_search_box), [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps?search=Ant%20Media%20Server&page=1), [Digital Ocean](https://marketplace.digitalocean.com/apps/antmedia-server-enterprise-edition-3), [Alibaba](https://marketplace.alibabacloud.com/products/56712002/Ant_Media_Server_Enterprise_2_2_1-sgcmjj00025347.html), and [Linode](https://www.linode.com/marketplace/apps/ant-media/ant-media-community-edition/) 
 
 #### Enterprise Cluster License
-Enterprise Cluster License is similar features with the Enterprise License. Only difference is that Enterprise Cluster License supports many instances run simultaneously with the same license key. On the other hand, Enterprise License key only supports one instance at a time. 
+Enterprise Cluster License is similar features to the Enterprise License. The only difference is that Enterprise Cluster License supports many instances run simultaneously with the same license key. On the other hand, the Enterprise License key only supports one instance at a time. 
 
-If you're planning to have a large deployment for your Enterprise Cluster, please contact with Sales at contact@antmedia.io in order to  have some discounts. 
+If you're planning to have a large deployment for your Enterprise Cluster, please contact Sales at contact@antmedia.io in order to have some discounts. 
 
 #### Free Enterprise License for Education and Tech Communities
-Ant Media provides *free Enterprise Licenses** for the *students, academics and communities. To get advantage of this opportunity, just send an email (from your institution or community e-mail address) to contact@antmedia.io
+Ant Media provides *free Enterprise Licenses** for the *students, academics, and communities. To get the advantage of this opportunity, just send an email (from your institution or community e-mail address) to contact@antmedia.io
 
 ## Functional Architecture
 
@@ -80,10 +80,10 @@ Ubuntu 18.04 is officially supported and auxiliary scripts are provided for Ubun
 
 ## Extensions
 ### Object Recognition with TensorFlow
-Ant Media Server can use trained deep learning model to recognize objects in the live streams.
-This is a CPU intensive process so if you enable this feature, server's CPU consumption will increase. 
+Ant Media Server can use a trained deep learning model to recognize objects in the live streams.
+This is a CPU-intensive process so if you enable this feature, the server's CPU consumption will increase. 
 
-Meanwhile, users can use any deep models to execute for the live streams on the fly.  
+Meanwhile, users can use any deep models to execute the live streams on the fly.  
 
 
 ## Community
@@ -91,6 +91,14 @@ There is a user community available in google group. You can join the google gro
 https://groups.google.com/forum/#!forum/ant-media-server
 
 You can also ask your questions at StackOverflow with the `ant-media-server` tag.
+
+## Case Studies 
+
+You can find different case studies [here] (https://antmedia.io/case-studies/) to see where and how Ant Media Server can help your business to grow. 
+
+## Blog posts 
+
+There are hundreds of blog posts written by Ant Media team to provide guidance for the use of Ant Media Server and you can find them [here] (https://antmedia.io/blog/)
 
 ## Contact 
 
