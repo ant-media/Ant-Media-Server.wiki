@@ -35,7 +35,7 @@ An example curl command to start recording a particular stream;
 After enabling the mp4 recording, you can publish with webRTC, RTMP or you can pull the stream source, server will record incoming streams as Mp4 files as long as they have h.264 codec.
 
 ## WebM
-To record webm formatted files, we need to have VP8 codec enabled at the Ant Media Server application. WebM recording mainly supported by webRTC since VP8 is supported. However, by adding adaptive bitrate, you can RTMP live streams as WebM too. You can either set the h264 enabled setting from /usr/local/antmedia/webapps/<your_app_name>/WEB-INF/red5-web.properties file as;
+To record webm formatted files, we need to have VP8 codec enabled at the Ant Media Server application. WebM recording mainly supported by webRTC since VP8 is supported. However, by adding adaptive bitrate, you can record for example RTMP ingested streams, which does not support VP8, as WebM too. You can either set the h264 enabled setting from /usr/local/antmedia/webapps/<your_app_name>/WEB-INF/red5-web.properties file as;
 
 `settings.vp8Enabled=true`
 
@@ -44,3 +44,76 @@ Or from the dashboard, under Applications' settings;
 ![Screenshot from 2021-12-06 17-00-45](https://user-images.githubusercontent.com/32591015/144859285-9dedac37-f0a7-4f0d-94d5-de97f393d194.png)
 
 ### Enable WebM recording for every stream in application
+You can enable WebM recording from either the dashboard or settings under /usr/local/antmedia/webapps/<your_app_name>/WEB-INF/red5-web.properties file, to update from the settings file, please add;
+
+`settings.webMMuxingEnabled=true`
+
+From the dashboard, click on the checkbox for **VP8** and **Record Live Streams as WebM**;
+
+![Screenshot from 2021-12-06 17-09-46](https://user-images.githubusercontent.com/32591015/144860705-981906aa-1f14-41fb-a39b-f67e2c4ecda9.png)
+
+### Enable WebM recording for a specific stream
+With the same REST call as in Mp4, you can set individual recording for each stream by adding recordType=webm at the parameters: [Rest call for set recording](https://antmedia.io/rest/#/BroadcastRestService/enableRecording)
+
+Example;
+
+`curl -X PUT "http://localhost:5080/LiveApp/rest/v2/broadcasts/{stream1}/recording/{true}?recordType=webm"`
+
+After enabling WebM recording, you can record the live streams that has VP8 codec as WebM files. 
+
+# Additional Entities of Recording
+### Recording with different resolutions and bitrates
+One of the main features of Ant Media Server is Adaptive Bitrate, which makes a difference also when it comes to recording. If you enable any kind of recording with adaptive bitrate settings, server will record each resolution in a format like;
+
+`stream1_240p500kbps.webm`
+
+Enabling adaptive bitrate means, server is transcoding the video inside itself. Which can extend the ability to record incoming streams. For example
+
+### Recording a stream which has different codec
+
+Containers does not support every codec, let's say you are publishing with RTMP but you want to record in WebM format, Ant Media server can transcode video and audio codec to required format with adaptive bitrate. Let's say a 240p bitrate is added and RTMP publishing is ongoing. If you enable webM recording, 240p stream will be recorded like `stream1_240p500kbps.webm`
+
+### Uploading records to S3
+Please check [S3 documentation for Ant Media Server](https://github.com/ant-media/Ant-Media-Server/wiki/S3-Integration). 
+
+To configure which HLS, record ( MP4 or WebM ) or PNG output of Ant Media to upload, you can use the following setting;
+
+settings.uploadExtensionsToS3
+
+It is a number that its binary form digits represent upload or not. Least significant digit switches record files, second switches HLS, third for PNG.
+
+Example: settings.uploadExtensionsToS3=5 ( 101 in binary ) means upload mp4 and PNG but not HLS
+
+Possible values;
+
+Don't upload anything
+
+`settings.uploadExtensionsToS3=0`
+
+Only record file ( mp4 or webm ) upload
+
+`settings.uploadExtensionsToS3=1`
+
+Only HLS upload
+
+`settings.uploadExtensionsToS3=2`
+
+HLS + record upload
+
+`settings.uploadExtensionsToS3=3`
+
+Only PNG upload
+
+`settings.uploadExtensionsToS3=4`
+
+PNG and record upload
+
+`settings.uploadExtensionsToS3=5`
+
+PNG + HLS upload
+
+`settings.uploadExtensionsToS3=6`
+
+Upload everything ( default )upload
+
+`settings.uploadExtensionsToS3=7`
