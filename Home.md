@@ -94,11 +94,11 @@ You can also ask your questions at StackOverflow with the `ant-media-server` tag
 
 ## Case Studies 
 
-You can find different case studies [here] (https://antmedia.io/case-studies/) to see where and how Ant Media Server can help your business to grow. 
+You can find different case studies [here](https://antmedia.io/case-studies/)to see where and how Ant Media Server can help your business to grow. 
 
 ## Blog posts 
 
-There are hundreds of blog posts written by Ant Media team to provide guidance for the use of Ant Media Server and you can find them [here] (https://antmedia.io/blog/)
+There are hundreds of blog posts written by Ant Media team to provide guidance for the use of Ant Media Server and you can find them [here](https://antmedia.io/blog/)
 
 ## Contact 
 
