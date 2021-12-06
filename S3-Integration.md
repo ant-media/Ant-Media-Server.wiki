@@ -3,9 +3,9 @@ Today, I’m going to show you **How to record streams to S3 compatible systems(
 ### Table of Contents
 
 * [How to record streams on AWS S3?](#Record-streams-to-AWS-S3)
-* [How to record streams on OVH Object Storage?](#how-to-record-streams-on-ovh-object-storage)
-* [How to record streams on Digital Ocean Spaces?](#how-to-record-streams-on-digital-ocean-spaces)
-* [How to record streams on Wasabi Storage?](#how-to-record-streams-on-wasabi-storage)
+* [How to record streams on OVH Object Storage?](#Record-streams-to-OVH-Object-Storage)
+* [How to record streams on Digital Ocean Spaces?](#Record-streams-to-Digital-Ocean-Spaces)
+* [How to record streams on Wasabi Storage?](#Record-streams-to-Wasabi-Storage)
 
 ## Record streams to AWS S3
 
