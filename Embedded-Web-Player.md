@@ -9,6 +9,7 @@ You can use `play.html` page on your website with IFrame. `play.html` page is in
 * **`playOrder`** : The order which technologies is used in playing. Optional. Default value is `webrtc,hls`. Possible values are `hls,webrtc`,`webrtc`,`hls`,`vod`,`dash`
 * **`playType`** : The order which play type is used in playing. Optional. Default value is `mp4,webm`. Possible values are `webm,mp4`,`mp4`,`webm`.
 * **`targetLatency`** : To define target latency for the DASH player. Optional. Default value is `3`.
+* **`is360`** : To play the stream in 360. Default value is false. 
 
 **You can use `play.html` in IFrame as below:**
 
