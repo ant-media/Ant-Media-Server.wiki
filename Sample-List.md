@@ -1,4 +1,4 @@
-Ant Media Server comes with some sample applications to demonstrate different use-cases for ease of use. You can review and also execute these these samples to see Ant Media Server in action.
+Ant Media Server comes with some sample applications to demonstrate different use-cases for ease of use. You can review and also execute these samples to see Ant Media Server in action.
 
 Default applications in Enterprise Edition are `LiveApp` and `WebRTCAppEE` and in Community Edition are `LiveApp` and `WebRTCApp`. 
 
