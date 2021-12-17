@@ -5,13 +5,12 @@ In this document, you'll learn how to monitor Ant Media Servers with Apache Kafk
 * [Install Elasticsearch and Logstash](#Install-Elasticsearch-and-Logstash)
 * [Install Grafana](#Install-Grafana)
 
-# Information about CVE-2021-44228
-
-Since Apache Kafka uses Log4j 1.x, there is no impact[1]. If your Logstash and Elasticsearch version is lower than 7.16.1, you can upgrade to the latest version with the command `apt-get update && apt-get install -y logstash elasticsearch`. If you do not have the possibility to update, you need to add the parameter `-Dlog4j2.formatMsgNoLookups=true` to the JVM option.
-
-[1] [https://logging.apache.org/log4j/2.x/security.html](https://logging.apache.org/log4j/2.x/security.html)
-
-[2] [https://discuss.elastic.co/t/apache-log4j2-remote-code-execution-rce-vulnerability-cve-2021-44228-esa-2021-31/291476](https://discuss.elastic.co/t/apache-log4j2-remote-code-execution-rce-vulnerability-cve-2021-44228-esa-2021-31/291476)
+>### Information about CVE-2021-44228
+>Since Apache Kafka uses Log4j 1.x, there is no impact[1]. If your Logstash and Elasticsearch version is lower than 7.16.1, you can upgrade to the latest version with the command `apt-get update && apt-get install -y logstash elasticsearch`. If you do not have the possibility to update, you need to add the parameter `-Dlog4j2.formatMsgNoLookups=true` to the JVM option.
+>
+>[1] [https://logging.apache.org/log4j/2.x/security.html](https://logging.apache.org/log4j/2.x/security.html)
+>
+>[2] [https://discuss.elastic.co/t/apache-log4j2-remote-code-execution-rce-vulnerability-cve-2021-44228-esa-2021-31/291476](https://discuss.elastic.co/t/apache-log4j2-remote-code-execution-rce-vulnerability-cve-2021-44228-esa-2021-31/291476)
 
 # Automatic Installation Script
 
