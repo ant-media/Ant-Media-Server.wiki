@@ -42,12 +42,14 @@ This document shows how you can install Spaceport and it is laid out in a fashio
 ## Supported Environments
 Spaceport runs on Linux(Ubuntu). It supports only x64 architecture for Ubuntu 18.04 and 20.04.
 
-Recommended environment
+Recommended environments:
 Spaceport Publisher: Ubuntu 18.04
 Spaceport Subscriber: Ubuntu 20.04
 
 ## Initial Configuration
-Before moving forward, you have to have already installed `ROS`. ROS Melodic Morenia is supported until April 2023, when Ubuntu 18.04 will reach EOL as well. So, you can install ROS Noetic by then. If you want to perform a quick installation, you can follow this documentation. However, keep in mind that not all details are mentioned here. Please, for a detailed description visit [here](http://wiki.ros.org/melodic/Installation/Ubuntu).
+Before moving forward, you have to have already installed `ROS`. We are using ROS Melodic Morenia on Publisher machines but it is supported until April 2023, when Ubuntu 18.04 will reach EOL as well. So, you can install ROS Noetic by then. If you want to perform a quick installation, you can follow this documentation. However, keep in mind that not all details are mentioned here. Please, for a detailed description visit [here](http://wiki.ros.org/melodic/Installation/Ubuntu) and [here](http://wiki.ros.org/noetic/Installation/Ubuntu).
+
+**ROS Melodic Morenia**
 
 Step 1: The first step is adding the ROS repository to your ubuntu sources.list
 
@@ -61,7 +63,7 @@ Step 3: And finally, update your packages list
 
 `sudo apt update`
 
-Step 4: Install ROS Melodic desktop package on Ubuntu 18.04 (Please install ROS Neotic on Subscriber Machine)
+Step 4: Install ROS Melodic desktop package on Ubuntu 18.04 
 
 `sudo apt install ros-melodic-desktop-full`
 
@@ -93,7 +95,44 @@ Step 8:At this point, we must have everything in place. Let’s try some ROS com
 
 Your terminal must be stuck here, therefore, you can not execute anything else while you have the roscore process there. Roscore is running and ready to serve other ROS processes!
 
+**ROS Noetic**
 
+Step 1: 
+
+`sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'`
+
+Step 2: 
+`curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -`
+
+Step 3: 
+
+`sudo apt update`
+
+Step 4:
+
+`sudo apt install ros-noetic-desktop-full`
+
+Step 5: 
+
+`echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc`
+
+`source ~/.bashrc`
+
+We are almost there!
+
+Step 6: 
+
+`sudo apt install python-rosdep python-rosinstall python-rosinstall-generator python-wstool build-essential`
+
+Step 7: 
+
+`sudo apt install python-rosdep`
+
+`sudo rosdep init`
+
+`rosdep update`
+
+Step 8: Please try some ROS commands to make sure the installation has finished successfully again.
 
 # Next Step: [Network Setup](https://github.com/ant-media/Ant-Media-Server/wiki/Spaceport-Network-Setup)
 
