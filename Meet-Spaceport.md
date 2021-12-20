@@ -39,8 +39,15 @@ This document shows how you can install Spaceport and it is laid out in a fashio
 * Fix memory leak in Volumetric Web Player 
 * Poisson surface reconstruction 
 
+## Supported Environments
+Spaceport runs on Linux(Ubuntu). It supports only x64 architecture for Ubuntu 18.04 and 20.04.
+
+Recommended environment
+Spaceport Publisher: Ubuntu 18.04
+Spaceport Subscriber: Ubuntu 20.04
+
 ## Initial Configuration
-Before moving forward, you have to have already installed `ROS` and `Ubuntu 18.04`. ROS Melodic Morenia is supported until April 2023, when Ubuntu 18.04 will reach EOL as well. So, you can install ROS Noetic by then. If you want to perform a quick installation, you can follow this documentation. However, keep in mind that not all details are mentioned here. Please, for a detailed description visit [here](http://wiki.ros.org/melodic/Installation/Ubuntu).
+Before moving forward, you have to have already installed `ROS`. ROS Melodic Morenia is supported until April 2023, when Ubuntu 18.04 will reach EOL as well. So, you can install ROS Noetic by then. If you want to perform a quick installation, you can follow this documentation. However, keep in mind that not all details are mentioned here. Please, for a detailed description visit [here](http://wiki.ros.org/melodic/Installation/Ubuntu).
 
 Step 1: The first step is adding the ROS repository to your ubuntu sources.list
 
@@ -54,7 +61,7 @@ Step 3: And finally, update your packages list
 
 `sudo apt update`
 
-Step 4: Install ROS Melodic desktop package on Ubuntu 18.04
+Step 4: Install ROS Melodic desktop package on Ubuntu 18.04 (Please install ROS Neotic on Subscriber Machine)
 
 `sudo apt install ros-melodic-desktop-full`
 
