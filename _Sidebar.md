@@ -103,6 +103,7 @@
 * [WebRTC Viewers Info](WebRTC-Viewers-Info)
 * [Webhook Authentication for Publishing Streams](Webhook-Authentication-for-Publishing-Streams)
 * [Recording Streams](https://github.com/ant-media/Ant-Media-Server/wiki/Recording-Live-Streams)
+* [How to Update Ant Media Server with Cloudformation](https://github.com/ant-media/Ant-Media-Server/wiki/How-to-Update-Ant-Media-Server-with-Cloudformation-%3F)
 
   
 
