@@ -1,16 +1,22 @@
 ## Spaceport Network Setup
 
-![](https://i.ibb.co/VMzNTmy/Varl-k-2.png)
+![](https://i.imgur.com/55rx5ms.png)
 
-To run Spaceport on multiple machines, all the devices must be on the same local network. While working on multiple machines, you need only one roscore running. Choose one device for it- we will call it master. The next part of the tutorial is explained over 3 computers and 6 camera setup. For convenience, the devices are assigned sequential IP addresses. You can customize the devices and network settings for yourself In this scenario, `hal` is both master and client.` marvin1` and `marvin2` are clients.
+To run Spaceport on multiple machines, all the devices must be on the same local network. While working on multiple machines, you need only one roscore running. Choose one device for it- we will call it master(Subscriber-Ubuntu20.04). The next part of the tutorial is explained over 2 computers, 4 Jetson Nano, and 6 camera setup. For convenience, the devices are assigned sequential IP addresses. You can customize the devices and network settings for yourself In this scenario, `hal` is master.` marvin1`,` marvin2`,` marvin3`,` marvin4`,` and `marvin5` are clients.
 
 Network Options for configuration are:
 
-`hal    (192.168.1.51)   (master)`
+`hal    (192.168.0.100)  (subscriber - master)`
 
-`marvin1(192.168.1.50)   (client)`
+`antmedia(192.168.0.102) (publisher - client)`
 
-`marvin2(192.1.168.1.52) (client)`
+`antmedia(192.168.0.109) (publisher - client)`
+
+`antmedia(192.168.0.106) (publisher - client)`
+
+`antmedia(192.168.0.103) (publisher - client)`
+
+`antmedia(192.168.0.107) (publisher - client)`
 
 Step 1: We have to tell what the hostname means. To do it edit /etc/hostnames file with sudo privileges for all computers:
 
@@ -18,15 +24,21 @@ Step 1: We have to tell what the hostname means. To do it edit /etc/hostnames fi
 
 Add the following lines to the host file:
 
-`192.168.1.51 hal`
 
-`192.168.1.50 marvin1`
 
-`192.1.168.1.52 marvin2`
+`192.168.0.100  hal`
+
+`192.168.0.102 marvin1`
+
+`192.168.0.109 marvin2`
+
+`192.168.0.103 marvin3`
+
+`192.168.0.107 marvin4`
+
+`192.168.0.106 marvin4`
 
 Step 2: For all devices open the .bashrc file. Add the following line:
-
-`gedit ~/.bashrc`
 
 `export ROS_MASTER_URL=http://hal:11311`
 
