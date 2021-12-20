@@ -9,7 +9,7 @@ If you have installed Ant Media Server with Cloudformation and then want to upda
 **2.** Please proceed by clicking “**Stack actions > Create change set for current stack**” button
 [![Image](images/cloudformation-update/cf-update-1.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/cloudformation-update/cf-update-1.png)
 
-**3.** Bu kisimda “Replace current template ve Amazon S3 URL secilecek ve Amazon S3 URL olarak da asagidaki adres girilecek. Sonrasinda Next ‘e tiklayiniz.
+**3.** In this part, select the “**Replace current template**” and “**Amazon S3 URL**” options. Pass the URL below as Amazon S3 input and click “**Next**” button.
 
 [https://ams-cloudformation.s3.eu-central-1.amazonaws.com/antmedia-aws-autoscale-update-template.yaml](https://ams-cloudformation.s3.eu-central-1.amazonaws.com/antmedia-aws-autoscale-update-template.yaml)
 
