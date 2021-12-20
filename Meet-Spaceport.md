@@ -9,6 +9,12 @@ This document shows how you can install Spaceport and it is laid out in a fashio
 
 ## Releases
 
+## [  Spaceport 1.4 (December 17, 2021) ](https://sourceforge.net/projects/spaceportvolumetric/files/spaceport-1.3.tar.xz/download)
+
+* h264 Support
+* Point Cloud rendering on Publisher side
+* Point Cloud Texture improvements
+
 ## [  Spaceport 1.3 (August 21, 2021) ](https://sourceforge.net/projects/spaceportvolumetric/files/spaceport-1.3.tar.xz/download)
 
 * Support point cloud recording and replay in Web-Player
