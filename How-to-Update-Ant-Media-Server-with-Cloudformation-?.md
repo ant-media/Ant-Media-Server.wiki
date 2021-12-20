@@ -1,6 +1,8 @@
 If you have installed Ant Media Server with Cloudformation and then want to update it, simply follow the steps below.
 
->**Please note that your old Instances will be terminated after this update.**
+
+>## Please note that your old Instances will be terminated after this update.
+
 
 **1.** Log in to the AWS Dashboard and find CloudFormation in the search box. Then, click on the "stack" that you created earlier.
 
