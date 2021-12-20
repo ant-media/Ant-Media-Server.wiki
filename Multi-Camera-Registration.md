@@ -78,9 +78,10 @@ Step 5: Create a serial.txt. The format should be as follows
 
 null = for reference camera
 0 = looking to the same side as the reference camera
+
 1 = looking to the opposite side with the reference camera
 
-Step 6: Then run the `startRegistration.sh` on the chosen machine.
+Step 6: Then run the `startReg.sh` on the chosen machine.
 
 `cd /VolumetricVideoRegistration/src/registraiton`
 `bash startReg.sh`
