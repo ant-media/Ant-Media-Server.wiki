@@ -6,13 +6,11 @@ To get started you need to:
 * All of the computers you will use should be on the same network
 * Print the calibration pattern “[pattern.jpg](https://drive.google.com/file/d/1hRoHJAE_Oi1zbYEFxRn4jGoHWKOBBqmm/view?usp=sharing)” on a piece of paper (A4)
 
-Step 1: Get and then extract the Spaceport Multi-Camera Calibration Tool
-
-`wget -O Spaceport1-4.tar.xz https://sourceforge.net/projects/spaceportvolumetric/files/spaceport-1.4.tar.xz/download`
+Step 1: Get and then extract the [ Spaceport Multi-Camera Calibration Tool](https://drive.google.com/drive/folders/1_84DujpcwsAvv4xxXNlS5qIlCNIkDASp?usp=sharing)
 
 Then Choose a computer that will act as a server (this computer may also be a client at the same time), we recommend that it is the most powerful of the available machines.
 
-Step 3: Use the `sendjob` script under the script folder to start all publishers on the server. In a nutshell, the `sendjob` script will connect to your devices and run publishers on each device at the same time to avoid sync issues. 
+Step 2: Use the `sendjob` script to start all publishers on the server. In a nutshell, the `sendjob` script will connect to your devices and run publishers on each device at the same time to avoid sync issues. 
 
 Edit following script for your configuration: 
 ```sh
@@ -71,8 +69,8 @@ ssh antmedia@192.168.0.102  << EOF &
 EOF
 ```
 
-cd VolumetricVideoRegistration/scripts`
-`bash sendjob.sh`
+cd Spaceport-Multi-Camera-Registration-Tool`
+`bash sendjob.sh $(($(date +%s%N)/1000000))`
 
 Step 4: In order to run the clients you need the printed calibration pattern. Once printed, attach it to something rigid and place it in a position where it is visible to all sensors.
 
