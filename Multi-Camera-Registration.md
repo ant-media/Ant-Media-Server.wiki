@@ -86,13 +86,14 @@ Step 6: Then run the `startReg.sh` on the chosen machine.
 `cd /VolumetricVideoRegistration/src/registraiton`
 `bash startReg.sh`
 
+![](https://i.imgur.com/Qwanjt9.png)
+
 Step 7: Press S to get the image and then Press Q to skip the next step
 
-![](https://i0.wp.com/antmedia.io/wp-content/uploads/2021/01/Screenshot-from-2021-01-27-18-21-08-768x402.png)
-
 Step 8: Find contours with the trackbar for both images and then press space
+![](https://i.imgur.com/eHOanOK.png)
 
-![](https://i0.wp.com/antmedia.io/wp-content/uploads/2021/01/Screenshot-from-2021-01-27-18-22-50.png)
+![](https://i.imgur.com/sVyIoCR.png)
 
 Note: After you found contours you can press s and then capture a new frame for the same camera pairs. Thus you can expand registration quality.
 
