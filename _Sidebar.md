@@ -97,7 +97,7 @@
 * [Release Tests](https://github.com/ant-media/Ant-Media-Server/wiki/Release-Tests)
 * [Spaceport Volumetric Video](Meet-Spaceport)
   * [Spaceport Network Setup](Spaceport-Network-Setup)
-  * [Spaceport Multi-Camera Registration](Getting-Transformation-Matrices)
+  * [Spaceport Multi-Camera Registration](Multi-Camera-Registration)
   * [Spaceport Jetson Nano Support](Compatible-With-Jetson-Nano-DK)
   * [Spaceport Volumetric Capture](Spaceport-Volumetric-Capture)
 * [WebRTC Viewers Info](WebRTC-Viewers-Info)
