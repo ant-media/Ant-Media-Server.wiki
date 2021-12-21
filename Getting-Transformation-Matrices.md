@@ -86,6 +86,8 @@ Step 6: Then run the `startReg.sh` on the chosen machine.
 `cd /VolumetricVideoRegistration/src/registraiton`
 `bash startReg.sh`
 
+![](https://i.imgur.com/Qwanjt9.png)
+
 Step 7: Press S to get the image and then Press Q to skip the next step
 
 ![](https://i0.wp.com/antmedia.io/wp-content/uploads/2021/01/Screenshot-from-2021-01-27-18-21-08-768x402.png)
