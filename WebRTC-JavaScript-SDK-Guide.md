@@ -7,6 +7,8 @@
 Ant Media Server provides a WebSocket interface in publishing and playing WebRTC streams. In this document, 
 you will learn the basics of WebRTC JavaScript SDK and JavaScript Error Callbacks.
 
+## WebRTCAdaptor methods
+
 **`WebRTCAdaptor`** Object has following methods:
 
 * **`getUserMedia(mediaConstraints, audioConstraint)`**: It's called to get access to audio and video sources in the browser.
@@ -109,3 +111,44 @@ This documentation is for developers who need to callbacks and their description
  * **`notSetLocalDescription`**: It is sent when the local description is not sent successfully.
 
  * **`screen_share_permission_denied`**: It is sent when the user does not allow screen share
+
+## Using the WebRTCAdaptor in your projects as a Module
+
+In your project, run:
+```
+npm i @antmedia/webrtc_adaptor --save-dev
+```
+
+Then inside your javascript file initialize the WebRTCAdaptor
+```javascript
+// ...
+import { WebRTCAdaptor } from '@ant-media/webrtc_adaptor';
+
+const webRTCAdaptor = new WebRTCAdaptor({
+    websocket_url: "wss://your-domain.tld:5443/WebRTCAppEE/websocket",
+    mediaConstraints: {
+        video: true,
+        audio: true,
+    },
+    peerconnection_config: {
+        'iceServers': [{'urls': 'stun:stun1.l.google.com:19302'}]
+    },
+    sdp_constraints: {
+        OfferToReceiveAudio : false,
+        OfferToReceiveVideo : false,
+    },
+    localVideoId: "id-of-video-element", // <video id="id-of-video-element" autoplay muted></video>
+    bandwidth: int|string, // default is 900 kbps, string can be 'unlimited'
+    dataChannelEnabled: true|false, // enable or disable data channel
+    callback: (info, obj) => {}, // check info callbacks bellow
+    callbackError: function(error, message) {}, // check error callbacks bellow
+});
+
+// Then, in another part of your script, you can start streaming by calling the publish method
+webRTCAdaptor.publish(streamId, token, subscriberId, subscriberCode, streamName);
+
+//...
+
+```
+
+Above example taken from (index.html)[https://github.com/ant-media/StreamApp/blob/master/src/main/webapp/index.html#L511] of the StreamApp repository.
