@@ -3,7 +3,7 @@
 ***
 There are many ways to publish Live Stream with RTMP to Ant Media server. Here are the some of the ways
 
-* <a href="https://github.com/ant-media/Ant-Media-Server/wiki/Publish-with-a-Desktop-Software---Open-Broadcaster-Software">Publish with a Desktop Software - OBS</a> 
+* <a href="https://github.com/ant-media/Ant-Media-Server/wiki/Open-Broadcaster-Software-Publishing">Publish with a Desktop Software - OBS</a> 
 * <a href="https://github.com/ant-media/Ant-Media-Server/wiki/How-to-Publish-with-XSplit">Publish with a Desktop Software - XSplit</a> 
 * <a href="https://github.com/ant-media/Ant-Media-Server/wiki/How-to-Publish-with-Wirecast">Publish with a Desktop Software - Wirecast</a> 
 * <a href="https://github.com/ant-media/Ant-Media-Server/wiki/How-to-Publish-with-vMix">Publish with a Desktop Software - Vmix</a> 
