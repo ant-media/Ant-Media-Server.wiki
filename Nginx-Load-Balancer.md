@@ -42,7 +42,7 @@ apt install nginx -y
 ### Let's Encrypt for Nginx SSL Termination
 Run the following commands to install certbot
 ```
-apt install certbot python-certbot-nginx
+sudo apt install certbot python3-certbot-nginx -y
 ```
 Run the following commands to create certificate
 ```
