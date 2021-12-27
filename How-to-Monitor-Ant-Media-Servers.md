@@ -377,7 +377,7 @@ import an official Nginx signing key
 run the following commands to install nginx
 ```
 sudo apt update 
-sudo apt install nginx certbot python-certbot-nginx -y
+sudo apt install nginx certbot python3-certbot-nginx -y
 ```
 run the following commands to create certificate
 ```
