@@ -68,7 +68,7 @@ Ant Media Server will hook to your website using a POST request with "applicatio
    * <strong>action: </strong>"vodReady"
    * <strong>vodName:  </strong>vod file name
    * <strong>vodId:  </strong>vod id in the datastore
- * <strong>endpointFailed: </strong>Ant Media server calls this hook when the endpoint broadcast went into the failed status. It sends **POST (application/x-www-form-urlencoded)** request to URL with following variables
+ * <strong>endpointFailed: </strong>Ant Media server calls this hook when the RTMP endpoint broadcast went into the failed status. It sends **POST (application/x-www-form-urlencoded)** request to URL with following variables
    * <strong>id</strong>:  stream id of the broadcast
    * <strong>action</strong>: "endpointFailed"
    * <strong>streamName</strong>: stream name of the broadcast. It can be null.
