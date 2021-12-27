@@ -73,6 +73,7 @@ Ant Media Server will hook to your website using a POST request with "applicatio
    * <strong>action</strong>: "endpointFailed"
    * <strong>streamName</strong>: stream name of the broadcast. It can be null.
    * <strong>category</strong>:  stream category of the broadcast. It can be null. 
+   * <strong>metadata</strong>:  RTMP URL of the endpoint. 
  * <strong>publishTimeoutError: </strong>Ant Media server calls this hook when there is a publish time out error, it generally means that the server is not getting any frames. It sends **POST (application/x-www-form-urlencoded)** request to URL with following variables
    * <strong>id</strong>:  stream id of the broadcast
    * <strong>action</strong>: "endpointFailed"
