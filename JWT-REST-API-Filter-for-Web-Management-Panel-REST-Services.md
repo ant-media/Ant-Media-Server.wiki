@@ -64,7 +64,7 @@ Let's assume that we've entered this key (`cizvvh7f6ys0w3x0s1gzg6c2qzpk0gb9`) as
 1. Generate the JWT Token at (JWT Debugger)[https://jwt.io/#debugger-io]. 
    We've entered the Secret key and remove the data field because we don't send payload as shown below. So JWT Token that we can use is `eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.e30.tA6sZwz_MvD9Nocf3Xv_DXhJaeTNgfsHPlg3RHEoZRk`
 
-
+   ![JWT Debugger for Web Panel ](images/JWT_debugger_sample_for_web_panel_ant_media_server.png)
   
 
 2. Let's get the list of [Applications](https://antmedia.io/rest/#/ManagementRestService/getApplications) from the Server 
