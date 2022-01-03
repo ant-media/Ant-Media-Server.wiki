@@ -105,6 +105,7 @@
 * [Webhook Authentication for Publishing Streams](Webhook-Authentication-for-Publishing-Streams)
 * [Recording Streams](https://github.com/ant-media/Ant-Media-Server/wiki/Recording-Live-Streams)
 * [How to Update Ant Media Server with Cloudformation](https://github.com/ant-media/Ant-Media-Server/wiki/How-to-Update-Ant-Media-Server-with-Cloudformation-%3F)
+* [How to Install Ant Media Server on GKE](https://github.com/ant-media/Ant-Media-Server/wiki/How-to-install-Ant-Media-Server-on-GKE)
 
   
 
