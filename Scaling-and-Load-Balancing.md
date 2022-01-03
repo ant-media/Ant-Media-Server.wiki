@@ -24,6 +24,18 @@ echo "deb [ arch=amd64 ] https://repo.mongodb.org/apt/ubuntu `lsb_release -cs`/m
 sudo apt-get update
 sudo apt-get install -y mongodb-org
 ```
+* After MongoDB 4.4, if the number of open files ulimit is below 64000, you may encounter a startup error. For this, add the following lines under /etc/security/limits.conf
+```
+root soft     nproc          65535    
+root hard     nproc          65535   
+root soft     nofile         65535   
+root hard     nofile         65535
+
+mongodb soft     nproc          65535
+mongodb hard     nproc          65535
+mongodb soft     nofile         65535
+mongodb hard     nofile         65535
+```
 * Set `bind_ip` value as `0.0.0.0` in `/etc/mongod.conf` file to let MongoDB accept connections from other nodes. 
   
   _0.0.0.0 means `listen on every available network interface`. If you don't have a firewall, you will accept all connection from everywhere to your MongoDB server. We recommend adding security credentials to your MongoDB instance with following commands._
