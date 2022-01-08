@@ -207,6 +207,7 @@ Continue by clicking directly next to the "**Management**" and "**Health**" tabs
 
 ```
 #!/bin/bash
+sudo sed -i '/org.apache.catalina.valves.RemoteIpValve/d' /usr/local/antmedia/conf/jee-container.xml
 cd /usr/local/antmedia/
 ./change_server_mode.sh cluster 10.0.2.4
 ```
