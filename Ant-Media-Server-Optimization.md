@@ -12,6 +12,13 @@ sysctl -w net.core.wmem_default=26214400
 ```
 sysctl -w net.ipv4.ip_local_port_range = 1024 65000
 ```
+* If the maximum File Descriptors is low, you can increase it with the following command.
+```
+cat /proc/sys/fs/file-max
+```
+```
+sysctl -w fs.file-max = 1496257
+```
 **2.** You can change the maximum number of processes (nproc) and the maximum number of open file descriptors (nofile) limits by running the following command.
 ```
 cat << EOF >> /etc/security/limits.conf
