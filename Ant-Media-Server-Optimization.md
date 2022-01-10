@@ -1,10 +1,16 @@
-**1.** 
+**1.** Kernel Network Tuning Parameters
+
+To set UDP Buffer size to 25Mb, run the below lines.
 ```
-net.core.rmem_max=26214400
-net.core.wmem_max=26214400
-net.core.rmem_default=26214400
-net.core.wmem_default=26214400
-net.ipv4.ip_local_port_range = 1024 65000
+sysctl -w net.core.rmem_max=26214400
+sysctl -w net.core.wmem_max=26214400
+sysctl -w net.core.rmem_default=26214400
+sysctl -w net.core.wmem_default=26214400
+```
+
+if your Linux server needs lots of outgoing network connections, you can increase the local port range.
+```
+sysctl -w net.ipv4.ip_local_port_range = 1024 65000
 ```
 **2.** You can change the maximum number of processes (nproc) and the maximum number of open file descriptors (nofile) limits by running the following command.
 ```
