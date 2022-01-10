@@ -1,4 +1,5 @@
-
+**If you are not familiar with Linux and basic terminal commands, Please checkout our [guide for Beginners](https://github.com/ant-media/Ant-Media-Server/wiki/Beginners-Guide-To-Getting-Started-With-Ant-Media-server).**
+  
 ## Linux (Ubuntu)
 
 ### 1. Download Ant Media Server 
