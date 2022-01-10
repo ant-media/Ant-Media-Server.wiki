@@ -44,7 +44,16 @@ After you are sure that your GPU contains hardware-based encoder, the only thing
   sudo apt-key adv --fetch-keys http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/7fa2af80.pub
   ```
 
-### Ubuntu 16.04 and Ubuntu 18.04
+### Ubuntu 20.04 
+  Run the following commands
+  ```
+  wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/cuda-ubuntu2004.pin
+  sudo mv cuda-ubuntu2004.pin /etc/apt/preferences.d/cuda-repository-pin-600
+  sudo apt-key adv --fetch-keys https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/7fa2af80.pub
+  sudo add-apt-repository "deb https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/ /"
+  ```
+
+### Continue for Ubuntu 16.04, 18.04, 20.04 
 
 * Update repository cache
 
