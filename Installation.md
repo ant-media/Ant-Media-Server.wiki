@@ -99,7 +99,7 @@ In order to server run properly you need to open some network ports. Here are th
 * TCP:1935 (RTMP)
 * TCP:5080 (HTTP)
 * TCP:5443 (HTTPS)
-* UDP:5000-65000 (WebRTC)
+* UDP:50000-60000 (WebRTC. It's 50K-60K since 2.4.2. Before 2.4.2, default value 5K-65K. You can [change port range](https://stackoverflow.com/questions/62127593/how-to-limit-the-webrtc-udp-port-range-in-ant-media-server) in all releases)
 * TCP:5000-65000 (You need to open this range in only cluster mode for internal network. It should not be open to public.)
 
 ### Forward Default http(80), https(443) Ports to 5080 and 5443
