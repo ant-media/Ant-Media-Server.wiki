@@ -30,7 +30,7 @@
   * [Clustering in AWS](#)
     * [Clustering in AWS](Scaling-with-AWS)
     * [CloudFormation Installation For Scaling Ant Media Server](CloudFormation-Installation-For-Scaling-Ant-Media-Server)
-    * [RTMP Load Balancer](How-to-configure-RTMP-Load-Balancer)
+    * [RTMP Load Balancer](How-to-configure-RTMP-Load-Balancer-in-AWS)
   * [Clustering in Azure](How-to-Setup-Ant-Media-Server-Clustering-on-Azure)
   * [Multi-Level Cluster](Multi-Level-Cluster)
 * [Monitor Ant Media Servers with Apache Kafka and Grafana](How-to-Monitor-Ant-Media-Servers)
