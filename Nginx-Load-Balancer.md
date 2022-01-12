@@ -115,7 +115,7 @@ events {
 http {
       #Ant Media Origin
       upstream antmedia_origin {
-      ip_hash;
+      least_conn;
       server {AMS_ORIGIN1_IP}:5080;
       server {AMS_ORIGIN2_IP}:5080;
     }
@@ -123,7 +123,7 @@ http {
 # Change {AMS_EDGE1_IP} and {AMS_EDGE2_IP} with your origin Ant Media Server instance addresses  
     #Ant Media Edge
     upstream antmedia_edge {
-      ip_hash;
+      least_conn;
       server {AMS_EDGE1_IP}:5080;
       server {AMS_EDGE2_IP}:5080;
     }
