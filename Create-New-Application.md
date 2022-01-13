@@ -43,6 +43,20 @@ For example:
 
 `sudo ./create_app.sh -n streamHive -p /usr/local/antmedia`
 
+You can add some parameters in `create_app` script. Here are the options:
+
+```
+   -n:  Name of the application that you want to have. It's mandatory
+   -p: (Optional) Path is the install location of Ant Media Server which is /usr/local/antmedia by default.
+   -w: (Optional) The flag to deploy application as war file. Default value is false
+   -c: (Optional) The flag to deploy application in cluster mode. Default value is false
+   -m:  Mongo DB host. If it's a cluster, it's mandatory. Otherwise optional
+   -u:  Mongo DB user. If it's a cluster, it's mandatory. Otherwise optional
+   -s:  Mongo DB password. If it's a cluster, it's mandatory. Otherwise optional
+   -h: print this usage
+```
+Please check it for more detail: [Create App Script](https://github.com/ant-media/Ant-Media-Server/blob/master/src/main/server/create_app.sh#L5)
+
 ![](https://i1.wp.com/antmedia.io/wp-content/uploads/2019/11/ant-media-server-new-application.png)
 
 ### Step 3
