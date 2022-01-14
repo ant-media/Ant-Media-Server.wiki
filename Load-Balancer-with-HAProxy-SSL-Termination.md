@@ -138,6 +138,7 @@ sudo apt-get install haproxy=2.0.\*
   Specify the backend servers for HTTP Load Balancing. Please change `{WRITE_YOUR_FIRST_AMS_SERVER_IP_ADDRESS}` and `{WRITE_YOUR_SECOND_AMS_SERVER_IP_ADDRESS}` with your Ant Media Server addresses.
   ```
   backend backend_http
+    leastconn
     # below line forwards http requests to https, if you do not have SSL termination, remove it
     redirect scheme https if ! { ssl_fc }  
     # below line provides session stickiness
