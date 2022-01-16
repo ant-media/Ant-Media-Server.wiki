@@ -180,6 +180,11 @@ Lastly, choose eu-central-1a and eu-central-1b for availability zones. Then Clic
 
 ![](images/aws27.png)
 
+* After creating Target Groups, again go to EC2 > Target Groups and change the Load Balancing algorithm for Edge and Origin as below.
+
+![](images/aws27-1.png)
+![](images/aws27-2.png)
+
 * Then Go to AMS-Edge-Group in “Auto Scaling > Auto Scaling Groups” and Click the Edit item in the Actions button and add Edge-Target-Group as Target Group as in the image below
 
 ![](images/aws28.png)
