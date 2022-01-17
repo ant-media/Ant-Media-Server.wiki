@@ -29,7 +29,7 @@ The table below summarises the available Ant Media Server settings.
 * **`http.acceptor_thread_count`**: HTTP Acceptor Thread Count value. Default value is `10`
 * **`http.processor_cache`**: HTTP Processor Cache value. Default value is `20`
 
-**#RTMP Specifications**
+### RTMP Specifications
 
 * **`rtmp.host`**: Ant Media Server RTMP host value. No need to change. Default value is `0.0.0.0`
 * **`rtmp.port`**: Ant Media Server RTMP Port value. Default value is `1935`
@@ -73,7 +73,7 @@ The table below summarises the available Ant Media Server settings.
 * **`rtmp.reserved.streams.concurrency.level`**: RTMP Reserved Streams Concurrency Level value. Default value is `1`
 * **`rtmp.max_packet_size`**: RTMP Max Packet Size value. Default value is `3145728`
 
-**#RTMPS Specifications**
+### RTMPS Specifications
 
 * **`rtmps.host`**: Ant Media Server RTMPS Host value. If you don't use this feature, no need to change. Default value is `0.0.0.0`
 * **`rtmps.port`**: Ant Media Server RTMP Port value. Default value is `8443`
@@ -84,14 +84,14 @@ The table below summarises the available Ant Media Server settings.
 * **`rtmps.acceptor_thread_count`**: RTMPS Acceptor Thread Count value. Default value is `2`
 * **`rtmps.processor_cache`**: RTMPS Processor Cache value. Default value is `20`
 
-**#RTMPS Key and Trust store parameters**
+### RTMPS Key and Trust store parameters
 
 * **`rtmps.keystorepass`**: RTMPS Keystore Pass value. Default value is `password`
 * **`rtmps.keystorefile`**: RTMPS Keystore File location value. Default value is `conf/keystore.jks`
 * **`rtmps.truststorepass`**: RTMPS Truststore Pass value. Default value is `password`
 * **`rtmps.truststorefile`**: RTMPS Truststore File location value. Default value is `conf/truststore.jks`
 
-**#RTMPT Specifications**
+### RTMPT Specifications
 
 * **`rtmpt.host`**: Ant Media Server RTMP Host value. If you don't use this feature, no need to change. Default value is `0.0.0.0`
 * **`rtmpt.port`**: Ant Media Server RTMPT Port value. Default value is `8088`
@@ -109,14 +109,14 @@ The table below summarises the available Ant Media Server settings.
 * **`rtmpt.max_queue_offer_time`**: RTMPT Max Queue Offer Time in Millis that we will wait when offering data to the in or out queue. Default value is `125`
 * **`rtmpt.max_queue_offer_attempts`**: RTMPT Max Queue Offer Attempts value. Default value is `4`
 
-**#Debug Proxy Specifications (needs to be activated in red5-core.xml)**
+### Debug Proxy Specifications (needs to be activated in red5-core.xml)
 
 * **`proxy.source_host`**: Ant Media Server Proxy Source Host value. Default value is `127.0.0.1`
 * **`proxy.source_port`**: Ant Media Server Proxy Source Port value. Default value is `1936`
 * **`proxy.destination_host`**: Proxy Destination Host value. Default value is `127.0.0.1`
 * **`proxy.destination_port`**: Proxy Destination Port value. Default value is `1935`
 
-**#JMX Specifications**
+### JMX Specifications
 
 * **`jmx.rmi.host`**: Ant Media Server JMX RMI Host value. Default value is `localhost`
 * **`jmx.rmi.port`**: Ant Media Server JMX RMI Port value. Default value is `9999`
@@ -132,7 +132,7 @@ The table below summarises the available Ant Media Server settings.
 * **`jmx.threaded`**: Whether the `JMXConnectorServer` should be started in a separate thread. Default value is 
 `true`
 
-**#Server Specifications**
+### Server Specifications
 
 * **`so.max.events.per.update`**: Max events to send in a single update. Default value is `64`
 * **`so.scheduler.pool_size`**: Scheduler Pool size value. Default value is `4`
@@ -144,12 +144,12 @@ The table below summarises the available Ant Media Server settings.
 * **`subscriberstream.underrun.trigger`**: Stream Subscriber Underrun Trigger value. Default value is `100`
 * **`broadcaststream.auto.record`**: Broadcast Stream Auto Record value. Default value is `false`
 
-**#MP4 and HLS Auto Record Specifications**
+### MP4 and HLS Auto Record Specifications
 
 * **`broadcastream.auto.record.mp4`**: Broadcast Stream Auto Record MP4 value. Default value is `true`
 * **`broadcastream.auto.record.hls`**: Broadcast Stream Auto Record HLS value. Default value is `true`
 
-**`#Cluster DB Specifications`**
+### Cluster DB Specifications
 
 * **`clusterdb.host`**: If you don't use cluster, no need to change. Default value is `localhost`
 * **`clusterdb.user`**: If you don't use cluster, no need to change. No need to fill
