@@ -24,18 +24,18 @@ There are three ways to download/access Ant Media Server
 ### 3. Open Terminal and Go to the zip file Directory
 - After you have downloaded the Ant Media Server (AMS) zip file to your computer/server, you need to open the terminal and go to the directory where you have downloaded the Ant Media Server installation Zip file.
 
-To see currently in which repository you are in
+To see currently in which directory you are in
 ``` 
 pwd
 ```
-To see how many repositories you have on your computer (also for seeing the correct naming)
+To see view a list of the files and folders in a given directory on your computer (also for seeing the correct naming)
 ```
 ls
 ```
 
 e.g., if your computer downloaded the AMS zip file into the “Downloads” section, then you need to go to the Downloads directory.
 
-According to which repository you downloaded your ant media server .zip file (i.e., Downloads), please write: cd + space + the repository you downloaded your ant media file
+According to which directory you downloaded your ant media server .zip file (i.e., Downloads), please write: cd + space + the directory you downloaded your ant media file
 ```
 cd Downloads
 ```
