@@ -117,20 +117,25 @@ HTTP forwarding is implemented to forward incoming HTTP requests to any other pl
 Let us tell how HTTP Forwarding works step by step
 * Open the file `{AMS-DIR} / webapps / {APPLICATION} / WEB-INF / red5-web.properties` with your text editor (vim, nano)
 * Add comma separated file extensions like this `settings.httpforwarding.extension=mp4,png` to the file.
-* Add the base URL with `settings.httpforwarding.baseURL=https://{YOUR_DOMAIN_HERE}` for forwarding.
+* Add the base URL with `settings.httpforwarding.baseURL=https://{YOUR_DOMAIN}` for forwarding.
 
 Usage Example:
+* If you are using AWS S3 bucket, `{YOUR_DOMAIN}` will be like:
 
-`settings.httpforwarding.baseURL=https://{s3BucketName}.s3.{awsLocation}.amazonaws.com`
+`{s3BucketName}.s3.{awsLocation}.amazonaws.com`
+
+* If you are using Digital Ocean Spaces, `{YOUR_DOMAIN}` will be like:
+
+`{BucketName}.{BucketLocation}.digitaloceanspaces.com`
 
 **Note:** Don't add any leading, trailing white spaces.
 
 * Save the file and restart the Ant Media Server with `sudo service antmedia restart`
 
-If it's configured properly, your incoming MP4 requests such as `https://{SERVER_DOMAIN}:5443/{APPLICATION_NAME}/streams/vod.mp4` will be forwarded to `https://{YOUR_DOMAIN_HERE}/streams/vod.mp4`
+If it's configured properly, your incoming MP4 requests such as `https://{SERVER_DOMAIN}:5443/{APPLICATION_NAME}/streams/vod.mp4` will be forwarded to `https://{YOUR_DOMAIN}/streams/vod.mp4`
 
 
-## Embedding AWS S3 saved VOD Files
+## How to play AWS S3 VOD files with Embedded Web Player
 If you would like to embedd the VODs stored in AWS S3 bucket, you need to **configure CORS parameters on AWS S3 Bucket Permissions**
 
 CORS parameters of AWS S3 bucket should be modified so that the requests that are coming from another origins to play the VODs can be processed.
