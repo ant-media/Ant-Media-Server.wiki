@@ -6,30 +6,29 @@ Some REST commands which are not Application-specific, such as creating and dele
 
    Find and replace the Authentication Filter lines
    ```xml
-   <filter>
-    	<filter-name>AuthenticationFilter</filter-name>
-   	<filter-class>io.antmedia.console.rest.AuthenticationFilter</filter-class>
-  	</filter>
+    <filter>
+      <filter-name>AuthenticationFilter</filter-name>
+      <filter-class>io.antmedia.console.rest.AuthenticationFilter</filter-class>
+    </filter>
 
-  	<filter-mapping>
-  		<filter-name>AuthenticationFilter</filter-name>
-		<url-pattern>/rest/*</url-pattern>
-  	</filter-mapping>
-   </filter>
+    <filter-mapping>
+      <filter-name>AuthenticationFilter</filter-name>
+      <url-pattern>/rest/*</url-pattern>
+    </filter-mapping>
    ```
 
    with the lines below 
 
    ```xml
-   <filter>
-    	<filter-name>JWTServerFilter</filter-name>
-   	<filter-class>io.antmedia.console.rest.JWTServerFilter</filter-class>
-  	</filter>
+    <filter>
+      <filter-name>JWTServerFilter</filter-name>
+      <filter-class>io.antmedia.console.rest.JWTServerFilter</filter-class>
+    </filter>
 
-  	<filter-mapping>
-  		<filter-name>JWTServerFilter</filter-name>
-		<url-pattern>/rest/*</url-pattern>
-  	</filter-mapping>
+    <filter-mapping>
+      <filter-name>JWTServerFilter</filter-name>
+      <url-pattern>/rest/*</url-pattern>
+    </filter-mapping>
    ```
 
    Be aware that this disables username-password Authentication filter and the web panel will not be accessible from the web browser.
