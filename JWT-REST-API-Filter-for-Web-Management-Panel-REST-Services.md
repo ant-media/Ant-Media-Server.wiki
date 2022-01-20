@@ -30,7 +30,6 @@ Some REST commands which are not Application-specific, such as creating and dele
   		<filter-name>JWTServerFilter</filter-name>
 		<url-pattern>/rest/*</url-pattern>
   	</filter-mapping>
-   </filter>
    ```
 
    Be aware that this disables username-password Authentication filter and the web panel will not be accessible from the web browser.
