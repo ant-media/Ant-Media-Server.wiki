@@ -20,7 +20,7 @@ docker run -d --name antmedia --mount source=antmedia_volume,target=/usr/local/a
 ```
 # Docker Compose
 
-### 1. Download docker-compose file
+### 1. Download docker-compose and Dockerfile files
 ```
 wget https://raw.githubusercontent.com/ant-media/Scripts/master/docker/docker-compose.yml
 wget https://raw.githubusercontent.com/ant-media/Scripts/master/docker/Dockerfile_Process -O Dockerfile
