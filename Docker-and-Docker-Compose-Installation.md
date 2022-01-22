@@ -37,11 +37,11 @@ docker-compose up -d
 ```
 **Optional:** If you would like to mount an existing volume, simply change the lines below and uncomment it.
 ```
-    volumes:
-      - antmedia_vol:/usr/local/antmedia/
-volumes:
-  antmedia_vol:
-    external: true
-    name:
-      antmedia_volume
+#    volumes:
+#      - antmedia_vol:/usr/local/antmedia/
+#volumes:
+#  antmedia_vol:
+#    external: true
+#    name:
+#      antmedia_volume
 ```
