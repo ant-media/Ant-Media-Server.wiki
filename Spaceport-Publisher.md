@@ -1,5 +1,12 @@
 In this part, we are going to use Spaceport publisher nodes prepared for ROS using the Azure SDK.
 
+## Prerequisites
+
+```bash
+sudo apt-get install -y ninja-build
+sudo apt install libsoundio-dev
+apt-get install libudev-dev
+```
 Step 1: Get and then extract the Spaceport from [here](https://drive.google.com/drive/folders/1TnPlCJm18fVKVvgJqS9CoDT_BGay3WjS?usp=sharing)
 
 Step 2: You can use setup.sh script to build Azure SDK
