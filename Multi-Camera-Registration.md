@@ -27,6 +27,7 @@ if pgrep roscore >/dev/null 2>&1
      sleep 4
 fi
 
+#device_1
 ssh antmedia@192.168.0.107  << EOF & 
         source /opt/ros/melodic/setup.bash 
         export DISPLAY=:0 
@@ -35,6 +36,7 @@ ssh antmedia@192.168.0.107  << EOF &
         /home/antmedia/Softwares/Azure-Kinect-Sensor-SDK/build/devel/lib/K4A/k4AROSPublisher --postime $1 
 EOF
 
+#device_2
 ssh antmedia@192.168.0.103  << EOF & 
         source /opt/ros/melodic/setup.bash 
         export DISPLAY=:0 
@@ -43,6 +45,7 @@ ssh antmedia@192.168.0.103  << EOF &
         /home/alitokur/Softwares/Azure-Kinect-Sensor-SDK/build/devel/lib/K4A/k4AROSPublisher --postime $1 
 EOF
 
+#device_3
 ssh antmedia@192.168.0.106  << EOF & 
         source /opt/ros/melodic/setup.bash 
         export DISPLAY=:0 
@@ -51,6 +54,7 @@ ssh antmedia@192.168.0.106  << EOF &
         /home/antmedia/Softwares/Azure-Kinect-Sensor-SDK/build/devel/lib/K4A/k4AROSPublisher --postime $1 
 EOF
 
+#device_4
 ssh antmedia@192.168.0.109  << EOF &
         source /opt/ros/melodic/setup.bash
         export DISPLAY=:0
@@ -59,6 +63,7 @@ ssh antmedia@192.168.0.109  << EOF &
         /home/antmedia/Softwares/Azure-Kinect-Sensor-SDK/build/devel/lib/K4A/k4AROSPublisher --postime $1
 EOF
 
+#device_5
 ssh antmedia@192.168.0.102  << EOF &
 
         source /opt/ros/melodic/setup.bash
