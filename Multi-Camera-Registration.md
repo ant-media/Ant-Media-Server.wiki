@@ -33,7 +33,7 @@ ssh antmedia@192.168.0.107  << EOF &
         export DISPLAY=:0 
         export ROS_IP=192.168.0.107 
         export ROS_MASTER_URI=http://hal:11311 
-        /home/antmedia/Softwares/Azure-Kinect-Sensor-SDK/build/devel/lib/K4A/k4AROSPublisher --postime $1 
+        /home/path/of/k4AROSPublisher --postime $1 
 EOF
 
 #device_2
@@ -42,7 +42,7 @@ ssh antmedia@192.168.0.103  << EOF &
         export DISPLAY=:0 
         export ROS_IP=192.168.0.103 
         export ROS_MASTER_URI=http://hal:11311 
-        /home/alitokur/Softwares/Azure-Kinect-Sensor-SDK/build/devel/lib/K4A/k4AROSPublisher --postime $1 
+        /home/path/of/k4AROSPublisher --postime $1  
 EOF
 
 #device_3
@@ -51,7 +51,7 @@ ssh antmedia@192.168.0.106  << EOF &
         export DISPLAY=:0 
         export ROS_IP=192.168.0.106 
         export ROS_MASTER_URI=http://hal:11311 
-        /home/antmedia/Softwares/Azure-Kinect-Sensor-SDK/build/devel/lib/K4A/k4AROSPublisher --postime $1 
+        /home/path/of/k4AROSPublisher --postime $1 
 EOF
 
 #device_4
@@ -60,7 +60,7 @@ ssh antmedia@192.168.0.109  << EOF &
         export DISPLAY=:0
         export ROS_IP=192.168.0.109
         export ROS_MASTER_URI=http://hal:11311
-        /home/antmedia/Softwares/Azure-Kinect-Sensor-SDK/build/devel/lib/K4A/k4AROSPublisher --postime $1
+         /home/path/of/k4AROSPublisher --postime $1 
 EOF
 
 #device_5
@@ -70,7 +70,7 @@ ssh antmedia@192.168.0.102  << EOF &
         export DISPLAY=:0
         export ROS_IP=192.168.0.102
         export ROS_MASTER_URI=http://hal:11311
-	/home/antmedia/Softwares/Azure-Kinect-Sensor-SDK/build/devel/lib/K4A/k4AROSPublisher --postime $1
+	/home/path/of/k4AROSPublisher --postime $1
 EOF
 ```
 
@@ -93,9 +93,8 @@ Step 6: Then run the `startReg.sh` on the chosen machine.
 
 ![](https://i.imgur.com/Qwanjt9.png)
 
-Step 7: Press S to get the image and then Press Q to skip the next step
 
-Step 8: Find contours with the trackbar for both images and then press space
+
 ![](https://i.imgur.com/eHOanOK.png)
 
 ![](https://i.imgur.com/sVyIoCR.png)
