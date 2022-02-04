@@ -87,8 +87,8 @@ We can store the recordings(VoDs) to another Directory/location by creating a sy
 
 `ln -s /mnt/my_usb/streams/ /usr/local/antmedia/webapps/appname/`
 
-**To Point VoDs directory to another directory**
-1. Login to Ant Media Server WebPanel
+**To Link Another directory as VoDs directory on Web Panel**
+1. Login to Ant Media Server Web Panel
 2. Go to Applications (LiveApp/WebRTCAppEE) Settings
 3. Set VoD streaming folder (i.e., Add directory where MP4 files are located)
 
