@@ -74,7 +74,7 @@ Enabling adaptive bitrate means, server is transcoding the video inside itself. 
 Containers does not support every codec, let's say you are publishing with RTMP but you want to record in WebM format, Ant Media server can transcode video and audio codec to required format with adaptive bitrate. Let's say a 240p bitrate is added and RTMP publishing is ongoing. If you enable webM recording, 240p stream will be recorded like `stream1_240p500kbps.webm`
 
 
-## Storing Recordings to Another Drive
+## Storing Recordings to Another Directory
 AMS stores the recordings to `usr/local/antmedia/webapps/(LiveApp/WebRTCAppEE)/streams` directory by default.
 
 We can store the recordings(VoDs) to another Directory/location by creating a symbolic link.
