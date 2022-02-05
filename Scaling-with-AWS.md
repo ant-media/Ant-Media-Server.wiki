@@ -95,19 +95,20 @@ MongoDB installation is complete, just save your MongoDB instance’s local addr
 
 * Click “Auto Scaling > Launch Configurations” and Click “Create Launch Configurations”
 
-![](images/aws11.png)
+![Screenshot (15)](https://user-images.githubusercontent.com/82374739/152642513-780c642f-a689-4923-a160-dc88ae7a1afb.png)
 
-* Click “AWS Marketplace” on the left side menu. Search for “Ant Media Server” and Choose the “Ant Media Server Enterprise” and Click “Select”
+* You can see the name field just under the Create Launch Configuration header. Give a name something like  “OriginGroup”
 
-![](images/aws12.png)
+* In Launch configuration you need to search AMI of Ant media server using image Id as per your AWS region. You can see the image Ids [here](https://ami.antmedia.io/). For example, we are using ap-south-1 image Id in our cluster as shown in below image.
 
-* Choose instance type, in our sample we choose m5.2xlarge. You can choose any instance type according to your project. After that click “Next: Configure details”
+![Screenshot (16)](https://user-images.githubusercontent.com/82374739/152642943-440ab295-777a-4fa5-9fc3-d3dab4cb1146.png)
 
-![](images/aws13.png)
+* Choose instance type, in our sample we choose c5.xlarge. You can choose any instance type according to your project. After that click “Next: Configure details”
+
+![Screenshot (17)](https://user-images.githubusercontent.com/82374739/152643648-16a80676-25c5-4fe5-9517-0f46624a4b36.png)
 
 * In the coming window as shown in the image below,  We need to give name and set User data.
 
-   * You can see the name field just under the Create Launch Configuration header. Give a name something like  “OriginGroup”
    * Then Click “Advanced Details” title. You will see the “User data” text area. Right now, copy the text below, change the “{MongoIP}” field with the MongoDB IP Address in the script and paste it to the “User data”.
    * After that Click “Skip to review”
 ```
@@ -117,23 +118,33 @@ cd /usr/local/antmedia
 ```
 The form should be something like below
 
-![](images/aws14.png)
+![Screenshot (19)](https://user-images.githubusercontent.com/82374739/152643848-f5a0cfb9-5682-40fb-957d-3649e8315f11.png)
+
+* Now you have to create new security group for Auto scaling group in which below ports need to be whitelisted as shown in image
+
+![Screenshot (20)](https://user-images.githubusercontent.com/82374739/152645678-a3c2d80e-38aa-406f-8bd1-9112beb3012d.png)
 
 * Click “Create Launch Configuration”
 
-![](images/aws15.png)
+* After launch configuration is created successfully, Go to Auto Scaling Groups in EC2 section and create Auto Scaling Group
 
-* After launch configuration is created successfully, Click the “Create an Auto Scaling Group using this Launch Configuration”
+![Screenshot (22)](https://user-images.githubusercontent.com/82374739/152644118-b5f72bfe-8c4a-4ef3-b2b0-aafcf67a577d.png)
 
-![](images/aws16.png)
+* Give a name to scaling group. We give “AMS-Origin-Group”  as a name and then Switch to launch configuration as by default it is selected to Launch template. Select your launch configuration group that you have created earlier for origin group as shown in below image.
 
-* Give a name to scaling group. We give “AMS-Origin-Group”  as a name and choose “eu-central-1a” subnet. We choose only one instance to let all instances appear in the same subnet for having better connectivity.  And then click “Configure Scaling Policies”
+![Screenshot (24)](https://user-images.githubusercontent.com/82374739/152644315-f2c607a7-a1ec-4b33-82bf-ba1ff05e2d18.png)
 
-![](images/aws17.png)
+* Choose “ap-south-1a” subnet. We choose only one instance to let all instances appear in the same subnet for having better connectivity.
 
-* Choose your scaling policy. In our sample below, our origin group will scale up to 10 instances by providing Average CPU Utilization with %60. Then Click Next and Next.
+![Screenshot (25)](https://user-images.githubusercontent.com/82374739/152644434-9a3edc0e-456f-4eb7-a616-0820038e6aa8.png)
 
-![](images/aws18.png)
+* In Configure advance options you need to select exiting load balancer option that we will create later to attach auto scaling groups with it.
+
+![Screenshot (26)](https://user-images.githubusercontent.com/82374739/152644662-62b0756a-454b-465c-a2e4-f8d0a5e2789c.png)
+
+* Choose your scaling policy. In our sample below, our origin group will scale up to maximum 10 instances by providing Average CPU Utilization with %60. Then Click Next and Next.
+
+![Screenshot (27)](https://user-images.githubusercontent.com/82374739/152644742-73936897-0ff1-4e39-894a-c10f0319de4b.png)
 
 * Lastly, Review screen will come and click the “Create Auto Scaling group”
 
@@ -141,7 +152,7 @@ The form should be something like below
 
 ## Step 3: Install Scalable Edge Group
 
-Installing scalable edge group almost same as scalable origin group.  Please go to Step 2: Install Scalable Origin Group and do the same things one more time. Just don’t forget to change some namings(for instance give group name as Edge Group) and configure scaling policy and instance type according to your needs. If you have any question or problem with this, please let us know through contact@antmedia.io
+Installing scalable edge group almost same as scalable origin group.  Please go to Step 2: Install Scalable Origin Group and do the same things one more time. Just don’t forget to change some namings(for instance give group name as Edge Group) and configure scaling policy and instance type according to your needs. If you have any question or problem with this, please let us know through contact@antmedia.io or support@antmedia.io.
 
 ## Step 4: Install Load Balancer
 
