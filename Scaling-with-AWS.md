@@ -25,11 +25,11 @@ The procedure below shows how to start an instance in AWS EC2 service as well. I
 
 * Click “Launch” Instance.
 
-![](images/aws2.png)
+![Screenshot (3)](https://user-images.githubusercontent.com/82374739/152640815-81636a15-dc3e-44d5-8d90-4cff72cac14c.png)
 
-* Search for “Ubuntu” and Select “Ubuntu 16.04”.
+* Search for “Ubuntu” and Select “Ubuntu 20.04”.
 
-![](images/aws3.png)
+![Screenshot (4)](https://user-images.githubusercontent.com/82374739/152640816-06bcfe6e-35ed-4efe-9fda-bacb60826a82.png)
 
 * Choose Instance Type like m4.xlarge or m5.xlarge series. There are two points here.
   * First one is you may optionally choose a bigger instance according to your streaming load.
@@ -37,33 +37,31 @@ The procedure below shows how to start an instance in AWS EC2 service as well. I
 
 Then click “Review and Launch”.
 
-![](images/aws4.png)
+![Screenshot (5)](https://user-images.githubusercontent.com/82374739/152640818-2b08b818-fb6e-428a-a2d7-aeba6b32be51.png)
 
 * Click “Edit Security Groups” in the image.
-
-![](images/aws5.png)
 
 * Add “22” and “27017” TCP ports as follows in the image. Warning is critical for security. We’ll restrict source into a VPC later. Just click “Review and Launch” .
 
 Important Note: You need to open TCP port range(TCP:5000-65000) for the internal network. It should not be open to public. 
 
-![](images/aws6.png)
+![Screenshot (7)](https://user-images.githubusercontent.com/82374739/152640820-c9240fa7-9a40-40ed-9d6b-4c0ed3a0b2e1.png)
 
 * In the coming window, Click “Launch” button again. Then it will ask to specify key file. Choose “Create new key pair” and click “Download Key Pair” button. After key file is downloaded. Click “Launch Instances”
 
-![](images/aws7.png)
+![Screenshot (10)](https://user-images.githubusercontent.com/82374739/152640822-5719e6e4-fab7-49f2-9bf6-3986d51b9f6d.png)
 
 * Right now, your instances should be launching as shown in the image
 
-![](images/aws8.png)
+![Screenshot (11)](https://user-images.githubusercontent.com/82374739/152640823-c87ded9e-aec1-4abb-8f3b-e9442679c28a.png)
 
 * Go to EC2 Instances and Click “Connect” button.
 
-![](images/aws9.png)
+![Screenshot (12)](https://user-images.githubusercontent.com/82374739/152640824-10f87703-9398-412c-ab07-7b773629e283.png)
 
 * It shows a dialog as follow and connect to instance via ssh
 
-![](images/aws10.png)
+![Screenshot (14)](https://user-images.githubusercontent.com/82374739/152640825-06b86d38-f024-4ca9-b545-78d38ad87abe.png)
 
 * Right now, you should connect to your instance. To Connect your instance, open a terminal and run a command something like. Please change {YOUR_KEY_FILE} and {INSTANCE_PUBLIC_IP} with your own credentials. For our case, they are “ant.pem” and “ec2-35-159-50-16.eu-central-1.compute.amazonaws.com”
 
