@@ -21,7 +21,7 @@ The procedure below shows how to start an instance in AWS EC2 service as well. I
 
 * [Signup](https://aws.amazon.com/) to AWS if you don’t have an account yet.  Login to [AWS Management Console](https://console.aws.amazon.com/). Then click EC2 Service as shown in the image below.
 
-![](images/aws1.png)
+![Screenshot (2)](https://user-images.githubusercontent.com/82374739/152641240-633d9b3a-179d-4b9e-b0c5-2d1e12f9c7b7.png)
 
 * Click “Launch” Instance.
 
