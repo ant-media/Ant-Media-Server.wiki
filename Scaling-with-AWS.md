@@ -39,11 +39,9 @@ Then click “Review and Launch”.
 
 ![Screenshot (5)](https://user-images.githubusercontent.com/82374739/152640818-2b08b818-fb6e-428a-a2d7-aeba6b32be51.png)
 
-* Click “Edit Security Groups” in the image.
+* Click “Configure Security Group” in the image.
 
 * Add “22” and “27017” TCP ports as follows in the image. Warning is critical for security. We’ll restrict source into a VPC later. Just click “Review and Launch” .
-
-Important Note: You need to open TCP port range(TCP:5000-65000) for the internal network. It should not be open to public. 
 
 ![Screenshot (7)](https://user-images.githubusercontent.com/82374739/152640820-c9240fa7-9a40-40ed-9d6b-4c0ed3a0b2e1.png)
 
@@ -93,7 +91,7 @@ MongoDB installation is complete, just save your MongoDB instance’s local addr
 
 ## Step 2: Install Scalable Origin Group
 
-* Click “Auto Scaling > Launch Configurations” and Click “Create Launch Configurations”
+* Click “Auto Scaling > Launch Configurations” and Click “Create Launch Configuration”
 
 ![Screenshot (15)](https://user-images.githubusercontent.com/82374739/152642513-780c642f-a689-4923-a160-dc88ae7a1afb.png)
 
@@ -120,7 +118,9 @@ The form should be something like below
 
 ![Screenshot (19)](https://user-images.githubusercontent.com/82374739/152643848-f5a0cfb9-5682-40fb-957d-3649e8315f11.png)
 
-* Now you have to create new security group for Auto scaling group in which below ports need to be whitelisted as shown in image
+* Now you have to create new security group for Auto scaling group in which below ports need to be whitelisted as shown in image.
+
+**Important Note: You need to open TCP port range(TCP:5000-65000) for the internal network as well so that streams can be play from each node. It should not be open to public.**
 
 ![Screenshot (20)](https://user-images.githubusercontent.com/82374739/152645678-a3c2d80e-38aa-406f-8bd1-9112beb3012d.png)
 
@@ -130,7 +130,7 @@ The form should be something like below
 
 ![Screenshot (22)](https://user-images.githubusercontent.com/82374739/152644118-b5f72bfe-8c4a-4ef3-b2b0-aafcf67a577d.png)
 
-* Give a name to scaling group. We give “AMS-Origin-Group”  as a name and then Switch to launch configuration as by default it is selected to Launch template. Select your launch configuration group that you have created earlier for origin group as shown in below image.
+* Give a name to scaling group. We give “AMS-Origin-Group” as a name and then Switch to launch configuration as by default it is selected to Launch template. Select your launch configuration group that you have created earlier for origin group as shown in below image.
 
 ![Screenshot (24)](https://user-images.githubusercontent.com/82374739/152644315-f2c607a7-a1ec-4b33-82bf-ba1ff05e2d18.png)
 
@@ -138,7 +138,7 @@ The form should be something like below
 
 ![Screenshot (25)](https://user-images.githubusercontent.com/82374739/152644434-9a3edc0e-456f-4eb7-a616-0820038e6aa8.png)
 
-* In Configure advance options you need to select exiting load balancer option that we will create later to attach auto scaling groups with it.
+* In Configure advance options you need to select existing load balancer option that we will create later to attach auto scaling groups with it.
 
 ![Screenshot (26)](https://user-images.githubusercontent.com/82374739/152644662-62b0756a-454b-465c-a2e4-f8d0a5e2789c.png)
 
@@ -148,70 +148,37 @@ The form should be something like below
 
 * Lastly, Review screen will come and click the “Create Auto Scaling group”
 
-![](images/aws19.png)
-
 ## Step 3: Install Scalable Edge Group
 
 Installing scalable edge group almost same as scalable origin group.  Please go to Step 2: Install Scalable Origin Group and do the same things one more time. Just don’t forget to change some namings(for instance give group name as Edge Group) and configure scaling policy and instance type according to your needs. If you have any question or problem with this, please let us know through contact@antmedia.io or support@antmedia.io.
 
 ## Step 4: Install Load Balancer
 
-* Click the “Load Balancings > Load Balancers”  on EC2 Service and Click the “Create” button under Application Load Balancer
+* Click the “Load Balancing > Load Balancers”  on EC2 Service and Click the “Create” button under Application Load Balancer
 
-![](images/aws20.png)
+![Screenshot (29)](https://user-images.githubusercontent.com/82374739/152646071-b22ea083-c9d9-43ae-a98c-424f8a566a51.png)
 
-* Give a name to your Load Balancer. Choose both HTTP and HTTPS by clicking “Add listener”. The port settings should be like in the image below.
-Lastly, choose eu-central-1a and eu-central-1b for availability zones. Then Click “Next: Configure Security Groups”
+* Give a name to your Load Balancer and basic configuration should be like in image below and choose ap-south-1a and ap-south-1b for availability zones. 
 
-![](images/aws21.png)
+![Screenshot (30)](https://user-images.githubusercontent.com/82374739/152648356-a6f8a563-5edd-4242-8e83-4686e8aa6f43.png)
+ 
+* Now we need to choose load balancer security group which we will create by clicking create new security group option. 
 
-* Choose your domain certificate from the screen. Then click “Next: Configure Security Groups” . (If you don’t know how to create certificate for ACM, [please follow this guide](https://antmedia.io/ssl-from-aws-certificate-manager-for-domain-name/). )
+![Screenshot (32)](https://user-images.githubusercontent.com/82374739/152646691-d76e78b8-7009-4130-8b2f-450062a55998.png)
 
-![](images/aws22.png)
+* Before moving further in Load balancer configuration we need to create target groups for both Origin & Edge and forward with HTTP through 5080 port. In the Register Targets group, do nothing, just proceed because we bind target later. In below example we have created origin target group and same for Edge will be created.
 
-* Create Security Group as shown in the image and then Click Next
+![Screenshot (34)](https://user-images.githubusercontent.com/82374739/152647166-ae859419-7bc9-49ab-871f-392fc5fc7cf1.png)
 
-![](images/aws23.png)
+* After creating Target Groups, again go to EC2 > Target Groups > Edit attributes and change the Load Balancing algorithm for Edge and Origin as below.
 
-* Specify Routing as follows. Create a new target group and forward with HTTP through 5080 port
+![Screenshot (42)](https://user-images.githubusercontent.com/82374739/152652226-86f30378-977e-4b53-8192-21f9c27d8b50.png)
 
-![](images/aws24.png)
+* Now continue load balancer configuration, choose both HTTP and HTTPS by clicking “Add listener”. The port settings should be like in the image below and we need to bind target groups now to forward requests to origin & edge target groups.
 
-* In the Register Targets group, do nothing, just proceed because we bind target later. Proceed to Review section and Click the Create button
+![Screenshot (36)](https://user-images.githubusercontent.com/82374739/152647506-8eb95d60-e12b-4a1a-b9cc-3d5fd00c6fe0.png)
 
-![](images/aws25.png)
-
-* Right now. All groups should be created, we just need to bind load balancer to the origin and edge scaling groups. Firstly, Go to the “Auto Scaling Groups” and Select the AMS Origin Group and Choose Edit in Actions drop down menu. Then choose the Origin-Target-Group in Target Group as follows in the image. Click “Save” button.
-
-![](images/aws26.png)
-
-* The setting above lets Origin Group be in “Origin-Target-Group” so that Load Balancer can forward requests to the Origin Group. Right now it’s time for Edge Group.   We assume that you already created AMS-Edge-Group in Step 3. So that right now just Create a Target from “Load Balancing > Target Groups” as follows
-
-![](images/aws27.png)
-
-* After creating Target Groups, again go to EC2 > Target Groups and change the Load Balancing algorithm for Edge and Origin as below.
-
-![](images/aws27-1.png)
-Select `Least outstanding` requests and click `Save Changes` .
-![](images/aws27-2.png)
-
-* Then Go to AMS-Edge-Group in “Auto Scaling > Auto Scaling Groups” and Click the Edit item in the Actions button and add Edge-Target-Group as Target Group as in the image below
-
-![](images/aws28.png)
-
-* Here is the last items for Load Balancer.  Go to Load Balancer. Add new Listener for 5080 and 5443 that forward requests to Edge-Target-Group. Firstly Click “Add Listener”
-
-![](images/aws29.png)
-
-* Add Listener for HTTP(5080) and HTTPS(5443) as follows.
-
-![](images/aws30.png)
-
-* Click “Save” button. It returns the Load Balancer screen then Click “Add Listener” again and add HTTPS(5443) as in the image below
-
-![](images/aws31.png)
-
-* Click “Save” button again.
+* Now Choose your domain certificate in Secure listener settings for secure streaming (If you don’t know how to create certificate for ACM, [please follow this guide](https://antmedia.io/ssl-from-aws-certificate-manager-for-domain-name/) and create load balancer. Also don’t forget to add CNAME for your load balancer. For instance, every load balancer has a DNS name like  “xxxx.ap-south-1.elb.amazonaws.com” so that you need to add CNAME for your subdomain that points to your load balancer address.
 
 Right now Everything is ok. Just let me give a brief information about the difference between publish and play. In our load balancer configuration, we forward HTTP(80) and HTTPS(443) to Origin Group and we forward HTTP(5080) and HTTPS(5443) to Edge Group. It means that we should connect 80 or 443 ports to publish and connect 5080 or 5443 to play streams. Otherwise, play requests goes to origin group and publish request goes to edge group and it’s likely create some performance issues according to your configurations.
 
