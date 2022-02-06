@@ -2,18 +2,17 @@ In this document, we’re going to explain how to setup a Scalable Ant Media Ser
 
 Here below is the diagram about how Ant Media Server is architecturized within AWS.
 
-
 ![AWS Cluster Architecture](https://antmedia.io/wp-content/uploads/2021/04/AWS-cluster-1.png)
 
 Lets start with brief definitions
 
 * **MongoDB Database Server:** Ant Media Server uses MongoDB in clustering. Streams information are saved to MongoDB so that edge instances can learn any stream’s origin node.
 * **Load Balancer:**  LB is the entrance point for the publishers and players. Load Balancer accepts the requests from publishers or players and forwards the requests to the available node in the cluster.
-* **Origin Auto-Scalable Group:** Nodes(Instances) in the origin group accepts the publish requests and ingest the incoming WebRTC stream. When an origin instance accepts a WebRTC stream, it saves the related information to the MongoDB Database Server.
+* **Origin Auto-Scalable Group:** Nodes (Instances) in the origin group accepts the publish requests and ingest the incoming WebRTC stream. When an origin instance accepts a WebRTC stream, it saves the related information to the MongoDB Database Server.
 There may be one node or multiple node in origin group. It may even be manually or auto scalable. In our deployment, it’s auto-scalable in AWS.
-* **Edge Auto-Scalable Group:** Node(Instances) in the edge group accepts the play requests. Then it learns from MongoDB which origin node has the related stream. After that it gets the stream from related origin node and sends the stream to the player.
+* **Edge Auto-Scalable Group:** Node (Instances) in the edge group accepts the play requests. Then it learns from MongoDB which origin node has the related stream. After that it gets the stream from related origin node and sends the stream to the player.
 
-Then continue with installing MongoDB Server
+Then continue with installing MongoDB Server.
 
 ## Step 1: Install MongoDB Server
 
@@ -45,11 +44,11 @@ Then click “Review and Launch”.
 
 ![Screenshot (7)](https://user-images.githubusercontent.com/82374739/152640820-c9240fa7-9a40-40ed-9d6b-4c0ed3a0b2e1.png)
 
-* In the coming window, Click “Launch” button again. Then it will ask to specify key file. Choose “Create new key pair” and click “Download Key Pair” button. After key file is downloaded. Click “Launch Instances”
+* In the coming window it will ask to specify key file. Choose “Create new key pair” and click “Download Key Pair” button. After key file is downloaded click “Launch Instances”.
 
 ![Screenshot (10)](https://user-images.githubusercontent.com/82374739/152640822-5719e6e4-fab7-49f2-9bf6-3986d51b9f6d.png)
 
-* Right now, your instances should be launching as shown in the image
+* Right now, your instances should be launching as shown in the image.
 
 ![Screenshot (11)](https://user-images.githubusercontent.com/82374739/152640823-c87ded9e-aec1-4abb-8f3b-e9442679c28a.png)
 
@@ -57,17 +56,17 @@ Then click “Review and Launch”.
 
 ![Screenshot (12)](https://user-images.githubusercontent.com/82374739/152640824-10f87703-9398-412c-ab07-7b773629e283.png)
 
-* It shows a dialog as follow and connect to instance via ssh
+* It shows a dialog as follow and connect to instance via ssh.
 
 ![Screenshot (14)](https://user-images.githubusercontent.com/82374739/152640825-06b86d38-f024-4ca9-b545-78d38ad87abe.png)
 
-* Right now, you should connect to your instance. To Connect your instance, open a terminal and run a command something like. Please change {YOUR_KEY_FILE} and {INSTANCE_PUBLIC_IP} with your own credentials. For our case, they are “ant.pem” and “ec2-35-159-50-16.eu-central-1.compute.amazonaws.com”
-
-> ssh -i {YOUR_KEY_FILE} ubuntu@{INSTANCE_PUBLIC_IP}
+* Right now, you should connect to your instance. To Connect your instance, open a terminal and run a command something like below. Please change {YOUR_KEY_FILE} and {INSTANCE_PUBLIC_IP} with your own credentials. For our case, they are “ant.pem” and “3.108.40.66”.
+  
+   `ssh -i {YOUR_KEY_FILE} ubuntu@{INSTANCE_PUBLIC_IP}`
 
 ## Install MongoDB to Your Instance
 
-* After you get connected, run the following commands in order to install MongoDB to your instance
+* After you get connected, run the following commands in order to install MongoDB to your instance.
 ```
 wget -qO - https://www.mongodb.org/static/pgp/server-5.0.asc | sudo apt-key add -
 echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/5.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-5.0.list
@@ -91,17 +90,17 @@ MongoDB installation is complete, just save your MongoDB instance’s local addr
 
 ## Step 2: Install Scalable Origin Group
 
-* Click “Auto Scaling > Launch Configurations” and Click “Create Launch Configuration”
+* Click “Auto Scaling > Launch Configurations” and Click “Create Launch Configuration”.
 
 ![Screenshot (15)](https://user-images.githubusercontent.com/82374739/152642513-780c642f-a689-4923-a160-dc88ae7a1afb.png)
 
-* You can see the name field just under the Create Launch Configuration header. Give a name something like  “OriginGroup”
+* You can see the name field just under the Create Launch Configuration header. Give a name something like  “OriginGroup”.
 
 * In Launch configuration you need to search AMI of Ant media server using image Id as per your AWS region. You can see the image Ids [here](https://ami.antmedia.io/). For example, we are using ap-south-1 image Id in our cluster as shown in below image.
 
 ![Screenshot (16)](https://user-images.githubusercontent.com/82374739/152642943-440ab295-777a-4fa5-9fc3-d3dab4cb1146.png)
 
-* Choose instance type, in our sample we choose c5.xlarge. You can choose any instance type according to your project. After that click “Next: Configure details”
+* Choose instance type, in our sample we choose c5.xlarge. You can choose any instance type according to your project and after proceed to next step.
 
 ![Screenshot (17)](https://user-images.githubusercontent.com/82374739/152643648-16a80676-25c5-4fe5-9517-0f46624a4b36.png)
 
@@ -114,7 +113,7 @@ MongoDB installation is complete, just save your MongoDB instance’s local addr
 cd /usr/local/antmedia
 ./change_server_mode.sh cluster {MongoIP}
 ```
-The form should be something like below
+The form should be something like below.
 
 ![Screenshot (19)](https://user-images.githubusercontent.com/82374739/152643848-f5a0cfb9-5682-40fb-957d-3649e8315f11.png)
 
@@ -124,9 +123,9 @@ The form should be something like below
 
 ![Screenshot (20)](https://user-images.githubusercontent.com/82374739/152645678-a3c2d80e-38aa-406f-8bd1-9112beb3012d.png)
 
-* Click “Create Launch Configuration”
+* Click “Create Launch Configuration”.
 
-* After launch configuration is created successfully, Go to Auto Scaling Groups in EC2 section and create Auto Scaling Group
+* After launch configuration is created successfully, go to Auto Scaling Groups in EC2 section and create Auto Scaling Group.
 
 ![Screenshot (22)](https://user-images.githubusercontent.com/82374739/152644118-b5f72bfe-8c4a-4ef3-b2b0-aafcf67a577d.png)
 
@@ -134,7 +133,7 @@ The form should be something like below
 
 ![Screenshot (24)](https://user-images.githubusercontent.com/82374739/152644315-f2c607a7-a1ec-4b33-82bf-ba1ff05e2d18.png)
 
-* Choose “ap-south-1a” subnet. We choose only one instance to let all instances appear in the same subnet for having better connectivity.
+* Choose “ap-south-1a” subnet. We choose only one subnet to let all instances appear in the same subnet for having better connectivity.
 
 ![Screenshot (25)](https://user-images.githubusercontent.com/82374739/152644434-9a3edc0e-456f-4eb7-a616-0820038e6aa8.png)
 
@@ -146,15 +145,15 @@ The form should be something like below
 
 ![Screenshot (27)](https://user-images.githubusercontent.com/82374739/152644742-73936897-0ff1-4e39-894a-c10f0319de4b.png)
 
-* Lastly, Review screen will come and click the “Create Auto Scaling group”
+* Lastly, Review screen will come and click the “Create Auto Scaling group”.
 
 ## Step 3: Install Scalable Edge Group
 
-Installing scalable edge group almost same as scalable origin group.  Please go to Step 2: Install Scalable Origin Group and do the same things one more time. Just don’t forget to change some namings(for instance give group name as Edge Group) and configure scaling policy and instance type according to your needs. If you have any question or problem with this, please let us know through contact@antmedia.io or support@antmedia.io.
+Installing scalable edge group almost same as scalable origin group. Please go to Step 2 again and follow same steps one more time. Just don’t forget to change naming (for instance give group name as Edge Group) and configure scaling policy and instance type according to your needs. If you have any question or problem with this, please let us know through support@antmedia.io.
 
 ## Step 4: Install Load Balancer
 
-* Click the “Load Balancing > Load Balancers”  on EC2 Service and Click the “Create” button under Application Load Balancer
+* Click the “Load Balancing > Load Balancers”  on EC2 Service and Click the “Create” button under Application Load Balancer.
 
 ![Screenshot (29)](https://user-images.githubusercontent.com/82374739/152646071-b22ea083-c9d9-43ae-a98c-424f8a566a51.png)
 
@@ -174,7 +173,7 @@ Installing scalable edge group almost same as scalable origin group.  Please go 
 
 ![Screenshot (42)](https://user-images.githubusercontent.com/82374739/152652226-86f30378-977e-4b53-8192-21f9c27d8b50.png)
 
-* Now continue load balancer configuration, choose both HTTP and HTTPS by clicking “Add listener”. The port settings should be like in the image below and we need to bind target groups now to forward requests to origin & edge target groups.
+* Now continue load balancer configuration, choose both HTTP and HTTPS by clicking “Add listener”. The port settings should be like in the image below and we need to bind target groups now to forward requests to origin & edge target groups. Also in Auto scaling groups advance configuration please attach the created load balancer now. 
 
 ![Screenshot (36)](https://user-images.githubusercontent.com/82374739/152647506-8eb95d60-e12b-4a1a-b9cc-3d5fd00c6fe0.png)
 
@@ -216,7 +215,7 @@ Please visit [How to enable IP filter behind a load balancer?](https://github.co
 ## Test Flight
 
 For publishing please visit the `https://your-domain-name/WebRTCAppEE/` and click “Start Publishing” button. The default stream id is “stream1”
-For playing please visit the `https://your-domain-name:5443/WebRTCAppEE/player.html` and click “Start Playing” button. The default stream will be played
+For playing please visit the `https://your-domain-name:5443/WebRTCAppEE/player.html` and click “Start Playing” button. The default stream will be played.
 
 As you figure out, we connect default https port(443) for publishing and 5443 port for playing. Because we configure load balancer to forward default port(443) to origin group and 5443 to edge group.
 
