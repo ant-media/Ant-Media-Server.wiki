@@ -62,8 +62,9 @@ Then click “Review and Launch”.
 
 * Right now, you should connect to your instance. To Connect your instance, open a terminal and run a command something like below. Please change {YOUR_KEY_FILE} and {INSTANCE_PUBLIC_IP} with your own credentials. For our case, they are “ant.pem” and “3.108.40.66”.
   
-   `ssh -i {YOUR_KEY_FILE} ubuntu@{INSTANCE_PUBLIC_IP}`
-
+```
+ssh -i {YOUR_KEY_FILE} ubuntu@{INSTANCE_PUBLIC_IP}
+```
 ## Install MongoDB to Your Instance
 
 * After you get connected, run the following commands in order to install MongoDB to your instance.
