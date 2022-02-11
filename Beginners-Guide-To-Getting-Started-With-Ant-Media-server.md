@@ -112,6 +112,10 @@ For detailed information about SSL, follow [SSL Setup](https://github.com/ant-me
 
 ### How to Uninstall AMS
 ```
+sudo rm -rf /usr/local/antmedia/
+```
+
+```
 sudo kill -9…(... for the process’s code)
 ```
 ```
