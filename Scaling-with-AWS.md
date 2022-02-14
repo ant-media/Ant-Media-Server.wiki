@@ -178,6 +178,12 @@ Installing scalable edge group almost same as scalable origin group. Please go t
 
 ![Screenshot (36)](https://user-images.githubusercontent.com/82374739/152647506-8eb95d60-e12b-4a1a-b9cc-3d5fd00c6fe0.png)
 
+* For the next versions, you need to configure as follows.
+
+Click `Load Balancer > Your LoadBalancer > HTTPS: 443 > View/Edit Rules` and add 2 rules as below.
+
+![](images/aws-rules.png)
+
 * Now Choose your domain certificate in Secure listener settings for secure streaming (If you don’t know how to create certificate for ACM, [please follow this guide](https://antmedia.io/ssl-from-aws-certificate-manager-for-domain-name/) and create load balancer. Also don’t forget to add CNAME for your load balancer. For instance, every load balancer has a DNS name like  “xxxx.ap-south-1.elb.amazonaws.com” so that you need to add CNAME for your subdomain that points to your load balancer address.
 
 Right now Everything is ok. Just let me give a brief information about the difference between publish and play. In our load balancer configuration, we forward HTTP(80) and HTTPS(443) to Origin Group and we forward HTTP(5080) and HTTPS(5443) to Edge Group. It means that we should connect 80 or 443 ports to publish and connect 5080 or 5443 to play streams. Otherwise, play requests goes to origin group and publish request goes to edge group and it’s likely create some performance issues according to your configurations.
