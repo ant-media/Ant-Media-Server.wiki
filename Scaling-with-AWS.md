@@ -178,7 +178,7 @@ Installing scalable edge group almost same as scalable origin group. Please go t
 
 ![Screenshot (36)](https://user-images.githubusercontent.com/82374739/152647506-8eb95d60-e12b-4a1a-b9cc-3d5fd00c6fe0.png)
 
-* For the next versions, you need to configure as follows.
+* For the next versions, you need to configure as follows. After adding these rules, you can reach edge/origin using a single url for example https://yourdomain.com/WebRTCAppEE/index.html?target=origin to the origin cluster and https://yourdomain.com/WebRTCAppEE/index.html?target=edge to the edge. you will be able to reach. In other words, we are eliminating the 5443, 443 port separation.
 
 Click `Load Balancer > Your LoadBalancer > HTTPS: 443 > View/Edit Rules` and add 2 rules as below.
 
