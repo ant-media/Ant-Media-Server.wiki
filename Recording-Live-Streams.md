@@ -75,9 +75,15 @@ Containers does not support every codec, let's say you are publishing with RTMP 
 
 
 ## Storing Recordings to Another Directory
-AMS stores the recordings to `usr/local/antmedia/webapps/(LiveApp/WebRTCAppEE)/streams` directory by default.
+AMS stores the recordings to streams directory by default.
 
-We can store the recordings(VoDs) to another Directory/location by creating a symbolic link.
+The streams directory is located under `usr/local/antmedia/webapps/(LiveApp/WebRTCAppEE)/streams`
+
+e.g., If you are using LiveApp application, streams directory will `usr/local/antmedia/webapps/LiveApp/streams`
+
+If you would like to store the recordings(VoDs) to another Directory/location, it is recommended to create a symbolic link.
+
+To create symbolic link:
 
 **Live Streams**
 
