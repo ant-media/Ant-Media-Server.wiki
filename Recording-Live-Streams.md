@@ -91,7 +91,7 @@ To create symbolic link:
 
 `rm -rf /usr/local/antmedia/webapps/appname/streams/`
 
-`ln -s /mnt/my_usb/streams/ /usr/local/antmedia/webapps/appname/`
+`ln -s /mnt/vod_storage/streams/ /usr/local/antmedia/webapps/appname/`
 
 **To Link Another directory containing MP4 files as VoD directory on Web Panel**
 1. Login to Ant Media Server Web Panel
