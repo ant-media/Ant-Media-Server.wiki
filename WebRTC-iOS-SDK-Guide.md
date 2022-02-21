@@ -98,6 +98,7 @@ We highly recommend using the sample project to get started your application. Ne
   `Podfile` should be created after running `pod init`. Open the `Podfile`, paste the following and save it. 
    ```
    target 'WebRTCiOSApp' do
+     platform :ios, '10.0'
      # Comment the next line if you don't want to use dynamic frameworks
      use_frameworks!
 
