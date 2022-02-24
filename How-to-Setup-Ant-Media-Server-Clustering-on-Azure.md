@@ -62,7 +62,7 @@ Click Virtual Machines on the left bar and then click "**+Add**"
 Enter the following values and click "**Next: Disks**"
 ```
 Resource group "antmedia-cluster"
-Image "Ubuntu 18.04 LTS"
+Image "Ubuntu 20.04 LTS"
 ```
 [![Image](images/azure/mongodb-2.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/azure/mongodb-2.png)
 
@@ -91,6 +91,7 @@ echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb
 sudo apt-get update
 sudo apt-get install -y mongodb-org
 sed -i 's/bindIp:.*/bindIp: 0.0.0.0/g' /etc/mongod.conf
+systemctl enable mongod
 systemctl restart mongod
 ```
 [![Image](images/azure/mongodb-8.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/azure/mongodb-8.png)
