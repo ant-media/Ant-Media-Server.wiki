@@ -23,5 +23,23 @@ After login with your new User, you will see likely as below:
 
 ### How to use Multi-Tenancy with REST API?
 
+Rest Method
+
+Web panel has the following REST method to create user for applications
+
+```
+@POST
+@Path("/users")
+@Produces(MediaType.APPLICATION_JSON)
+@Consumes(MediaType.APPLICATION_JSON)
+```
+
+It means that you can call the following method to create an user with curl. Please take a look at the answer here to learn
+[how to access web panel REST methods programmatically](https://stackoverflow.com/questions/64444673/ant-media-dashboard-settings-through-rest-api/64458222#64458222)
+
+```
+curl -X POST -H "Content-Type: application/json" -d '{"email": "test", "password": "testtest", "scope": "LiveApp", "userType": "ADMIN"}'  "https://{YOUR_SERVER_ADDRESS}:5443/rest/v2/users"
+```
+
 
 
