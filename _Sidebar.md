@@ -89,6 +89,7 @@
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 
 ## Draft 
+* [Multi-Tenancy Support](Multi-Tenancy-Support)
 * [Clustering in Alibaba](Scaling-with-Alibaba)
 * [Playlist](Playlist)
 * [Kubernetes](Getting-Started-with-Ant-Media-Server-Kubernetes)
