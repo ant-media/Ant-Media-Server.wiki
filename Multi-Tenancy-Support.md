@@ -10,11 +10,11 @@ AMS dashboard users can only view applications and sections of the dashboard the
 
 ## Creating Users roles in Ant Media Server
 
-Just need to navigate Settings text on the left menu. After that click Users section and click New User button. Just fill the blanks according to your use case.
+Just need to navigate `Settings` text on the left menu. After that click `Users` section and click `New User` button. Just fill the blanks according to your use case.
 
 ![multi-tenancy-create-user](https://antmedia.io/wp-content/uploads/2022/02/multi-tenancy-create-user.png)
 
-After login with your new User, you will see likely as below:
+After login with your `new User`, you will see likely as below:
 
 ![specific-application-admin-user-dashboard](https://antmedia.io/wp-content/uploads/2022/02/specific-application-admin-user-dashboard.png)
 
