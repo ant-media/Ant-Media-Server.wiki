@@ -73,23 +73,7 @@ Open your browser and type `http://SERVER_IP_ADDRESS:5080` to go to the web pane
 
 ## Docker Installation
 
-### 1. Create `Dockerfile`
-Download the Dockerfile file.
-
-`
-wget https://raw.githubusercontent.com/ant-media/Scripts/master/docker/Dockerfile_Process -O Dockerfile
-`
-### 2. Build Docker Image 
-Download and save Ant Media Server ZIP file in the same directory with `Dockerfile`. Then run the docker build command from command line
-```
-docker build --network=host -t antmediaserver --build-arg AntMediaServer=<Replace_With_Ant_Media_Server_Zip_File> .
-```
-
-### 3. Run the Docker Container
-Now we have a docker container with Ant Media Server. Run the image.
-```
-docker run --network=host -it antmediaserver
-```
+Please visit for more information [Docker and Docker Compose](Docker-and-Docker-Compose-Installation).
 
 ## Cluster Installation
 Cluster installation is an advance topic. Please visit [Clustering & Scaling](Clustering-&-Scaling).
