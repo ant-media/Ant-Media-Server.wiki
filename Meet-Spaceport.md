@@ -9,12 +9,12 @@ This document shows how you can install Spaceport and it is laid out in a fashio
 
 ## Releases
 
-## [  Spaceport 1.4 (March 1, 2022) ](https://drive.google.com/drive/folders/1umNA0gFJMWWkr_o8IV0K6S0UC95HpcFx?usp=sharing)
+## [  Spaceport 1.5 (March 1, 2022) ](https://drive.google.com/drive/folders/1umNA0gFJMWWkr_o8IV0K6S0UC95HpcFx?usp=sharing)
 
-* Hardcoded encoding  
+* Hardcodec encoding  
 * User interface to control the publishers
 * Improvements on the registration process
-* FPS imrpovements
+* FPS improvements
 
 ## [  Spaceport 1.4 (December 17, 2021) ](https://drive.google.com/drive/folders/1umNA0gFJMWWkr_o8IV0K6S0UC95HpcFx?usp=sharing)
 
