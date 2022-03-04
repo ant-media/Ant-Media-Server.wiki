@@ -140,15 +140,8 @@ spec:
 
 ## 3. Run Ant Media Server K8s Service
 Running Ant Media Server K8s Service is the easiest part in pipeline.
-* Download the K8s Service file
-  ```
-  wget https://raw.githubusercontent.com/ant-media/Scripts/master/kubernetes/ams-k8s-service.yaml -O ams-k8s-service.yaml
-  ```
-* Create the Service
-  ```
-  sudo kubectl create -f ams-k8s-service.yaml
-  ```
-  Check the service if it's working.
+
+  * Check the service if it's working.
   ```
   sudo kubectl get services
   ```
