@@ -19,7 +19,7 @@ https://github.com/ant-media/Ant-Media-Server/wiki/Scaling-and-Load-Balancing#1-
 https://www.mongodb.com/cloud/atlas
 
 - You can deploy it in your kubernetes with the following command.
-kubectl create -f https://raw.githubusercontent.com/muratugureminoglu/kubernetes/master/mongodb.yaml
+kubectl create -f https://raw.githubusercontent.com/ant-media/Scripts/master/kubernetes/ams-k8s-mongodb.yaml
 
 Whichever way you deploy Mongo DB, you should note the IP, User Namme and Password if exists. We will use them soon.
 
@@ -54,29 +54,55 @@ If everything is OK, your image is available in your environment. If you're goin
   ```
 
 * Change the deployment file according to your needs. In order to do that, let us give some more information about the `ams-k8s-deployment.yaml`  The content of the file is like this
-  ```yml
-  apiVersion: apps/v1
-  kind: Deployment
-  metadata:
-    name: ant-media-server
-  spec:
-    selector:
-      matchLabels:
-        run: ant-media-server
-    replicas: 1
-    template:
-      metadata:
-        labels:
-          run: ant-media-server
-      spec:
-        hostNetwork: true
-        containers:
-        - name: ant-media-server
-          imagePullPolicy: IfNotPresent  # change this value accordingly. It can be Never, Always or IfNotPresent
-          image: ant-media-server-enterprise-k8s:test  #change this value according to your image.
-  # You basically need to update the mongodb server url(-h) below. You may also need to add -u and -p parameters for
-  # specifying mongodb username and passwords respectively 
-          args: ["-g", "true", "-s", "true", "-r", "true", "-m", "cluster", "-h", "127.0.0.1"]  
+  ```
+kind: Service
+apiVersion: v1
+metadata:
+  name: ant-media-server
+spec:
+  selector:
+    app: ant-media
+  ports:
+    - name: http
+      protocol: TCP
+      port: 5080 
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ant-media-server
+spec:
+  selector:
+    matchLabels:
+      app: ant-media
+  replicas: 1
+  template:
+    metadata:
+      labels:
+        app: ant-media
+    spec:
+      affinity:
+        podAntiAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+          - labelSelector:
+              matchExpressions:
+              - key: app
+                operator: In
+                values:
+                - ant-media
+            topologyKey: "kubernetes.io/hostname"
+      hostNetwork: true
+      dnsPolicy: ClusterFirstWithHostNet
+      containers:
+      - name: ant-media-server
+        imagePullPolicy: Always
+        image: your_ams_image_repository_url
+        args: ["-r", "true", "-m", "cluster", "-h", "mongo"]
+        resources:
+          requests:
+             cpu: 1000m
+ #     imagePullSecrets:
+ #     - name: docker 
   ```
 
   We should point out the somethings **important** in the file above.
