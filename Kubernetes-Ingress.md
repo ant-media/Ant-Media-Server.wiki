@@ -14,12 +14,12 @@ Make sure everything is working correctly with the following command.
 
 Run the following commands
 
-1. `kubectl create -f https://raw.githubusercontent.com/muratugureminoglu/kubernetes/master/mongodb.yaml`
+1. `kubectl create -f https://raw.githubusercontent.com/ant-media/Scripts/kubernetes/ams-k8s-mongodb.yaml`
 2. Edit the following yaml file according to MongoDB's ip address and run the create command.
-   `kubectl create -f https://raw.githubusercontent.com/muratugureminoglu/kubernetes/master/ant-media-server.yaml`
-3. `kubectl create -f https://raw.githubusercontent.com/muratugureminoglu/kubernetes/master/service.yaml`
-4. `kubectl create -f https://raw.githubusercontent.com/muratugureminoglu/kubernetes/master/hpa.yaml`
-5. `kubectl create -f https://raw.githubusercontent.com/muratugureminoglu/kubernetes/master/ingress.yaml`
+   `kubectl create -f https://raw.githubusercontent.com/ant-media/Scripts/kubernetes/ams-k8s-deployment.yaml`
+4. `kubectl create -f https://raw.githubusercontent.com/ant-media/Scripts/kubernetes/ams-k8s-hpa.yaml`
+5. `kubectl create -f https://raw.githubusercontent.com/ant-media/Scripts/kubernetes/ams-k8s-ingress.yaml`
+6. `kubectl create -f https://raw.githubusercontent.com/ant-media/Scripts/kubernetes/ams-k8s-rtmp.yaml`
 
 ## To install an SSL certificate:
 
