@@ -54,7 +54,7 @@ If everything is OK, your image is available in your environment. If you're goin
   ```
 
 * Change the deployment file according to your needs. In order to do that, let us give some more information about the `ams-k8s-deployment.yaml`  The content of the file is like this
-  ```
+```
 kind: Service
 apiVersion: v1
 metadata:
@@ -103,7 +103,7 @@ spec:
              cpu: 1000m
  #     imagePullSecrets:
  #     - name: docker 
-  ```
+```
 
   We should point out the somethings **important** in the file above.
   * `hostNetwork: true` line above means that Ant Media Server uses the host network. It is required because there is a wide range of UDP and TCP ports are being used for WebRTC streaming. This also means that you can only use one pod of Ant Media Server in a host instance. You don't worry about the where and how to deploy, K8s handles that. We're just letting you know this information to determine total number of nodes in your cluster.   
