@@ -90,6 +90,7 @@
 
 ## Draft 
 * [Multi-Tenancy Support](Multi-Tenancy-Support)
+* [Monitor Ant Media Server with Datadog](Monitor-Ant-Media-Server-with-Datadog)
 * [Clustering in Alibaba](Scaling-with-Alibaba)
 * [Playlist](Playlist)
 * [Kubernetes](Getting-Started-with-Ant-Media-Server-Kubernetes)
