@@ -1,4 +1,4 @@
-There are some steps for integrating Datadog to Ant Media Server. Here are the details:
+In this document, you'll learn how to monitor Ant Media Servers with Datadog. So we need to install Datadog. Here is a step-by-step guide to installing your monitoring system.
 
 ### Step 1 - Install Datadog
 
