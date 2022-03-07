@@ -299,14 +299,14 @@ sudo service antmedia start
 
 To backup Ant Media Server without upgrade process follow the below steps. It's sufficient to copy the `/usr/local/antmedia/` directory.
 
-1. systemctl stop antmedia
-2. cp -p -R /usr/local/antmedia/ /backup_folder/
-3. systemctl start antmedia
+**1.** systemctl stop antmedia
+**2.** cp -p -R /usr/local/antmedia/ /backup_folder/
+**3.** systemctl start antmedia
 
 ### How to restore Ant Media Server ?
 
-1. systemctl stop antmedia
-1. cp -p -R /backup_folder/antmedia /usr/local/
-2. chown -R antmedia.antmedia /usr/local/antmedia/
-4. systemctl start antmedia
+**1.** systemctl stop antmedia
+**2.** cp -p -R /backup_folder/antmedia /usr/local/
+**3.** chown -R antmedia.antmedia /usr/local/antmedia/
+**4.** systemctl start antmedia
 
