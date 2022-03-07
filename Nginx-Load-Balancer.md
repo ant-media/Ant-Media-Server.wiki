@@ -165,6 +165,12 @@ http {
     proxy_read_timeout 10s;
     proxy_send_timeout 10s;
     proxy_connect_timeout 10s;
+
+    map $request_uri $redirect_to {
+        "~target=edge"     antmedia_edge;
+        "~target=origin"   antmedia_origin;
+        default    origin;
+    }
      
     #redirect all http requests to https
     server {
@@ -189,6 +195,9 @@ http {
                 proxy_set_header Upgrade $http_upgrade;
                 proxy_set_header Connection "Upgrade";
             }
+            location / {
+               proxy_pass  http://$redirect_to
+            }
         }
     
     
@@ -210,6 +219,9 @@ http {
                 proxy_set_header Host $host;
                 proxy_set_header Upgrade $http_upgrade;
                 proxy_set_header Connection "Upgrade";
+            }
+            location / {
+               proxy_pass  http://$redirect_to
             }
         }
 
