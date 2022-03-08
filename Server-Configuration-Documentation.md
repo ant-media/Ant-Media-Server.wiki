@@ -13,7 +13,7 @@ The table below summarises the available Ant Media Server settings.
 * **`server.market_build`**: Marketplaces editions also need to be true. Default value is `false`
 * **`server.heartbeatEnabled`**: This is heartbeat of Ant Media Server. Default value is `true`
 * **`server.kafka_brokers`**: This is Kafka Broker's value in Ant Media Server. Kafka default port is `9092`. No need to fill.
-* **`server.cpu_limit`**: Ant Media Server CPU Limit is based on percentage. Default value is `85`
+* **`server.cpu_limit`**: Ant Media Server CPU Limit is based on percentage. Default value is `75`
 * **`server.min_free_ram`**: Ant Media Server free memory always must be higher than the below size. It's in MB type. Default value is `10`
 * **`logLevel`**: Ant Media Server values are TRACE, DEBUG, INFO, WARN, ERROR. Default value is `INFO`
 * **`useGlobalIp`**: The Global IP address to use when WebSocket cluster. Default value is `false`
