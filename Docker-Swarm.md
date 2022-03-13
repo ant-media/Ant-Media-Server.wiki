@@ -2,18 +2,19 @@ Docker Swarm is a container orchestration tool. It is a cluster management tool 
 
 ![Docker Swarm](images/docker-swarm/docker_swarm.png)
 
-Step1: Prerequestiment
+## Prerequestiment
 
 First, let’s create a total of 3 instances, one Manager and 2 worker nodes.
-
+```
 192.168.1.230 Manager
 192.168.1.231 Node1
 192.168.1.232 Node2
-
+```
 Docker Swarm is easy to install. You can divide it into two parts as Manager Node and Worker Node.
 
-1- Manager: The node that has the manager role manages the docker swarm.
-2- The nodes that have a worker role are generally responsible for running the services.
+**1-** Manager: The node that has the manager role manages the docker swarm.
+
+**2-** The nodes that have a worker role are generally responsible for running the services.
 
 Install the Docker CE on all of the nodes by following the steps below.
 
@@ -24,28 +25,29 @@ sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubun
 sudo apt update && sudo apt install docker-ce -y
 sudo systemctl enable docker
 ```
-Docker Swarm Cluster Installation
+## Docker Swarm Cluster Installation
 
 In order to create a Docker Swarm cluster, you have to start the swarm mode first.
 
 Run the command below to initialize Docker swarm node on the manager.
 
-1. `sudo docker swarm init --advertise-addr 192.168.1.230`
+**1.** `sudo docker swarm init --advertise-addr 192.168.1.230`
 
-2. Run the following command on node1 and node2
+**2.** Run the following command on node1 and node2
+
 `sudo docker swarm join --token SWMTKN-1-2jxta71638d1pyioznb9jo4hi4u5ppd8t7lc90linwi9acu54s-aef4mqdy23ktrkcxsp57uyoma 192.168.1.230:2377`
 
-The all nodes you added will show up in the docker node ls command’s output.
+The all nodes you added will show up in the `docker node ls` command’s output.
 
 ![Docker Swarm](images/docker-swarm/docker_swarm_node.png)
 
-Nginx Load Balancer Installation
+## Nginx Load Balancer Installation
 
-Create a directory called /opt/nginx on all nodes and save the following lines as default.conf
-
+Create a directory called `/opt/nginx` on all nodes and save the following lines as `default.conf`
+```
 mkdir /opt/nginx
-
 vim /opt/nginx/default.conf
+```
 
 ```
 server {
@@ -66,7 +68,7 @@ Let’s complete the deployment on master.
 docker service create --name nginx --mount type=bind,source=/opt/nginx/,target=/etc/nginx/conf.d --constraint node.hostname==master  --publish 80:80 nginx
 ```
 
-Ant Media Server Installation
+## Ant Media Server Installation
 
 On the master node, save the following lines as stack.yml. Don't forget to change the host addresses in the image and entrypoint according to your system.
 
