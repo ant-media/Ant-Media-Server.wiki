@@ -39,5 +39,69 @@ The all nodes you added will show up in the docker node ls command’s output.
 
 ![Docker Swarm](images/docker-swarm/docker_swarm_node.png)
 
+Nginx Load Balancer Installation
+
+Create a directory called /opt/nginx on all nodes and save the following lines as default.conf
+
+mkdir /opt/nginx
+
+vim /opt/nginx/default.conf
+
+```
+server {
+   listen 80;
+   location / {
+      proxy_pass http://backend;
+   }
+}
+upstream backend {
+   ip_hash;
+   server 192.168.1.231:5080; #node1 ip address
+   server 192.168.1.232:5080; #node2 ip address
+}
+```
+Let’s complete the deployment on master.
+
+```
+docker service create --name nginx --mount type=bind,source=/opt/nginx/,target=/etc/nginx/conf.d --constraint node.hostname==master  --publish 80:80 nginx
+```
+
+Ant Media Server Installation
+
+On the master node, save the following lines as stack.yml. Don't forget to change the host addresses in the image and entrypoint according to your system.
+
+```
+version: "3.9"
+services:
+  antmedia:
+    image: your_image_url
+    entrypoint: /usr/local/antmedia/start.sh -r true -m cluster -h your_mongo_db_address
+    deploy:
+      mode: global
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 1G
+      restart_policy:
+        condition: on-failure
+    networks:
+      - host
+
+networks:
+  host:
+    name: host
+    external: true
+```
+Now, deploy the stack by running the command below.
+
+`docker stack deploy -c stack.yml ant-media-server`
+
+You can control the running containers with the `docker ps` command.
+
+Now, you can access your cluster via the master URL.
+
+![Docker Swarm](images/docker-swarm/docker_swarm_dashboard.png)
+
+
 
 
