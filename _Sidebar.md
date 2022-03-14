@@ -109,7 +109,7 @@
 * [Recording Streams](https://github.com/ant-media/Ant-Media-Server/wiki/Recording-Live-Streams)
 * [How to Update Ant Media Server with Cloudformation](https://github.com/ant-media/Ant-Media-Server/wiki/How-to-Update-Ant-Media-Server-with-Cloudformation-%3F)
 * [How to Install Ant Media Server on GKE](https://github.com/ant-media/Ant-Media-Server/wiki/How-to-install-Ant-Media-Server-on-GKE)
-
+* [Ant Media Server for Docker Swarm](https://github.com/ant-media/Ant-Media-Server/wiki/Ant-Media-Server-for-Docker-Swarm)
   
 
 
