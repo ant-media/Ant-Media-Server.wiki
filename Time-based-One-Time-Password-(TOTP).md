@@ -16,11 +16,15 @@ After enabling TOP in the server the following operations should be performed to
 
    _Curl example for publisher type subscriber creation._
 
-   `curl -X POST -H "Accept: Application/json" -H "Content-Type: application/json" http://localhost:5080/WebRTCAppEE/rest/v2/broadcasts/stream1/subscribers -d '{"subscriberId":"publisherA", "b32Secret":"mysecret", "type":"publish"}'`
+```
+curl -X POST -H "Accept: Application/json" -H "Content-Type: application/json" http://localhost:5080/WebRTCAppEE/rest/v2/broadcasts/stream1/subscribers -d '{"subscriberId":"publisherA", "b32Secret":"mysecret", "type":"publish"}'
+```
 
    _Curl example for player type subscriber creation._
 
-   `curl -X POST -H "Accept: Application/json" -H "Content-Type: application/json" http://localhost:5080/WebRTCAppEE/rest/v2/broadcasts/stream1/subscribers -d '{"subscriberId":"playerB", "b32Secret":"mysecret", "type":"play"}'`
+```
+curl -X POST -H "Accept: Application/json" -H "Content-Type: application/json" http://localhost:5080/WebRTCAppEE/rest/v2/broadcasts/stream1/subscribers -d '{"subscriberId":"playerB", "b32Secret":"mysecret", "type":"play"}'
+```
 
 2. Subscriber(Publisher or Player) needs to have a TOTP token to publish or play the stream. This token should be created using subscriber secret key. [Here](https://totp.danhersam.com) is an example page that creates TOTP.
 
@@ -28,11 +32,14 @@ After enabling TOP in the server the following operations should be performed to
 
    _Example of a publish request:_
 
-   `http://localhost:5080/WebRTCAppEE/?subscriberId=publisherA&subscriberCode=440456`
-
+```
+http://localhost:5080/WebRTCAppEE/?subscriberId=publisherA&subscriberCode=440456
+```
    _Example of a play request:_
 
-   `http://localhost:5080/WebRTCAppEE/play.html?subscriberId=playerB&subscriberCode=​438610`
+```
+http://localhost:5080/WebRTCAppEE/play.html?subscriberId=playerB&subscriberCode=​438610
+```
 
 ![](images/totp_messages.png)  
 
@@ -41,5 +48,7 @@ You can find create, delete, list REST Methods references from [REST API Referen
 ## Subscriber Statistics
 You can also get the some statistics like connection events, average bitrate for each subscriber with the following REST method.
 
-`curl -i -H "Accept: Application/json" -X GET "http://localhost:5080/WebRTCAppEE/rest/v2/broadcasts/stream1/subscriber-stats/list/0/5"`
+```
+curl -i -H "Accept: Application/json" -X GET "http://localhost:5080/WebRTCAppEE/rest/v2/broadcasts/stream1/subscriber-stats/list/0/5"
+```
 
