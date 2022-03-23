@@ -1,3 +1,7 @@
+***
+**_NOTE:_** This doc is added in FAQ section.
+***
+
 How to enable IP filter for Ant Media Servers behind load balancer in AWS?
 
 1. Edit the following file with a text editor.
