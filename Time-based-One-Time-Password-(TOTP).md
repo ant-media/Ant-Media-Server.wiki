@@ -4,6 +4,7 @@ We define a publisher or player as a subscriber. If time based token enabled, a 
 
 ## Enabling and Setting
 You can enable TOTP in application settings using Management Panel.
+
 You can also set/change TOTP period in seconds in red5-web.proeprties file under /usr/local/antmedia/webapps/WebRTCAppEE/WEB-INF/ folder. By default this value is 60 seconds.
 `settings.timeTokenPeriod=60`
 
