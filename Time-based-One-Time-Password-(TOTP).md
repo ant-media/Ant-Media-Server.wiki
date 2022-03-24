@@ -33,12 +33,12 @@ curl -X POST -H "Accept: Application/json" -H "Content-Type: application/json" h
    _Example of a publish request:_
 
 ```
-http://localhost:5080/WebRTCAppEE/?subscriberId=publisherA&subscriberCode=440456
+http://localhost:5080/WebRTCAppEE?name=streamId&subscriberId=publisherA&subscriberCode=440456
 ```
    _Example of a play request:_
 
 ```
-http://localhost:5080/WebRTCAppEE/play.html?subscriberId=playerB&subscriberCode=​438610
+http://localhost:5080/WebRTCAppEE/play.html?name=streamId&subscriberId=playerB&subscriberCode=​438610
 ```
 
 ![](images/totp_messages.png)  
