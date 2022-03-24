@@ -3,9 +3,8 @@ The Time-based One-time Password algorithm (TOTP) is an extension of the HMAC-ba
 We define a publisher or player as a subscriber. If time based token enabled, a subscriber should be created for the stream to able to publish or play. Each subscriber has an ID and a code. When a subscriber requests to publish or play a stream, he should provide his ID and time based token generated for his code. Otherwise server doesn't accept the publish or play request.
 
 ## Enabling and Setting
-You can enable TOTP using Management Panel or in configuration file as
-`settings.timeTokenSubscriberOnly=true`
-You can also set TOTP period in seconds in configuration file as
+You can enable TOTP in application settings using Management Panel.
+You can also set/change TOTP period in seconds in red5-web.proeprties file under /usr/local/antmedia/webapps/WebRTCAppEE/WEB-INF/ folder. By default this value is 60 seconds.
 `settings.timeTokenPeriod=60`
 
 ![](images/totp_enabling.png)  
@@ -51,4 +50,3 @@ You can also get the some statistics like connection events, average bitrate for
 ```
 curl -i -H "Accept: Application/json" -X GET "http://localhost:5080/WebRTCAppEE/rest/v2/broadcasts/stream1/subscriber-stats/list/0/5"
 ```
-
