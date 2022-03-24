@@ -8,7 +8,7 @@ We define a publisher or player as a subscriber. If time based token enabled, a 
 * You can also set/change TOTP period in seconds in red5-web.proeprties file under /usr/local/antmedia/webapps/WebRTCAppEE/WEB-INF/ folder. By default this value is 60 seconds.
 `settings.timeTokenPeriod=60`
 
-![](images/totp_enabling.png)  
+![Screenshot (68)](https://user-images.githubusercontent.com/82374739/159996736-fca43141-264b-4010-884b-d674fd25ed75.png)
 
 ## Subscriber Operations
 After enabling TOP in the server the following operations should be performed to publish or play by using TOTP.
