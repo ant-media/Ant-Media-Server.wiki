@@ -30,12 +30,28 @@ Endpoint access should be selected as `Public` and the Next button is clicked.
 
 7. Type your node name and create the [Node IAM Role](https://docs.aws.amazon.com/eks/latest/userguide/create-node-role.html).
 
-8. Click on the Next button after you configure the scaling of the AMI type, Capacity type, Instance type, Disk and Node Group.
+[![Image](images/eks/eks-8.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/eks/eks-8.png)
 
-9. Select your subnets and click on the Next button.
+8. Click on the `Next` button after you configure the scaling of the `AMI type, Capacity type, Instance type, Disk and Node Group`.
 
-10. Finally, after checking the configurations, create the Node Pool by clicking on the Create button.
+[![Image](images/eks/eks-9.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/eks/eks-9.png)
 
-11. Update your Kubernetes kubeconfig settings as below, then list your nodes with the kubectl get nodes command.
+9. Select your subnets and click on the `Next` button.
 
-12. Now, it’s time to deploy the Ant Media Server. Create the yaml files in order as follows.
+[![Image](images/eks/eks-10.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/eks/eks-10.png)
+
+10. Finally, after checking the configurations, create the Node Pool by clicking on the `Create` button.
+
+[![Image](images/eks/eks-10.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/eks/eks-11.png)
+
+11. Update your Kubernetes `kubeconfig` settings as below, then list your nodes with the `kubectl get nodes` command.
+
+```
+aws eks –region your_region update-kubeconfig –name clustername
+```
+
+[![Image](images/eks/eks-12.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/eks/eks-12.png)
+
+12. Now, it’s time to deploy the Ant Media Server. Create the `yaml` files in order as follows.
+
+
