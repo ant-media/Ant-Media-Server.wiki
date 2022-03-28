@@ -14,7 +14,7 @@ Make sure everything is working correctly with the following command.
 
 Run the following commands
 
-1. `kubectl create -f https://raw.githubusercontent.com/ant-media/Scripts/kubernetes/ams-k8s-mongodb.yaml`
+1. `kubectl create -f https://raw.githubusercontent.com/ant-media/Scripts/master/kubernetes/ams-k8s-mongodb.yaml`
 2. Edit the following yaml file according to MongoDB's ip address and run the create command.
    `kubectl create -f https://raw.githubusercontent.com/ant-media/Scripts/master/kubernetes/ams-k8s-deployment.yaml`
 4. `kubectl create -f https://raw.githubusercontent.com/ant-media/Scripts/master/kubernetes/ams-k8s-hpa.yaml`
