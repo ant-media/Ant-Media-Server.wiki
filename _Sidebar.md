@@ -97,6 +97,7 @@
 * [Time based One Time Password](Time-based-One-Time-Password-(TOTP))
 * [Kubernetes Autoscaling](Kubernetes-Autoscaling)
 * [Kubernetes Ingress](Kubernetes-Ingress)
+* [How to Install Ant Media Server on EKS](https://github.com/ant-media/Ant-Media-Server/wiki/How-to-install-Ant-Media-Server-on-AWS-EKS)
 * [Release Tests](https://github.com/ant-media/Ant-Media-Server/wiki/Release-Tests)
 * [Spaceport Volumetric Video](Meet-Spaceport)
   * [Spaceport Network Setup](Spaceport-Network-Setup)
