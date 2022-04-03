@@ -97,7 +97,18 @@ stream {
 #        ssl_certificate /etc/letsencrypt/live/{YOUR_DOMAIN}/fullchain.pem;
 #        ssl_certificate_key /etc/letsencrypt/live/{YOUR_DOMAIN}/privkey.pem;
 #    }
-    
+
+# If you want to use SRT, uncomment the lines below. 
+# Change {AMS_ORIGIN1_IP} and {AMS_ORIGIN2_IP} with your origin Ant Media Server instances.    
+
+#    upstream srt_stream_backend {
+#        server {SRT_IP}:4200;
+#        server {SRT_IP}:4200;
+#    }
+#    server {
+#        listen 4200 udp;
+#        proxy_pass srt_stream_backend;
+#    }
 }
 
 user nginx;
