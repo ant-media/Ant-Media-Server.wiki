@@ -78,7 +78,7 @@ Setting References: [settings.vodUploadFinishScript Setting](Application-Configu
 
 ### 2- VoD Upload Script usage instructions
 
-After the muxing process is finished, the AMS runs the following code snippets.
+After the VoD upload process is finished, the AMS runs the following code snippets.
 
     scriptFilePath fullPathOfMP4File
 
