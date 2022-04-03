@@ -45,7 +45,7 @@ When script is finished successfully, AMS writes in INFO log as below:
 
     running muxer finish script: ~/test_script.sh /usr/local/antmedia/webapps/LiveApp/streams/test_stream.mp4
 
-## VoD upload finish
+## VoD upload finish process
 
 It will work after the VoD upload process finishes.
 
