@@ -5,7 +5,7 @@ User-defined scripts are run automatically by the Ant Media Server after the MP4
 It will work after the MP4 Muxing(recording) process finishes.
 
 1. [Define MP4 Muxing run script location in App Settings](#1--define-mp4-muxing-run-script-location-in-app-settings)
-2. [Script running instructions](#2--script-usage-instructions)
+2. [MP4 Muxing Script running instructions](#2--mp4-muxing-script-usage-instructions)
 
 ### 1- Define MP4 Muxing run script location in App Settings
 
@@ -31,7 +31,7 @@ Mark the file as executable with below code:
 
 Setting References: [settings.muxerFinishScript Setting](Application-Configuration-Documentation)
 
-### 2- Script usage instructions
+### 2- MP4 Muxing Script usage instructions
 
 After the muxing process is finished, the AMS runs the following code snippets.
 
@@ -50,7 +50,7 @@ When script is finished successfully, AMS writes in INFO log as below:
 It will work after the VoD upload process finishes.
 
 1. [Define VoD upload run script location in App Settings](#1--define-vod-upload-run-script-location-in-app-settings)
-2. [Script running instructions](#2--script-usage-instructions)
+2. [VoD Upload Script running instructions](#2--vod-upload-script-usage-instructions)
 
 ### 1- Define VoD upload run script location in App Settings
 
@@ -76,7 +76,7 @@ Mark the file as executable with below code:
 
 Setting References: [settings.vodUploadFinishScript Setting](Application-Configuration-Documentation)
 
-### 2- Script usage instructions
+### 2- VoD Upload Script usage instructions
 
 After the muxing process is finished, the AMS runs the following code snippets.
 
