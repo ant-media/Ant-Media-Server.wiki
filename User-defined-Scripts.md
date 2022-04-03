@@ -7,7 +7,7 @@ It will work after the MP4 Muxing(recording) process finishes.
 1. [Define MP4 Muxing run script location in App Settings](#1--define-mp4-muxing-run-script-location-in-app-settings)
 2. [Script running instructions](#2--script-usage-instructions)
 
-### 1- Define run script location in App Settings
+### 1- Define MP4 Muxing run script location in App Settings
 
 Add script setting in `[AMS-DIR]` / `webapps` / `applications(LiveApp or etc.)` / `WEB-INF` / `red5-web.properties`
 
