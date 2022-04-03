@@ -52,6 +52,8 @@ It will work after the VoD upload process finishes.
 1. [Define VoD upload run script location in App Settings](#1--define-vod-upload-run-script-location-in-app-settings)
 2. [Script running instructions](#2--script-usage-instructions)
 
+### 1- Define VoD upload run script location in App Settings
+
 Add script setting in `[AMS-DIR]` / `webapps` / `applications(LiveApp or etc.)` / `WEB-INF` / `red5-web.properties`
 
 Usage:
@@ -73,3 +75,17 @@ Mark the file as executable with below code:
     chmod +x scriptFile.sh
 
 Setting References: [settings.vodUploadFinishScript Setting](Application-Configuration-Documentation)
+
+### 2- Script usage instructions
+
+After the muxing process is finished, the AMS runs the following code snippets.
+
+    scriptFilePath fullPathOfMP4File
+
+Example:
+
+    ~/test_script.sh /usr/local/antmedia/webapps/LiveApp/streams/test_stream.mp4
+
+When script is finished successfully, AMS writes in INFO log as below:
+
+    running muxer finish script: ~/test_script.sh /usr/local/antmedia/webapps/LiveApp/streams/test_stream.mp4
