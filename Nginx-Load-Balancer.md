@@ -99,11 +99,11 @@ stream {
 #    }
 
 # If you want to use SRT, uncomment the lines below. 
-# Change {AMS_ORIGIN1_IP} and {AMS_ORIGIN2_IP} with your origin Ant Media Server instances.    
+# Change {SRT_IP1} and {SRT_IP2} with your origin Ant Media Server instances.    
 
 #    upstream srt_stream_backend {
-#        server {SRT_IP}:4200;
-#        server {SRT_IP}:4200;
+#        server {SRT_IP1}:4200;
+#        server {SRT_IP2}:4200;
 #    }
 #    server {
 #        listen 4200 udp;
