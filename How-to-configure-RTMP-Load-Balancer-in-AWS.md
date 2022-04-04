@@ -4,23 +4,23 @@ Follow the instructions below to configure RTMP Load Balancer in Ant Media Serve
 ![](images/aws-rtmp-2.png)
 
 
-**2.** Create a Classic Load Balancer.
+**2.** Create a Network Load Balancer.
 ![](images/aws-rtmp-3.png)
 
 
-**3.** Adjust the settings as in the red rectangles.
+**3.** Adjust the settings as follows.
 ![](images/aws-rtmp-4.png)
 
 
-**4.** In this section, select Create a New Security Group and adjust the settings as in the Red rectangle.
+**4.** In this section, select your vpc and subnets.
 ![](images/aws-rtmp-5.png)
 
 
-**5.** Proceed by clicking “Next: Configure Health Check” button.
+**5.** 
 ![](images/aws-rtmp-6.png)
 
 
-**6.** Proceed by clicking “Next: Add EC2 Instances” button.
+**6.** Adjust the settings as in the red rectangle.
 ![](images/aws-rtmp-7.png)
 
 
