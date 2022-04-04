@@ -35,16 +35,21 @@ Follow the instructions below to configure RTMP Load Balancer in Ant Media Serve
 **9.** Go to LoadBalancer again, select the target group that you have created and click next.
 ![](images/aws-rtmp-11.png)
 
+That' s it. You can publish as follows.
 
-**10.** Auto Scaling > Go to Auto Scaling > Auto Scaling Groups and select your Origin Group. Edit the Load Balancing setting from this section.
+rtmp://Antmedia-RTMP-LB-962025612.eu-west-2.elb.amazonaws.com/WebRTCAppEE/
+
+If you want to use it on AutoScale, follow the steps below.
+
+**1.** Auto Scaling > Go to Auto Scaling > Auto Scaling Groups and select your Origin Group. Edit the Load Balancing setting from this section.
 ![](images/aws-rtmp-14.png)
 
 
-**13.** In this window, add the Network Load Balancer you have added to the Choose A Load Balancer section and click the Update button.
+**2.** In this window, add the Network Load Balancer you have added to the Choose A Load Balancer section and click the Update button.
 ![](images/aws-rtmp-13.png)
 
 
-**14.** If everything is fine, you should see the origin instance when you click the Instance tab from Load Balancing> Load Balancers> Antmedia-RTMP-LB.
+**3.** If everything is fine, you should see the origin instance when you click the Instance tab from Load Balancing> Load Balancers> Antmedia-RTMP-LB.
 ![](images/aws-rtmp-16-1.png)
 
 Since a new load balancer has been installed, your RTMP URL will be the Load Balancer URL.
