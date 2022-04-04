@@ -16,27 +16,23 @@ Follow the instructions below to configure RTMP Load Balancer in Ant Media Serve
 ![](images/aws-rtmp-5.png)
 
 
-**5.** 
+**5.** If don't have a Target Group, click "Create target group".
 ![](images/aws-rtmp-6.png)
 
 
-**6.** Adjust the settings as in the red rectangle.
+**6.** Adjust the settings as follows.
 ![](images/aws-rtmp-7.png)
 
 
-**7.** Press the Next button without doing anything here.
+**7.** Adjust the protocol as TCP and 1935 as the port and click Next.
 ![](images/aws-rtmp-8.png)
 
 
-**8.** Click the Review and Create button here.
-![](images/aws-rtmp-9.png)
-
-
-**9.** Please proceed by clicking "Create"
+**8.** Select the Instances that will broadcast RTMP, click "Include as pending below" and click "Create target group".
 ![](images/aws-rtmp-10.png)
 
 
-**10.** Finish the Load Balancer setup.
+**9.** Go to LoadBalancer again, select the target group that you have created and click next.
 ![](images/aws-rtmp-11.png)
 
 
