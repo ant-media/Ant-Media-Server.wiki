@@ -206,9 +206,6 @@ http {
                 proxy_set_header Upgrade $http_upgrade;
                 proxy_set_header Connection "Upgrade";
             }
-            location / {
-               proxy_pass  http://$redirect_to
-            }
         }
     
     
@@ -230,9 +227,6 @@ http {
                 proxy_set_header Host $host;
                 proxy_set_header Upgrade $http_upgrade;
                 proxy_set_header Connection "Upgrade";
-            }
-            location / {
-               proxy_pass  http://$redirect_to
             }
         }
 
