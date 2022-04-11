@@ -47,7 +47,7 @@ Endpoint access should be selected as `Public` and the Next button is clicked.
 **11.** Update your Kubernetes `kubeconfig` settings as below, then list your nodes with the `kubectl get nodes` command.
 
 ```
-aws eks –region your_region update-kubeconfig –name clustername
+aws eks --region your_region update-kubeconfig --name clustername
 ```
 
 [![Image](images/eks/eks-12.png)](https://raw.githubusercontent.com/wiki/ant-media/Ant-Media-Server/images/eks/eks-12.png)
