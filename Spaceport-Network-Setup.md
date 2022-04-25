@@ -2,7 +2,9 @@
 
 ![](https://i.imgur.com/55rx5ms.png)
 
-To run Spaceport on multiple machines, all the devices must be on the same local network. While working on multiple machines, you need only one roscore running. Choose one device for it- we will call it master(Subscriber-Ubuntu20.04). The next part of the tutorial is explained over 2 computers, 4 Jetson Nano, and 6 camera setup. For convenience, the devices are assigned sequential IP addresses. You can customize the devices and network settings for yourself In this scenario, `hal` is master.` marvin1`,` marvin2`,` marvin3`,` marvin4`, and `marvin5` are clients.
+To run Spaceport on multiple machines, all the devices must be on the same local network. While working on multiple machines, you need only one roscore running. Choose one device for it- we will call it master(Subscriber-Ubuntu20.04). 
+
+The next part of the tutorial is explained over 2 computers, 4 Jetson Nano, and 6 camera setup. For convenience, the devices are assigned sequential IP addresses. You can customize the devices and network settings for yourself In this scenario, `hal` is master.` marvin1`,` marvin2`,` marvin3`,` marvin4`, and `marvin5` are clients.
 
 Network Options for configuration are:
 
