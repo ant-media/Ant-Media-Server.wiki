@@ -95,14 +95,17 @@ spec:
       dnsPolicy: ClusterFirstWithHostNet
       containers:
       - name: ant-media-server
-        imagePullPolicy: Always
-        image: your_ams_image_repository_url
-        args: ["-r", "true", "-m", "cluster", "-h", "mongo"]
+        imagePullPolicy: IfNotPresent # change this value accordingly. It can be Never, Always or IfNotPresent
+        image: ant-media-server-enterprise-k8s:test #change this value according to your image.
+# By default, mongodb deployment is used. If you're using mongodb somewhere else, specify it  with server url(-h) below. 
+# You may also need to add -u and -p parameters for
+# specifying mongodb username and passwords respectively         
+        args: ["-g", "true", "-s", "true", "-r", "true", "-m", "cluster", "-h", "mongo"]
         resources:
           requests:
              cpu: 1000m
  #     imagePullSecrets:
- #     - name: docker 
+ #     - name: docker
 ```
 
   We should point out the somethings **important** in the file above.
