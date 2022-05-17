@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 * [Publish with OBS](https://github.com/ant-media/Ant-Media-Server/wiki/Open-Broadcaster-Software-Publishing)
 * [Publish with Wirecast](https://github.com/ant-media/Ant-Media-Server/wiki/How-to-Publish-with-Wirecast)
 * [Publish with vMix](https://github.com/ant-media/Ant-Media-Server/wiki/How-to-Publish-with-vMix)

@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 When you get the new version news for Ant Media Server AMI, you may want to use the new version. There are two alternatives: just start a new EC2 instance through AWS Marketplace or install the new version manually on the running server. This post is a guide for you that tells how you can upgrade manually. 
 
 ![](images/awsupgrade.jpg)

@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 **If you are not familiar with Linux and basic terminal commands, Please checkout our [guide for Beginners](https://github.com/ant-media/Ant-Media-Server/wiki/Beginners-Guide-To-Getting-Started-With-Ant-Media-server).**
   
 ## Linux (Ubuntu)

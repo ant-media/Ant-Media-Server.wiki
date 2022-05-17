@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 In this post, I'm going to guide you on how to run Ant Media Server on AWS EKS.
 
 **1.** After you logged in to AWS, search the `EKS` keyword, find the `Elastic Kubernetes Service` and click the `Add Cluster > Create` button.

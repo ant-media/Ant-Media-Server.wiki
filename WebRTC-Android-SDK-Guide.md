@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 Ant Media's WebRTC Android SDK lets you build your own Android application that can publish and play WebRTC broadcasts with just a few lines of code.   
 In this doc, we're going to cover the following topics. 
 * [Run the Sample WebRTC Android app](#run-the-sample-webrtc-android-app)

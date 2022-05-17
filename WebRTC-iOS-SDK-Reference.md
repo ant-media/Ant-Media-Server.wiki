@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 ## AntMediaClient Protocol and Delegate
 
 In this doc, you can see the method references in `AntMediaClientProtocol` and `AntMediaClientDelegate`

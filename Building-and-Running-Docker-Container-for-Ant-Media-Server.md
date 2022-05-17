@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 * First of all we create a text file with name of `Dockerfile` as follows:
 ```
 # This docker file can be used in kubernetes. 

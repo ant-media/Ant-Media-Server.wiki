@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 In this document, we’re going to explain how to setup a Scalable Ant Media Server Cluster in Alibaba. 
 
 Here below is the diagram about how Ant Media Server is architecturized within Alibaba.

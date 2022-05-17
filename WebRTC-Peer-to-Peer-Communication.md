@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 In this documentation, we're going to explain how to implement WebRTC Peer to Peer Communication with JavaScript SDK. There is already a working demo for this. You can check it out in advance.
 
 ````

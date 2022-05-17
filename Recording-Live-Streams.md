@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 Ant Media Server supports various types of Live Stream recording. Recording features are controlled by the REST API which some of the APIs are available from the web panel. There is two options for recording, you can either enable recording for all of incoming streams or you can enable recording for a specific stream ID. In this document, we will go through Mp4 and WebM recording and REST calls to enable them.
 
 * [Record Live Streams as Mp4](#Mp4)

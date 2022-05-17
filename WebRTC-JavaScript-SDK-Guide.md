@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 <!--  * Do not add test server link because it's not a large server and it's already being used in demo and other 
  users. In addition, most of the users use the default streams and it causes errors. Instead, give the link to 
  start an instance in AWS or Azure and let them know the related sample in the project.

@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 In this section, we're going to explain simply how to use `JWT REST API Filter` in Ant Media Server. By default, `JWT REST API Filter` is disabled and `REST API IP Filter` is enabled. 
 You can use JWT Filter when you're consuming REST API from different endpoints. Before starting, you can get more information about JWT on [jwt.io](https://jwt.io). Here is a simple step by step guide for using JWT REST API Filter.
 

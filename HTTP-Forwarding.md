@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 HTTP forwarding is implemented to forward incoming HTTP requests to any other place. It's generally used for forwarding incoming request to a storage like S3. Let us tell how HTTP Forwarding works step by step
 
 * Open the file `{AMS-DIR} / webapps / {APPLICATION} / WEB-INF / red5-web.properties`

@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 # Ant Media Server
 ## How to fix Pixelating?
 Pixelating generally occurs if the bitrate value is not as much as the video resolution or video content requires.

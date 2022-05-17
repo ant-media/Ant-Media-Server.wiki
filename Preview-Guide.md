@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 Ant Media Server can generate periodic previews(snapshots) of the incoming streams on the fly. This guide will help you learn the configuration parameters for generating and using previews   
 
 * In order to activate preview generation, you just need to add at least 1 adaptive bitrate. You can do that in the Dashboard `Application > Your App > Settings > Add New Bitrate`

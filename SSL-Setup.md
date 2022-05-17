@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 <!--
 > TODO: It's not mandatory for all cases. It's mandatory when requesting access to mic and camera. 
 > It's not  mandatory for playing streams

@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 Today, I’m going to show you **How to record streams to S3 compatible systems(OVH, Digital Ocean, Wasabi)**. Using S3 services is more cost-effective than storing files on your own server. It’s also easy to manage. Furthermore, **S3 services** have a lot of API capabilities. For example, you can add CORS policies, rules, and triggers to your system.
 
 ### Table of Contents

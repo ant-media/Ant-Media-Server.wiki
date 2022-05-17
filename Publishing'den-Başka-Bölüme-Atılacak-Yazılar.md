@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 ### Step 3: Configure the Ant Media Server
 
 Contact with us from [contact form](https://antmedia.io/#contacts) in order to try Ant Media Server Enterprise Edition. Extract the Ant Media Server Enterprise zip file and start the server with start.sh command in the terminal. For detailed information please follow steps described in the [Getting Started](https://github.com/ant-media/Ant-Media-Server/wiki/Getting-Started).

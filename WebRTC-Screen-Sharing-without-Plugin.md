@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 Seamless switch between WebRTC Screen Sharing & Camera is available on both Community and Enterprise Edition. It means that you can switch between Screen & Camera in the same session.
 
 ![WebRTC Screen Share without Plugin](images/webrtc-screen-share-without-plugin.png)

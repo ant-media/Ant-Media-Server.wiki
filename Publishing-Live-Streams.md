@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 Ant Media Server can ingest/accept WebRTC and RTMP streams. It can also re-stream RTMP, HLS, RTSP streams by pulling them from another stream source. Additionally, it can convert RTMP/RTSP stream source inputs to WebRTC output and provide ultra-low latency streaming.
 
 

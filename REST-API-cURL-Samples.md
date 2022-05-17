@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 
 Here are some handy examples that you can consume on REST API. Please replace curly braces with your own configuration. Typical values for `{domain}` is either your server's accessible IP address or fully qualified domain name, `port` is 5080 for HTTP and 5443 for HTTPS.  `{application}`  can be either `LiveApp` or any other one. 
 

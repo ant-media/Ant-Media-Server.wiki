@@ -1,3 +1,4 @@
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
 
 In order to use QuickSync encoders(currently supported h264_qsv), following packages should be installed. 
 This setup procedure is for ubuntu 18.04. (We've tried to install apt packages for ubuntu 20.04. However we've not succeed.)
