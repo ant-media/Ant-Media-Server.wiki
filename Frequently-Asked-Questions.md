@@ -263,6 +263,13 @@ http.port=5080 // You need to change `5080` port what you want
 	</servlet>
 ```
 ## How can I install the Ant Media Server on Ubuntu 18.04 with ARM64?
+
+To build the glibc library, you will need a C compiler. To begin, run the following command to install the C compiler.
+
+`
+sudo apt install gcc
+`
+
 **1.** Build glibc 2.29
 ```
 sudo apt install build-essential bison
@@ -271,6 +278,7 @@ tar -xf glibc-2.29.tar.gz
 cd glibc-2.29/
 mkdir build
 cd build
+sudo apt install make
 ../configure --prefix=/opt/glibc-2.29
 make
 sudo make install
