@@ -1,4 +1,4 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/guides/publish-live-stream/WebRTC/?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
 Ant Media Server can ingest your streams with WebRTC to make sure that you deliver a real-time streaming experience with minimal latency. WebRTC Publishing is available in both the Community Edition and the Enterprise Edition.
 
 > In order to start publishing with WebRTC, SSL must be enabled on your server. Here is a guide to help you with installing SSL on your Ant Media Server instance: [Learn How to Install SSL to your Ant Media Server](SSL-Setup) 
