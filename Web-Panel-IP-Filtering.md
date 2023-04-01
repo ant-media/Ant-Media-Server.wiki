@@ -1,4 +1,4 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/guides/developer-sdk-and-api/rest-api-guide/Securing-the-REST-API/#ip-filter-for-the-web-panel?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
 Ant Media Server provides IP filtering for accessing the web panel. By default, the web panel is open to all IP addresses, but you can filter IP addresses by CIDR notation. Here is a simple step by step guide for changing configuration.
 
 * Open `/usr/local/antmedia/conf/red5.properties` file
