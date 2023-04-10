@@ -1,4 +1,4 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/guides/configuration-and-testing/Decreasing-the-boot-time/?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
 In this post, we are going to guide you to help about increasing your system performance even a little.
 
 To reduce the system boot time, you are able to follow the 3 simple steps below.
