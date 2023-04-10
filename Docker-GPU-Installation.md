@@ -1,4 +1,4 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/guides/advanced-usage/Using-NVIDIA-Hardware-based-Encoder-on-Docker?utm_source=github&utm_medium=wiki"</a> for the latest and up-to-date documentation.
 # Using NVIDIA Hardware-based Encoder on Docker
 
 On host(Ubuntu 16.04, 18.04 and 20.04)
