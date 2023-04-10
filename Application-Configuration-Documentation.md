@@ -1,4 +1,4 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/guides/configuration-and-testing/AMS-application-configuration/?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
 The Ant Media Server configurations can be made directly from the files as well as through the management console. The documentation of all the application settings are provided below.
 
 [App Settings Javadoc](https://antmedia.io/javadoc/io/antmedia/AppSettings.html)
