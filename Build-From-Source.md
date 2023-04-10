@@ -1,4 +1,4 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/guides/advanced-usage/Building-AMS-from-source/?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
 ### Linux (Ubuntu)
 A couple of commons repos should be cloned and build with maven. 
 
