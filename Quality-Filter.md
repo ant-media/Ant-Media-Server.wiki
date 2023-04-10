@@ -1,4 +1,4 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/guides/developer-sdk-and-api/rest-api-guide/Stream-quality-filtering-/?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
 Quality Filter feature is implemented in order to filter the streams that has been sent to the server.
 If stream does not meet the qualifications, it won't be published. This is usually used when users wants to set some sort of quality standard or eliminate streams that may impact the server.
 
