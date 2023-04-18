@@ -1,4 +1,4 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/guides/publish-live-stream/rtmp/publish-with-xsplit/?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
 # Publish with a Desktop Software - XSplit 
 
 XSplit is a free and open source software for live streaming and video recording. It is easy to use and provides a great canvas with screen share option for different purposes( pc gaming, talk shows, presentations etc.). Embedded or external camera and audio sources can be used with XSplit.
