@@ -1,4 +1,4 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://antmedia.io/docs/guides/publish-live-stream/rtmp/publish-with-wirecast/?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/guides/publish-live-stream/rtmp/publish-with-wirecast/?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
 Wirecast is a live video streaming production tool by Telestream. It allows users to create live or on-demand broadcasts for the web. Wirecast supports various sources for capturing such as webcams, ip cameras, NDIs, capture cards etc… We are going to use macbook’s webcam for this post.
 
 We need to create live stream in Ant Media Server, because we will use this live stream id for publishing stream in Wirecast. In Ant Media Server create a live stream with name WireCast1 as in the screen:
