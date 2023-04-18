@@ -1,4 +1,4 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
 WebRTC Playing is available only in Enterprise Edition(EE). Before playing a stream with WebRTC, make sure that stream is broadcasting in the server. 
 
 > Quick Link: [Learn How to Publish with WebRTC](WebRTC-Publishing)
