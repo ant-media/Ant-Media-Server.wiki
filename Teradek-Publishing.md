@@ -1,4 +1,4 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/guides/publish-live-stream/rtmp/publish-with-teradek/?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
 # Publish with a Hardware Encoder - Teradek Vidiu Pro
 Teradek Vidiu Pro is fully compatible with Ant Media Server. Before starting, you need to create a live stream in Ant Media Server web panel. You can create stream in LiveApp or WebRTCAppEE. There is no difference between them. However, your RTMP url changes depending on which one choose. When you create a live stream, your RTMP url will be in the following format:
 
