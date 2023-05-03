@@ -65,6 +65,11 @@ if you are looking for a quick answer for your technical question, your question
 
 You can have a look there or you can even ask in the community as it's being monitored and managed by Ant Media Support team.
 
+# Troubleshooting and FAQ:
+
+* https://antmedia.io/docs/guides/troubleshooting/[Troubleshooting]
+* https://antmedia.io/docs/faq/[FAQ to get all your questions answered]
+
 # Cost and Licenses:
 
 Ant Media Server is offered in AWS in following edition 
