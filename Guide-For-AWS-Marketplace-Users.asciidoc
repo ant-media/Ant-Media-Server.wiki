@@ -56,7 +56,8 @@ By using this product, you are eligible to request professional support through 
 if you are looking for a quick answer for your technical question, your question can already be answered in 
 
 * Stackoverflow with ant-media-server tag (https://stackoverflow.com/questions/tagged/ant-media-server) or 
-* in Google Group (https://groups.google.com/g/ant-media-server). 
+* in Ant Community (https://community.antmedia.io/) or
+* in Github Discussions (https://github.com/orgs/ant-media/discussions)
 
 You can have a look there or you can even ask in the community as it's being monitored and managed by Ant Media Support team.
 
