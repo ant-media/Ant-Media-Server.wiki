@@ -14,7 +14,7 @@ Please refer to following links for an installation of Ant Media Server on AWS f
 
 # Supported Regions: 
 
-https://aws.amazon.com/about-aws/global-infrastructure/regions_az/ [All regions of AWS] is supported for Ant Media Server to be installed. 
+[https://aws.amazon.com/about-aws/global-infrastructure/regions_az/] All regions of AWS is supported for Ant Media Server to be installed. 
 
 # Preparation:
 
