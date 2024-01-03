@@ -9,10 +9,10 @@ Here are the fundamental features of Ant Media Server:
 * Adaptive Bitrate for Live Streams (WebRTC, MP4, HLS, DASH/CMAF) in Enterprise Edition.
 * SFU in One to Many WebRTC Streams in Enterprise Edition.
 * MCU in One to Many or Many to Many WebRTC Streams in Enterprise Edition.
-* Live Stream Publishing with RTMP and WebRTC.
+* Live Stream Publishing with RTMP, SRT, and WebRTC.
 * WebRTC to RTMP Adapter.
 * IP Camera with RTSP Support.
-* Recording Live Streams (MP4 and HLS).
+* Recording Live Streams (MP4, WebM, and HLS).
 * Restream to Social Media Simultaneously.
 * One-Time Token Control in Enterprise Edition.
 * Object Detection in Enterprise Edition.
