@@ -11,10 +11,16 @@ wget -O install_ant-media-server.sh https://raw.githubusercontent.com/ant-media/
 
 * Run the Installation Script
 
-  For a clean new installation:
+  For installing the **enterprise edition**:
   ```
   sudo ./install_ant-media-server.sh -l 'your-license-key'
   ```
+
+  For installing the **community edition**:
+  ```
+  sudo ./install_ant-media-server.sh
+  ```
+
 > For more utilization options you can use `sudo ./install_ant-media-server.sh -h`
 
 ### 2. Upgrading the Ant Media Server
