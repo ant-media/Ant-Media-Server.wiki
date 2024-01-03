@@ -77,7 +77,7 @@ Ant Media provides *free Enterprise Licenses** for *students, academics, and com
 Ant Media can be installed on Linux, specifically Ubuntu (18.04, 20.04, and 22.04), CentOS (8 and 9), Rocky Linux (8 and 9), Alma Linux (8 and 9), and macOS. It is compatible with both the x86-64 and Arm64 architectures.
 
 ## Extensions
-### [Ant Media Marketplace](https://antmedia.io/marketplace/)
+### Ant Media Marketplace
 [Ant Media Marketplace](https://antmedia.io/marketplace/) is a great place to build plugins, applications, and services related to real-time streaming. We have a wide range of applications and plugins listed that are available to use to help you elevate your live streaming and realize the use case.
 
 Please fill out this form to become the [marketplace vendor](https://docs.google.com/forms/d/e/1FAIpQLSe5gBvwkKdrz1LIIChPKDSOx4y5Wo3zwNTlX2z0HaaFw-ediA/viewform) now.
