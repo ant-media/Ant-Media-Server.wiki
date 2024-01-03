@@ -1,2 +1,2 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href=https://resources.antmedia.io>this link</a> for the latest and up-to-date documentation.
+### **Attention:** We have migrated our documentation to our new platform, Ant Media Docs. Please follow <a href=https://antmedia.io/docs/>this link</a> for the latest and up-to-date documentation.
 [Ant Media Server](https://antmedia.io) - [Low Latency Streaming](https://antmedia.io)
