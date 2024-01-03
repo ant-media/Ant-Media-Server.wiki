@@ -62,12 +62,12 @@ Ant Media Server has two types of licenses.
 2. Ant Media Server Enterprise Edition has a paid license per instance/server. Paid license options are monthly, annual, and perpetual. You can get licenses from [antmedia.io](https://antmedia.io) or you can use hourly/yearly licenses from Marketplaces in [AWS Marketplace](https://aws.amazon.com/marketplace/search/results?x=0&y=0&searchTerms=Ant+Media+Server&page=1&ref_=nav_search_box), [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps?search=Ant%20Media%20Server&page=1), [Digital Ocean](https://marketplace.digitalocean.com/apps/ant-media-server-enterprise-edition), [Oracle Cloud](https://cloudmarketplace.oracle.com/marketplace/en_US/listing/149443168), and [Linode](https://www.linode.com/marketplace/apps/ant-media/ant-media-community-edition/) 
 
 #### Enterprise Cluster License
-Enterprise Cluster License is similar features to the Enterprise License. The only difference is that Enterprise Cluster License supports many instances run simultaneously with the same license key. On the other hand, the Enterprise License key only supports one instance at a time. 
+Enterprise Cluster License has similar features to the Enterprise License. The only difference is that the Enterprise Cluster License supports many instances running simultaneously with the same license key. On the other hand, the Enterprise License key only supports one instance at a time. 
 
-If you're planning to have a large deployment for your Enterprise Cluster, please contact Sales at contact@antmedia.io in order to have some discounts. 
+If you're planning to have a large deployment for your Enterprise Cluster, please get in touch with Sales at contact@antmedia.io to have some discounts. 
 
 #### Free Enterprise License for Education and Tech Communities
-Ant Media provides *free Enterprise Licenses** for the *students, academics, and communities. To get the advantage of this opportunity, just send an email (from your institution or community e-mail address) to contact@antmedia.io
+Ant Media provides *free Enterprise Licenses** for *students, academics, and communities. To take advantage of this opportunity, just send an email (from your institution or community e-mail address) to contact@antmedia.io
 
 ## Functional Architecture
 
