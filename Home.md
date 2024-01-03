@@ -90,18 +90,16 @@ Meanwhile, users can use any deep models to execute the live streams on the fly.
 
 
 ## Community
-There is a user community available in google group. You can join the google group, ask or answer questions:
-https://groups.google.com/forum/#!forum/ant-media-server
-
-You can also ask your questions at StackOverflow with the `ant-media-server` tag.
+We have an open community platform and support on GitHub Discussion. You can join the discussions, and ask or answer questions:
+https://github.com/orgs/ant-media/discussions
 
 ## Case Studies 
 
-You can find different case studies [here](https://antmedia.io/case-studies/)to see where and how Ant Media Server can help your business to grow. 
+You can find different case studies [here](https://antmedia.io/case-studies/)to see where and how Ant Media Server can help your business grow. 
 
 ## Blog posts 
 
-There are hundreds of blog posts written by Ant Media team to provide guidance for the use of Ant Media Server and you can find them [here](https://antmedia.io/blog/)
+There are hundreds of blog posts written by the Ant Media team to guide the use of Ant Media Server and you can find them [here](https://antmedia.io/blog/)
 
 ## Contact 
 
