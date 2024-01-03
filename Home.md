@@ -74,8 +74,7 @@ Ant Media provides *free Enterprise Licenses** for *students, academics, and com
 ![](images/Simple_Architecture.png)
 
 ## Supported Environments
-Ant Media Server runs on **Linux(Ubuntu)** and **MacOS**.  it supports only x64 architecture. 
-Ubuntu 18.04 is officially supported and auxiliary scripts are provided for Ubuntu 20.04 and CentOS 8. In addition, It's known that Ant Media Server is used on SUSE, Debian, RHLE distributions as well.
+Ant Media can be installed on Linux, specifically Ubuntu (18.04, 20.04, and 22.04), CentOS (8 and 9), Rocky Linux (8 and 9), Alma Linux (8 and 9), and macOS. It is compatible with both the x86-64 and Arm64 architectures.
 
 ## Extensions
 ### Object Recognition with TensorFlow
