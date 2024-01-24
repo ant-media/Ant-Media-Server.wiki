@@ -1,4 +1,5 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/guides/configuration-and-testing/s3-integration-http-forwarding/#record-streams-to-aws-s3?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
+Good news! Our documentation has moved to <a href="https://antmedia.io/docs?utm_source=github&utm_medium=wiki">antmedia.io/docs</a>.
+
 Today, I’m going to show you **How to record streams to S3 compatible systems(OVH, Digital Ocean, Wasabi)**. Using S3 services is more cost-effective than storing files on your own server. It’s also easy to manage. Furthermore, **S3 services** have a lot of API capabilities. For example, you can add CORS policies, rules, and triggers to your system.
 
 ### Table of Contents
