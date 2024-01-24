@@ -1,4 +1,4 @@
-Good news! Our documentation has moved to <a href="https://antmedia.io/docs?utm_source=github&utm_medium=wiki">antmedia.io/docs</a>.
+Good news! Our documentation has moved to <a href="https://antmedia.io/docs/category/clustering-and-scaling/?utm_source=github&utm_medium=wiki">antmedia.io/docs</a>.
 
 * [Generic Installation](https://github.com/ant-media/Ant-Media-Server/wiki/Scaling-and-Load-Balancing)
 * [Installation in AWS](https://github.com/ant-media/Ant-Media-Server/wiki/Scaling-with-AWS)
