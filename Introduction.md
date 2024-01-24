@@ -1,2 +1,2 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/get-started/introduction/?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
+Please visit <a href="https://antmedia.io/docs?utm_source=github&utm_medium=wiki">Documentation</a>
 
