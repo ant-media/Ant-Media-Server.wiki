@@ -1,4 +1,5 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/guides/advanced-usage/Creating-a-new-application/?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
+Good news! Our documentation has moved to <a href="https://antmedia.io/docs?utm_source=github&utm_medium=wiki">antmedia.io/docs</a>.
+
 Ant Media Server supports application deployment on the fly. This feature actually resolves the multi-tenancy problem for online video platforms.Ant Media Server has 2 built-in applications. Users want to able to use different settings for each application and able to specify the name of the application.
 
 Because of that, customers want to add/create new applications. There are several ways to create/delete application. Let us tell how to do that. 
