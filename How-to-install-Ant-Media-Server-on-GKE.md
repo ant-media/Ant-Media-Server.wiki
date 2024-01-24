@@ -1,4 +1,5 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
+Good news! Our documentation has moved to <a href="https://antmedia.io/docs?utm_source=github&utm_medium=wiki">antmedia.io/docs</a>.
+
 In this post, I'm going to guide you on how to run Ant Media Server on GKE. I'm going to do these steps over the terminal, however, you can also do the same steps on the `Active Cloud Shell` in cloud.google.com
 
 **System Requirements:**
