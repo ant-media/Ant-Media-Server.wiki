@@ -1,4 +1,4 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/guides/developer-sdk-and-api/rest-api-guide/Stream-security/?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
+Good news! Our documentation has moved to <a href="https://antmedia.io/docs?utm_source=github&utm_medium=wiki">antmedia.io/docs</a>.
 This guide explains stream security options in Ant Media Server. Briefly, Stream Security options are; 
 1. [Enable/Disable Accepting Undefined Streams](#1-enabledisable-accepting-undefined-streams)
 2. [One Time Token Control](#2-one-time-token-control)
