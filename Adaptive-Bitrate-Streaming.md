@@ -1,4 +1,6 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/guides/adaptive-bitrate/adaptive-bitrate-streaming/?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
+Good news! Our documentation has moved to <a href="https://antmedia.io/docs?utm_source=github&utm_medium=wiki">antmedia.io/docs</a>.
+
+
 Adaptive bitrate streaming(aka. dynamic adaptive streaming, multi-bitrate streaming) allows you to deliver the optimum video quality according to the network bandwidth between you and media server. This enables users can play the videos smoothly regardless of their internet connection speed or device.
 
 ## Why to Use Adaptive Bitrate?
