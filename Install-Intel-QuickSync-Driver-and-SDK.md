@@ -1,4 +1,4 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/guides/advanced-usage/Using-Intel-Quick-Sync/?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
+Good news! Our documentation has moved to <a href="https://antmedia.io/docs?utm_source=github&utm_medium=wiki">antmedia.io/docs</a>.
 
 In order to use QuickSync encoders(currently supported h264_qsv), following packages should be installed. 
 This setup procedure is for ubuntu 18.04. (We've tried to install apt packages for ubuntu 20.04. However we've not succeed.)
