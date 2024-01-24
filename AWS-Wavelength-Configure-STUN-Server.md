@@ -1,4 +1,4 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/guides/configuration-and-testing/Configuring-STUN-addresses/?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
+Good news! Our documentation has moved to <a href="https://antmedia.io/docs?utm_source=github&utm_medium=wiki">antmedia.io/docs</a>.
 There are some limitations in AWS Wavelength zones about getting ICE candidates. In order to resolve this issue, Ant Media provides free to use STUN servers that is reachable in AWS Wavelength Zones. There are a couple of instances are running behind `stun.wavelength.antmedia.cloud` address. 
 
 # How to use custom STUN Servers
