@@ -1,4 +1,5 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/Frequently-Asked-Questions/#where-can-i-get-webrtc-viewers-information?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
+Good news! Our documentation has moved to <a href="https://antmedia.io/docs?utm_source=github&utm_medium=wiki">antmedia.io/docs</a>.
+
 Ant Media Server doesn't get any information for WebRTC viewers in the server side. But you can set such an information as text format for each client in your application. This information may be a unique id, IP address, location etc. 
 
 This data is involved in the return of the [webrtc-client-stats](https://antmedia.io/rest/#/BroadcastRestService/getWebRTCClientStatsListV2) REST method and also in Grafana reports. 
