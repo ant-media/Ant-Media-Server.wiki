@@ -1,4 +1,4 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/guides/installing-on-linux/Setting-up-SSL/#option-3-import-your-custom-certificate?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
+Good news! Our documentation has moved to <a href="https://antmedia.io/docs?utm_source=github&utm_medium=wiki">antmedia.io/docs</a>.
 <!--
 > TODO: It's not mandatory for all cases. It's mandatory when requesting access to mic and camera. 
 > It's not  mandatory for playing streams
