@@ -1,3 +1,1 @@
-Good news! Our documentation has moved to <a href="https://antmedia.io/docs?utm_source=github&utm_medium=wiki">antmedia.io/docs</a>.
-
-Please Try [Option 3](https://github.com/ant-media/Ant-Media-Server/wiki/SSL-Setup#option-3-create-lets-encrypt-certificate-with-dns-01-challenge) or [Option 4](https://github.com/ant-media/Ant-Media-Server/wiki/SSL-Setup#option-4-create-lets-encrypt-certificate-with-dns-01-challenge-w-route-53) to install SSL to a EC2 instance in AWS Wavelength 
+Good news! Our documentation has moved to <a href="https://antmedia.io/docs/guides/installing-on-linux/setting-up-ssl/?utm_source=github&utm_medium=wiki">antmedia.io/docs</a>.
