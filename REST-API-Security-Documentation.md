@@ -1,4 +1,4 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs/guides/developer-sdk-and-api/rest-api-guide/Securing-the-REST-API/?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
+Good news! Our documentation has moved to <a href="https://antmedia.io/docs?utm_source=github&utm_medium=wiki">antmedia.io/docs</a>.
 <!-- > TODO: Don't use "We". Because this is a formal documentation. -->
 
 This guide explains how to Control REST API Security on Ant Media Server. You could secure your REST Services with IP Filter feature.
