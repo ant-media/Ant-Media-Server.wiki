@@ -1,4 +1,6 @@
-### **Attention:** We have migrated our documentation to our new platform, Ant Media Resources. Please follow <a href="https://antmedia.io/docs?utm_source=github&utm_medium=wiki">this link</a> for the latest and up-to-date documentation.
+
+Good news! Our documentation has moved to <a href="https://antmedia.io/docs/category/rtmps/?utm_source=github&utm_medium=wiki">antmedia.io/docs</a>.
+
 * [Publish with OBS](https://github.com/ant-media/Ant-Media-Server/wiki/Open-Broadcaster-Software-Publishing)
 * [Publish with Wirecast](https://github.com/ant-media/Ant-Media-Server/wiki/How-to-Publish-with-Wirecast)
 * [Publish with vMix](https://github.com/ant-media/Ant-Media-Server/wiki/How-to-Publish-with-vMix)
